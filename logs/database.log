@@ -722,3 +722,9 @@ ALTER TABLE `tabgrrTest` ADD COLUMN `test_field` varchar(140)
 ALTER TABLE `tabQuality Inspection` ADD COLUMN `add_text` varchar(140)
 2025-12-02 07:56:30,561 WARNING database DDL Query made to DB:
 ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_adding_text` varchar(140) DEFAULT 'testing'
+2025-12-15 08:41:49,333 WARNING database DDL Query made to DB:
+DROP DATABASE IF EXISTS `_069ab0789a01b20b`
+2025-12-15 08:41:49,341 WARNING database DDL Query made to DB:
+DROP USER IF EXISTS '_069ab0789a01b20b'@'%'
+2025-12-15 08:41:49,352 WARNING database DDL Query made to DB:
+DROP USER IF EXISTS '_069ab0789a01b20b'@'localhost'

@@ -854,3 +854,4 @@ To avoid seeing this warning, set shallow_clone to false in your common_site_con
 2025-12-15 07:16:51,071 INFO /home/gurup/.local/bin/bench watch
 2025-12-15 07:16:51,072 INFO /home/gurup/.local/bin/bench serve --port 8002
 2025-12-15 07:16:51,082 INFO /home/gurup/.local/bin/bench worker
+2025-12-15 08:41:27,773 INFO /home/gurup/.local/bin/bench drop-site grrdatasys.local
