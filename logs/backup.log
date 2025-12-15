@@ -1,0 +1,594 @@
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251013_173002-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-13 17:30:03.977157
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251013_173002-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251013_173002-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251014_113002-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-14 11:30:03.565716
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251014_113002-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251014_113002-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251014_173001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-14 17:30:02.759092
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251014_173001-aql-havara-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251014_173001-aql-havara-database.sql.gz 224.4KiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251014_113002-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251013_173002-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251013_173002-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251014_113002-grrdatasys_local-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251014_173002-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-14 17:30:03.219638
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251014_173002-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251014_173002-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251015_173003-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-15 17:30:05.116003
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251015_173003-aql-havara-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251015_173003-aql-havara-database.sql.gz 226.9KiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251014_113002-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251013_173002-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251013_173002-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251014_173002-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251014_113002-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251014_173002-grrdatasys_local-site_config_backup.json is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251015_173005-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-15 17:30:06.874178
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251015_173005-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251015_173005-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251017_113003-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-17 11:30:04.924339
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251017_113003-aql-havara-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251017_113003-aql-havara-database.sql.gz 232.3KiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251015_173005-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251015_173005-grrdatasys_local-site_config_backup.json is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251017_113005-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-17 11:30:06.417685
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251017_113005-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251017_113005-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251017_233003-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-17 23:30:04.340537
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251017_233003-aql-havara-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251017_233003-aql-havara-database.sql.gz 232.3KiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251017_113005-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251017_113005-grrdatasys_local-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251017_233004-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-17 23:30:02.954556
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251017_233004-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251017_233004-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251018_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-18 11:30:03.715483
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251018_113002-aql-havara-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251018_113002-aql-havara-database.sql.gz 232.3KiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251017_233004-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251017_113005-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251017_113005-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251017_233004-grrdatasys_local-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251018_113003-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-18 11:30:04.700494
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251018_113003-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251018_113003-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251022_173003-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-22 17:30:06.910068
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251022_173003-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251022_173003-aql-havara-database.sql.gz 789.7KiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251017_233004-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251017_113005-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251018_113003-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251018_113003-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251017_113005-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251017_233004-grrdatasys_local-database.sql.gz is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251022_173006-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-22 17:30:08.521212
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251022_173006-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251022_173006-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251023_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-23 11:30:04.674788
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251023_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251023_113002-aql-havara-database.sql.gz 1.7MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251022_173006-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251022_173006-grrdatasys_local-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251023_113004-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-23 11:30:05.968009
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251023_113004-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251023_113004-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251024_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-24 11:30:03.948765
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251024_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251024_113002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251022_173006-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251023_113004-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251023_113004-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251022_173006-grrdatasys_local-database.sql.gz is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251024_113003-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-24 11:30:05.113181
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251024_113003-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251024_113003-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251024_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-24 17:30:07.263098
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251024_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251024_173002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251023_113004-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251024_113003-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251023_113004-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251024_113003-grrdatasys_local-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251024_173007-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-24 17:30:08.357325
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251024_173007-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251024_173007-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251025_113001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-25 11:30:06.325595
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251025_113001-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251025_113001-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251024_173007-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251024_173007-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251024_113003-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251024_113003-grrdatasys_local-database.sql.gz is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251025_113006-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-25 11:30:07.365924
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251025_113006-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251025_113006-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251027_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-27 11:30:07.421893
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251027_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251027_113002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251025_113006-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251024_173007-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251024_173007-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251025_113006-grrdatasys_local-site_config_backup.json is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251027_113007-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-27 11:30:08.651115
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251027_113007-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251027_113007-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251027_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-27 17:30:05.977187
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251027_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251027_173002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251027_113007-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251027_113007-grrdatasys_local-site_config_backup.json is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251027_173005-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-27 17:30:06.930628
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251027_173005-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251027_173005-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251028_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-28 11:30:06.438320
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251028_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251028_113002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251027_173005-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251027_173005-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251027_113007-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251027_113007-grrdatasys_local-site_config_backup.json is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251028_113006-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-28 11:30:07.540001
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251028_113006-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251028_113006-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251028_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-28 17:30:07.330498
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251028_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251028_173002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251027_173005-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251028_113006-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251028_113006-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251027_173005-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251027_113007-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251027_113007-grrdatasys_local-site_config_backup.json is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251028_173007-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-28 17:30:08.278275
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251028_173007-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251028_173007-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251029_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-29 11:30:08.512398
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251029_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251029_113002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251028_113006-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251028_173007-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251028_113006-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251028_173007-grrdatasys_local-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251029_113008-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-29 11:30:09.890437
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251029_113008-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251029_113008-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251030_173003-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-30 17:30:06.409558
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251030_173003-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251030_173003-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251028_173007-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251029_113008-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251028_173007-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251029_113008-grrdatasys_local-site_config_backup.json is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251030_173006-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-30 17:30:07.604649
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251030_173006-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251030_173006-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251030_233002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-30 23:30:06.035034
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251030_233002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251030_233002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251030_173006-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251030_173006-grrdatasys_local-site_config_backup.json is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251030_233006-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-30 23:30:06.969627
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251030_233006-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251030_233006-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251031_053001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-31 05:30:04.121426
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251031_053001-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251031_053001-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251030_173006-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251030_233006-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251030_233006-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251030_173006-grrdatasys_local-site_config_backup.json is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251031_053004-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-31 05:30:04.798034
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251031_053004-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251031_053004-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251031_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-10-31 11:30:07.558463
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251031_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251031_113002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251030_173006-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251030_233006-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251031_053004-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251030_233006-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251031_053004-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251030_173006-grrdatasys_local-site_config_backup.json is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251031_113007-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-10-31 11:30:08.583660
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251031_113007-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251031_113007-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251103_173001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-03 17:30:04.400032
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251103_173001-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251103_173001-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251030_173006-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251031_113007-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251030_233006-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251031_053004-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251030_233006-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251031_113007-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251031_053004-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251030_173006-grrdatasys_local-site_config_backup.json is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251103_173004-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-03 17:30:05.645808
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251103_173004-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251103_173004-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251105_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-05 11:30:06.081248
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251105_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251105_113002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251103_173004-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251103_173004-grrdatasys_local-database.sql.gz is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251105_113006-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-05 11:30:07.591453
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251105_113006-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251105_113006-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251106_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-06 11:30:06.629585
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251106_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251106_113002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251105_113006-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251105_113006-grrdatasys_local-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251106_113006-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-06 11:30:07.649128
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251106_113006-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251106_113006-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251106_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-06 17:30:06.747078
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251106_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251106_173002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251106_113006-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251105_113006-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251105_113006-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251106_113006-grrdatasys_local-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251106_173006-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-06 17:30:07.876468
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251106_173006-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251106_173006-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251107_113003-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-07 11:30:07.243014
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251107_113003-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251107_113003-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251106_173006-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251106_113006-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251106_113006-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251106_173006-grrdatasys_local-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251107_113007-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-07 11:30:08.481442
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251107_113007-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251107_113007-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251108_173003-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-08 17:30:07.876636
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251108_173003-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251108_173003-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251106_173006-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251106_113006-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251107_113007-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251107_113007-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251106_113006-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251106_173006-grrdatasys_local-database.sql.gz is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251108_173007-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-08 17:30:06.945219
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251108_173007-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251108_173007-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251110_113001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-10 11:30:05.556295
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251110_113001-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251110_113001-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251108_173007-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251108_173007-grrdatasys_local-site_config_backup.json is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251110_113005-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-10 11:30:06.786334
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251110_113005-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251110_113005-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251110_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-10 17:30:05.478490
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251110_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251110_173002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251110_113005-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251110_113005-grrdatasys_local-site_config_backup.json is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251110_173005-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-10 17:30:06.409996
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251110_173005-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251110_173005-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251112_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-12 11:30:05.603368
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251112_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251112_113002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251110_173005-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251110_113005-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251110_113005-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251110_173005-grrdatasys_local-site_config_backup.json is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251112_113005-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-12 11:30:06.542900
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251112_113005-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251112_113005-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251112_173003-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-12 17:30:07.965949
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251112_173003-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251112_173003-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251112_113005-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251112_113005-grrdatasys_local-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251112_173007-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-12 17:30:09.379324
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251112_173007-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251112_173007-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251114_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-14 11:30:04.868898
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251114_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251114_113002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251112_113005-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251112_113005-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251112_173007-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251112_173007-grrdatasys_local-database.sql.gz is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251114_113004-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-14 11:30:05.863806
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251114_113004-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251114_113004-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251116_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-16 11:30:06.841654
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251116_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251116_113002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251114_113004-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251114_113004-grrdatasys_local-database.sql.gz is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251116_113006-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-16 11:30:08.086332
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251116_113006-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251116_113006-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251118_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-18 17:30:05.581203
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251118_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251118_173002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251116_113006-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251116_113006-grrdatasys_local-database.sql.gz is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251118_173005-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-18 17:30:06.798957
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251118_173005-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251118_173005-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251126_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-26 11:30:04.267355
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251126_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251126_113002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251118_173005-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251118_173005-grrdatasys_local-database.sql.gz is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251126_113004-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-26 11:30:05.607693
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251126_113004-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251126_113004-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251127_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-11-27 11:30:06.235143
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251127_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251127_113002-aql-havara-database.sql.gz 1.8MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251126_113004-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251126_113004-grrdatasys_local-database.sql.gz is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251127_113006-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-11-27 11:30:07.435901
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251127_113006-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251127_113006-grrdatasys_local-database.sql.gz 224.6KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251202_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-12-02 17:30:05.815632
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251202_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251202_173002-aql-havara-database.sql.gz 1.9MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251202_114913-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251202_120407-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251202_120407-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251202_115527-grrdatasys_local-site_config_backup.json is recent
+File ./grrdatasys.local/private/backups/20251202_114913-grrdatasys_local-database.sql.gz is recent
+File ./grrdatasys.local/private/backups/20251202_115527-grrdatasys_local-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251202_173005-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-12-02 17:30:07.162325
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251202_173005-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251202_173005-grrdatasys_local-database.sql.gz 232.2KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251205_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-12-05 11:30:06.670774
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251205_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251205_113002-aql-havara-database.sql.gz 1.9MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251202_173005-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251202_114913-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251202_120407-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251202_120407-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251202_115527-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251202_114913-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251202_173005-grrdatasys_local-site_config_backup.json is older than 24 hours
+File ./grrdatasys.local/private/backups/20251202_115527-grrdatasys_local-database.sql.gz is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251205_113006-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-12-05 11:30:07.770060
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251205_113006-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251205_113006-grrdatasys_local-database.sql.gz 232.2KiB
+Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251209_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-12-09 17:30:06.572001
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251209_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251209_173002-aql-havara-database.sql.gz 1.9MiB
+Backup for Site aql-havara has been successfully completed
+File ./grrdatasys.local/private/backups/20251205_113006-grrdatasys_local-database.sql.gz is older than 24 hours
+File ./grrdatasys.local/private/backups/20251205_113006-grrdatasys_local-site_config_backup.json is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_069ab0789a01b20b --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _069ab0789a01b20b | /usr/bin/gzip >> ./grrdatasys.local/private/backups/20251209_173006-grrdatasys_local-database.sql.gz
+
+Backup Summary for grrdatasys.local at 2025-12-09 17:30:07.800512
+Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251209_173006-grrdatasys_local-site_config_backup.json 127.0B
+Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251209_173006-grrdatasys_local-database.sql.gz 232.2KiB
+Backup for Site grrdatasys.local has been successfully completed

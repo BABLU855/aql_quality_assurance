@@ -1,0 +1,856 @@
+2025-10-13 08:55:40,630 DEBUG cd devBench && python3 -m venv env
+2025-10-13 08:55:44,026 DEBUG cd devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade pip
+2025-10-13 08:55:47,163 DEBUG cd devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet wheel
+2025-10-13 08:55:47,842 LOG Getting frappe
+2025-10-13 08:55:47,842 DEBUG cd devBench/apps && git clone https://github.com/frappe/frappe.git  --depth 1 --origin upstream
+2025-10-13 08:55:57,769 LOG Installing frappe
+2025-10-13 08:55:57,774 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/frappe 
+2025-10-13 08:56:26,604 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && yarn install --check-files
+2025-10-13 08:56:43,264 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe:
+2025-10-13 08:56:43,476 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe: executed with exit code 2
+2025-10-13 08:56:43,476 WARNING restarting supervisor group `frappe:` failed. Use `bench restart` to retry.
+2025-10-13 08:56:43,476 DEBUG cd devBench && bench build
+2025-10-13 08:56:43,598 INFO /home/gurup/.local/bin/bench build
+2025-10-13 08:57:12,709 LOG setting up backups
+2025-10-13 08:57:12,723 LOG backups were set up
+2025-10-13 08:57:12,723 INFO Bench devBench initialized
+2025-10-13 08:57:53,765 INFO /home/gurup/.local/bin/bench new-site grrdatasys.local
+2025-10-13 08:58:48,806 INFO /home/gurup/.local/bin/bench --site grrdatasys.local add-to-hosts
+2025-10-13 09:06:08,533 INFO /home/gurup/.local/bin/bench --site grrdatasys.local serve
+2025-10-13 09:06:24,654 INFO /home/gurup/.local/bin/bench --site grrdatasys.local serve
+2025-10-13 12:00:01,572 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-14 06:00:01,700 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-14 07:54:09,120 INFO /home/gurup/.local/bin/bench start
+2025-10-14 07:54:09,326 INFO /home/gurup/.local/bin/bench schedule
+2025-10-14 07:54:09,330 INFO /home/gurup/.local/bin/bench worker
+2025-10-14 07:54:09,343 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-10-14 07:54:09,345 INFO /home/gurup/.local/bin/bench watch
+2025-10-14 07:55:57,266 INFO /home/gurup/.local/bin/bench new-site aql-havara
+2025-10-14 07:56:36,133 INFO /home/gurup/.local/bin/bench new-site aql-havara
+2025-10-14 07:58:06,108 INFO /home/gurup/.local/bin/bench --site aql-havara add-to-hosts
+2025-10-14 07:58:32,526 INFO /home/gurup/.local/bin/bench use sql-havara
+2025-10-14 07:58:40,661 INFO /home/gurup/.local/bin/bench use aql-havara
+2025-10-14 08:10:05,131 INFO /home/gurup/.local/bin/bench get-app https://github.com/frappe/erpnext.git
+2025-10-14 08:10:05,141 LOG Getting erpnext
+2025-10-14 08:10:05,141 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git  --depth 1 --origin upstream
+2025-10-14 08:10:14,316 LOG Installing erpnext
+2025-10-14 08:10:14,316 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/erpnext 
+2025-10-14 08:10:28,981 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && yarn install --check-files
+2025-10-14 08:10:29,816 DEBUG bench build --app erpnext
+2025-10-14 08:10:29,911 INFO /home/gurup/.local/bin/bench build --app erpnext
+2025-10-14 08:10:35,790 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe:
+2025-10-14 08:10:35,936 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe: executed with exit code 2
+2025-10-14 08:10:35,936 WARNING restarting supervisor group `frappe:` failed. Use `bench restart` to retry.
+2025-10-14 08:18:49,212 INFO /home/gurup/.local/bin/bench --site aql-havara mariadb
+2025-10-14 12:00:00,971 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-15 08:43:59,323 INFO /home/gurup/.local/bin/bench start
+2025-10-15 08:43:59,549 INFO /home/gurup/.local/bin/bench schedule
+2025-10-15 08:43:59,550 INFO /home/gurup/.local/bin/bench worker
+2025-10-15 08:43:59,553 INFO /home/gurup/.local/bin/bench watch
+2025-10-15 08:43:59,553 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-10-15 08:46:11,412 INFO /home/gurup/.local/bin/bench --site aql-havara mariadb
+2025-10-15 09:34:52,957 INFO /home/gurup/.local/bin/bench restart
+2025-10-15 09:34:58,564 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe:
+2025-10-15 09:34:58,724 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe: executed with exit code 2
+2025-10-15 09:34:58,724 WARNING /home/gurup/.local/bin/bench restart executed with exit code 1
+2025-10-15 10:01:22,086 INFO /home/gurup/.local/bin/bench setup supervisor
+2025-10-15 10:01:22,308 LOG Updated supervisord.conf: 'chmod' changed from '0700                       ; sockef file mode (default 0700)' to '0760'
+2025-10-15 10:01:22,308 LOG Updated supervisord.conf: 'chown' changed from '' to 'gurup:gurup'
+2025-10-15 10:02:28,612 INFO /home/gurup/.local/bin/bench restart
+2025-10-15 10:02:34,117 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe:
+2025-10-15 10:02:34,266 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe: executed with exit code 2
+2025-10-15 10:02:34,266 WARNING /home/gurup/.local/bin/bench restart executed with exit code 1
+2025-10-15 10:02:48,160 INFO /home/gurup/.local/bin/bench setup supervisor
+2025-10-15 10:02:48,303 LOG Updated supervisord.conf: 'chmod' changed from '0700                       ; sockef file mode (default 0700)' to '0760'
+2025-10-15 10:02:48,303 LOG Updated supervisord.conf: 'chown' changed from '' to 'gurup:gurup'
+2025-10-15 10:03:52,591 INFO /home/gurup/.local/bin/bench restart
+2025-10-15 10:03:52,882 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe:
+2025-10-15 10:03:53,029 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe: executed with exit code 2
+2025-10-15 10:03:53,029 WARNING /home/gurup/.local/bin/bench restart executed with exit code 1
+2025-10-15 10:18:31,914 INFO /home/gurup/.local/bin/bench execute frappe.enqueue --args print('RabbitMQ connection successful'/mnt/c/Users/gurup/Downloads/Day4-videos/mergevids.py')
+2025-10-15 10:19:31,682 INFO /home/gurup/.local/bin/bench execute frappe.enqueue --args print('RabbitMQ connection successful')
+2025-10-15 10:27:04,527 INFO /home/gurup/.local/bin/bench console
+2025-10-15 10:55:21,429 INFO /home/gurup/.local/bin/bench worker
+2025-10-15 12:00:02,116 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-17 06:00:02,162 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-17 06:43:22,438 INFO /home/gurup/.local/bin/bench start
+2025-10-17 06:43:22,700 INFO /home/gurup/.local/bin/bench watch
+2025-10-17 06:43:22,705 INFO /home/gurup/.local/bin/bench worker
+2025-10-17 06:43:22,717 INFO /home/gurup/.local/bin/bench schedule
+2025-10-17 06:43:22,720 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-10-17 18:00:02,140 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-18 06:00:01,434 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-19 15:07:15,436 INFO /home/gurup/.local/bin/bench start
+2025-10-19 15:07:15,655 INFO /home/gurup/.local/bin/bench schedule
+2025-10-19 15:07:15,655 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-10-19 15:07:15,656 INFO /home/gurup/.local/bin/bench watch
+2025-10-19 15:07:15,662 INFO /home/gurup/.local/bin/bench worker
+2025-10-20 08:32:26,915 INFO /home/gurup/.local/bin/bench start
+2025-10-20 08:32:27,233 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-10-20 08:32:27,237 INFO /home/gurup/.local/bin/bench watch
+2025-10-20 08:32:27,243 INFO /home/gurup/.local/bin/bench schedule
+2025-10-20 08:32:27,256 INFO /home/gurup/.local/bin/bench worker
+2025-10-20 08:36:58,299 INFO /home/gurup/.local/bin/bench --site aql-havara set-config developer_mode 1
+2025-10-20 08:37:58,453 INFO /home/gurup/.local/bin/bench --site aql-havara install-app erpnext
+2025-10-22 08:08:48,578 INFO /home/gurup/.local/bin/bench start
+2025-10-22 08:08:48,844 INFO /home/gurup/.local/bin/bench worker
+2025-10-22 08:08:48,844 INFO /home/gurup/.local/bin/bench schedule
+2025-10-22 08:08:48,847 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-10-22 08:08:48,861 INFO /home/gurup/.local/bin/bench watch
+2025-10-22 12:00:02,113 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-23 05:20:52,875 INFO /home/gurup/.local/bin/bench start
+2025-10-23 05:20:53,193 INFO /home/gurup/.local/bin/bench worker
+2025-10-23 05:20:53,196 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-10-23 05:20:53,199 INFO /home/gurup/.local/bin/bench watch
+2025-10-23 05:20:53,201 INFO /home/gurup/.local/bin/bench schedule
+2025-10-23 05:23:45,690 INFO /home/gurup/.local/bin/bench --site aql-havara install-app erpnext
+2025-10-23 05:25:21,534 INFO /home/gurup/.local/bin/bench --site aql-havara remove-app erpnext
+2025-10-23 05:25:21,543 WARNING /home/gurup/.local/bin/bench --site aql-havara remove-app erpnext executed with exit code 2
+2025-10-23 05:27:37,139 INFO /home/gurup/.local/bin/bench --site aql-havara uninstall-app erpnext
+2025-10-23 05:28:32,464 INFO /home/gurup/.local/bin/bench --site aql-havara install-app erpnext
+2025-10-23 05:28:50,414 INFO /home/gurup/.local/bin/bench --site aql-havara uninstall-app erpnext
+2025-10-23 05:29:20,984 INFO /home/gurup/.local/bin/bench --site aql-havara install-app erpnext
+2025-10-23 06:00:01,575 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-24 06:00:01,979 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-24 12:00:02,141 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-25 06:00:00,830 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-27 06:00:01,428 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-27 07:17:43,767 INFO /home/gurup/.local/bin/bench start
+2025-10-27 07:17:44,026 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-10-27 07:17:44,031 INFO /home/gurup/.local/bin/bench schedule
+2025-10-27 07:17:44,036 INFO /home/gurup/.local/bin/bench watch
+2025-10-27 07:17:44,044 INFO /home/gurup/.local/bin/bench worker
+2025-10-27 12:00:01,653 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-28 06:00:01,661 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-28 12:00:01,964 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-29 06:00:01,929 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-30 06:28:01,138 INFO /home/gurup/.local/bin/bench start
+2025-10-30 06:28:01,390 INFO /home/gurup/.local/bin/bench worker
+2025-10-30 06:28:01,396 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-10-30 06:28:01,402 INFO /home/gurup/.local/bin/bench schedule
+2025-10-30 06:28:01,410 INFO /home/gurup/.local/bin/bench watch
+2025-10-30 12:00:02,254 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-30 18:00:01,828 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-31 00:00:01,173 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-10-31 06:00:02,001 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-03 07:25:54,753 INFO /home/gurup/.local/bin/bench start
+2025-11-03 07:25:54,987 INFO /home/gurup/.local/bin/bench worker
+2025-11-03 07:25:54,987 INFO /home/gurup/.local/bin/bench schedule
+2025-11-03 07:25:54,988 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-11-03 07:25:54,998 INFO /home/gurup/.local/bin/bench watch
+2025-11-03 12:00:00,594 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-04 06:29:11,663 INFO /home/gurup/.local/bin/bench start
+2025-11-04 06:29:11,883 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-11-04 06:29:11,892 INFO /home/gurup/.local/bin/bench watch
+2025-11-04 06:29:11,901 INFO /home/gurup/.local/bin/bench schedule
+2025-11-04 06:29:11,904 INFO /home/gurup/.local/bin/bench worker
+2025-11-05 06:00:01,873 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-06 06:00:01,555 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-06 12:00:01,447 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-07 06:00:02,203 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-08 12:00:02,211 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-10 05:38:01,868 INFO /home/gurup/.local/bin/bench start
+2025-11-10 05:38:02,157 INFO /home/gurup/.local/bin/bench watch
+2025-11-10 05:38:02,163 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-11-10 05:38:02,168 INFO /home/gurup/.local/bin/bench schedule
+2025-11-10 05:38:02,174 INFO /home/gurup/.local/bin/bench worker
+2025-11-10 05:56:41,280 INFO /home/gurup/.local/bin/bench --site aql-havara mariadb
+2025-11-10 06:00:01,224 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-10 12:00:01,846 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-12 06:00:01,337 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-12 10:43:32,288 INFO /home/gurup/.local/bin/bench start
+2025-11-12 10:43:32,848 INFO /home/gurup/.local/bin/bench schedule
+2025-11-12 10:43:32,848 INFO /home/gurup/.local/bin/bench worker
+2025-11-12 10:43:32,852 INFO /home/gurup/.local/bin/bench watch
+2025-11-12 10:43:32,879 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-11-12 12:00:02,220 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-14 06:00:01,455 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-16 06:00:01,607 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-18 10:40:40,889 INFO /home/gurup/.local/bin/bench start
+2025-11-18 10:40:41,146 INFO /home/gurup/.local/bin/bench schedule
+2025-11-18 10:40:41,149 INFO /home/gurup/.local/bin/bench worker
+2025-11-18 10:40:41,153 INFO /home/gurup/.local/bin/bench watch
+2025-11-18 10:40:41,158 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-11-18 12:00:02,050 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-26 05:05:55,093 INFO /home/gurup/.local/bin/bench start
+2025-11-26 05:05:55,317 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-11-26 05:05:55,321 INFO /home/gurup/.local/bin/bench watch
+2025-11-26 05:05:55,321 INFO /home/gurup/.local/bin/bench schedule
+2025-11-26 05:05:55,328 INFO /home/gurup/.local/bin/bench worker
+2025-11-26 05:10:04,630 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git
+2025-11-26 05:10:04,639 LOG Getting aql_quality_assurance
+2025-11-26 05:10:04,639 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-26 05:10:05,505 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-26 05:10:05,505 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-26 05:10:03,721 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-26 05:12:42,454 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git --branch develop
+2025-11-26 05:12:42,463 LOG Getting aql_quality_assurance
+2025-11-26 05:12:42,463 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git --branch develop --depth 1 --origin upstream
+2025-11-26 05:12:43,330 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git --branch develop --depth 1 --origin upstream executed with exit code 128
+2025-11-26 05:12:43,330 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git --branch develop executed with exit code 1
+2025-11-26 05:12:43,517 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-26 05:19:31,958 INFO /home/gurup/.local/bin/bench get-app git@github.com:havaratech/aql_quality_assurance.git --branch develop
+2025-11-26 05:19:31,967 LOG Getting aql_quality_assurance
+2025-11-26 05:19:31,967 DEBUG cd ./apps && git clone git@github.com:havaratech/aql_quality_assurance.git --branch develop --depth 1 --origin upstream
+2025-11-26 05:19:53,798 WARNING cd ./apps && git clone git@github.com:havaratech/aql_quality_assurance.git --branch develop --depth 1 --origin upstream executed with exit code 128
+2025-11-26 05:19:53,798 WARNING /home/gurup/.local/bin/bench get-app git@github.com:havaratech/aql_quality_assurance.git --branch develop executed with exit code 1
+2025-11-26 05:19:53,969 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-26 05:24:10,569 INFO /home/gurup/.local/bin/bench get-app g.raj@havaratech.com:havaratech/aql_quality_assurance.git --branch develop
+2025-11-26 05:24:11,534 WARNING /home/gurup/.local/bin/bench get-app g.raj@havaratech.com:havaratech/aql_quality_assurance.git --branch develop executed with exit code 1
+2025-11-26 05:24:11,640 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-26 06:00:01,508 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-27 04:36:00,611 INFO /home/gurup/.local/bin/bench start
+2025-11-27 04:36:00,904 INFO /home/gurup/.local/bin/bench watch
+2025-11-27 04:36:00,905 INFO /home/gurup/.local/bin/bench schedule
+2025-11-27 04:36:00,905 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-11-27 04:36:00,913 INFO /home/gurup/.local/bin/bench worker
+2025-11-27 06:00:01,950 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-11-27 06:01:27,492 INFO /home/gurup/.local/bin/bench start
+2025-11-27 06:01:27,721 INFO /home/gurup/.local/bin/bench schedule
+2025-11-27 06:01:27,722 INFO /home/gurup/.local/bin/bench worker
+2025-11-27 06:01:27,722 INFO /home/gurup/.local/bin/bench watch
+2025-11-27 06:01:27,727 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-11-27 06:08:30,989 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git --branch develop
+2025-11-27 06:08:30,997 LOG Getting aql_quality_assurance
+2025-11-27 06:08:30,997 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git --branch develop --depth 1 --origin upstream
+2025-11-27 06:08:31,844 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git --branch develop --depth 1 --origin upstream executed with exit code 128
+2025-11-27 06:08:31,844 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git --branch develop executed with exit code 1
+2025-11-27 06:08:32,082 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 06:09:32,454 INFO /home/gurup/.local/bin/bench get-app g.raj@havaratech.com:havaratech https://github.com/havaratech/aql_quality_assurance.git --branch develop
+2025-11-27 06:09:32,463 LOG Getting aql_quality_assurance
+2025-11-27 06:09:32,463 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git --branch develop --depth 1 --origin upstream
+2025-11-27 06:09:33,265 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git --branch develop --depth 1 --origin upstream executed with exit code 128
+2025-11-27 06:09:33,265 WARNING /home/gurup/.local/bin/bench get-app g.raj@havaratech.com:havaratech https://github.com/havaratech/aql_quality_assurance.git --branch develop executed with exit code 1
+2025-11-27 06:09:33,446 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 06:13:45,314 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 06:13:45,322 LOG Getting aql_quality_assurance
+2025-11-27 06:13:45,322 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 06:13:46,079 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 06:13:46,080 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 06:13:46,286 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 06:20:23,521 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 06:20:23,532 LOG Getting aql_quality_assurance
+2025-11-27 06:20:23,532 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 06:20:24,414 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 06:20:24,414 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 06:20:24,619 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 06:20:53,344 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git --depth 1 --origin upstream
+2025-11-27 06:20:53,357 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git --depth 1 --origin upstream executed with exit code 2
+2025-11-27 06:20:53,755 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 06:28:35,714 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git --depth 1 --origin upstream
+2025-11-27 06:28:35,726 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git --depth 1 --origin upstream executed with exit code 2
+2025-11-27 06:28:35,953 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 06:28:44,757 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 06:28:44,765 LOG Getting aql_quality_assurance
+2025-11-27 06:28:44,765 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 06:28:45,665 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 06:28:45,666 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 06:28:45,867 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 06:48:09,355 INFO /home/gurup/.local/bin/bench get-app aql_quality_assurance https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 06:48:09,365 LOG Getting aql_quality_assurance
+2025-11-27 06:48:09,365 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 06:48:10,250 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 06:48:10,250 WARNING /home/gurup/.local/bin/bench get-app aql_quality_assurance https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 06:48:10,449 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 06:50:37,996 INFO /home/gurup/.local/bin/bench update
+2025-11-27 06:50:41,283 WARNING shallow_clone is set in your bench config.
+However without passing the --reset flag, your repositories will be unshallowed.
+To avoid this, cancel this operation and run `bench update --reset`.
+
+Consider the consequences of `git reset --hard` on your apps before you run that.
+To avoid seeing this warning, set shallow_clone to false in your common_site_config.json
+		
+2025-11-27 06:50:56,900 WARNING /home/gurup/.local/bin/bench update executed with exit code 1
+2025-11-27 06:50:57,157 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 06:51:22,530 INFO /home/gurup/.local/bin/bench --version
+2025-11-27 06:54:03,228 INFO /home/gurup/.local/bin/bench update
+2025-11-27 06:54:05,921 WARNING shallow_clone is set in your bench config.
+However without passing the --reset flag, your repositories will be unshallowed.
+To avoid this, cancel this operation and run `bench update --reset`.
+
+Consider the consequences of `git reset --hard` on your apps before you run that.
+To avoid seeing this warning, set shallow_clone to false in your common_site_config.json
+		
+2025-11-27 06:54:19,555 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && git fetch upstream --unshallow
+2025-11-27 06:55:13,185 LOG pulling frappe
+2025-11-27 06:55:13,186 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && git pull  upstream develop
+2025-11-27 06:55:14,830 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && find . -name "*.pyc" -delete
+2025-11-27 06:55:15,522 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && git fetch upstream --unshallow
+2025-11-27 06:57:20,627 LOG pulling erpnext
+2025-11-27 06:57:20,627 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && git pull  upstream develop
+2025-11-27 06:57:23,127 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && find . -name "*.pyc" -delete
+2025-11-27 06:57:23,212 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade pip
+2025-11-27 06:57:25,726 LOG Installing frappe
+2025-11-27 06:57:25,730 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/frappe 
+2025-11-27 06:57:38,084 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && yarn install --check-files
+2025-11-27 06:57:47,227 LOG Installing erpnext
+2025-11-27 06:57:47,228 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/erpnext 
+2025-11-27 06:57:49,020 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && yarn install --check-files
+2025-11-27 06:59:08,881 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe:
+2025-11-27 06:59:09,030 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe: executed with exit code 2
+2025-11-27 06:59:09,030 WARNING /home/gurup/.local/bin/bench update executed with exit code 1
+2025-11-27 06:59:09,288 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:03:29,520 INFO /home/gurup/.local/bin/bench update
+2025-11-27 07:03:30,528 WARNING shallow_clone is set in your bench config.
+However without passing the --reset flag, your repositories will be unshallowed.
+To avoid this, cancel this operation and run `bench update --reset`.
+
+Consider the consequences of `git reset --hard` on your apps before you run that.
+To avoid seeing this warning, set shallow_clone to false in your common_site_config.json
+		
+2025-11-27 07:03:44,386 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && git fetch upstream --unshallow
+2025-11-27 07:03:49,479 LOG pulling frappe
+2025-11-27 07:03:49,480 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && git pull  upstream develop
+2025-11-27 07:03:50,291 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && find . -name "*.pyc" -delete
+2025-11-27 07:03:50,434 LOG pulling erpnext
+2025-11-27 07:03:50,434 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && git pull  upstream develop
+2025-11-27 07:03:51,340 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && find . -name "*.pyc" -delete
+2025-11-27 07:03:51,418 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade pip
+2025-11-27 07:03:52,204 LOG Installing frappe
+2025-11-27 07:03:52,206 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/frappe 
+2025-11-27 07:03:58,443 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && yarn install --check-files
+2025-11-27 07:04:01,264 LOG Installing erpnext
+2025-11-27 07:04:01,264 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/erpnext 
+2025-11-27 07:04:02,965 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && yarn install --check-files
+2025-11-27 07:04:36,871 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe:
+2025-11-27 07:04:37,057 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe: executed with exit code 2
+2025-11-27 07:04:37,058 WARNING /home/gurup/.local/bin/bench update executed with exit code 1
+2025-11-27 07:04:37,250 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:05:15,364 INFO /home/gurup/.local/bin/bench get-app --branch develop aql_quality_assurance https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 07:05:15,375 LOG Getting aql_quality_assurance
+2025-11-27 07:05:15,375 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git --branch develop --depth 1 --origin upstream
+2025-11-27 07:05:16,232 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git --branch develop --depth 1 --origin upstream executed with exit code 128
+2025-11-27 07:05:16,232 WARNING /home/gurup/.local/bin/bench get-app --branch develop aql_quality_assurance https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 07:05:16,377 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:06:33,592 INFO /home/gurup/.local/bin/bench start
+2025-11-27 07:06:33,819 INFO /home/gurup/.local/bin/bench worker
+2025-11-27 07:06:33,822 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-11-27 07:06:33,828 INFO /home/gurup/.local/bin/bench watch
+2025-11-27 07:06:33,830 INFO /home/gurup/.local/bin/bench schedule
+2025-11-27 07:07:34,302 INFO /home/gurup/.local/bin/bench update
+2025-11-27 07:07:35,587 WARNING shallow_clone is set in your bench config.
+However without passing the --reset flag, your repositories will be unshallowed.
+To avoid this, cancel this operation and run `bench update --reset`.
+
+Consider the consequences of `git reset --hard` on your apps before you run that.
+To avoid seeing this warning, set shallow_clone to false in your common_site_config.json
+		
+2025-11-27 07:07:49,355 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && git fetch upstream --unshallow
+2025-11-27 07:08:53,681 LOG pulling frappe
+2025-11-27 07:08:53,681 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && git pull  upstream develop
+2025-11-27 07:08:54,543 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && find . -name "*.pyc" -delete
+2025-11-27 07:08:54,655 LOG pulling erpnext
+2025-11-27 07:08:54,656 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && git pull  upstream develop
+2025-11-27 07:08:55,497 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && find . -name "*.pyc" -delete
+2025-11-27 07:08:55,572 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade pip
+2025-11-27 07:08:56,354 LOG Installing frappe
+2025-11-27 07:08:56,355 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/frappe 
+2025-11-27 07:09:02,701 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && yarn install --check-files
+2025-11-27 07:09:05,581 LOG Installing erpnext
+2025-11-27 07:09:05,581 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/erpnext 
+2025-11-27 07:09:07,227 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && yarn install --check-files
+2025-11-27 07:11:14,641 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe:
+2025-11-27 07:11:14,787 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe: executed with exit code 2
+2025-11-27 07:11:14,787 WARNING /home/gurup/.local/bin/bench update executed with exit code 1
+2025-11-27 07:11:15,001 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:14:07,610 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 07:14:07,619 LOG Getting aql_quality_assurance
+2025-11-27 07:14:07,619 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 07:14:53,754 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 07:14:53,755 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 07:14:53,958 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:15:08,413 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 07:15:08,421 LOG Getting aql_quality_assurance
+2025-11-27 07:15:08,421 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 07:15:37,701 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 07:15:37,702 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 07:15:37,897 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:23:59,018 INFO /home/gurup/.local/bin/bench get-app git@github.com:havaratech/aql_quality_assurance.git
+2025-11-27 07:23:59,029 LOG Getting aql_quality_assurance
+2025-11-27 07:23:59,029 DEBUG cd ./apps && git clone git@github.com:havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 07:24:00,299 WARNING cd ./apps && git clone git@github.com:havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 07:24:00,300 WARNING /home/gurup/.local/bin/bench get-app git@github.com:havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 07:24:00,542 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:25:10,471 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 07:25:10,482 LOG Getting aql_quality_assurance
+2025-11-27 07:25:10,482 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 07:25:51,567 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 07:25:51,567 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 07:25:51,796 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:28:40,345 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 07:28:40,357 LOG Getting aql_quality_assurance
+2025-11-27 07:28:40,357 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 07:29:40,473 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 07:29:40,473 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 07:29:40,646 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:32:02,178 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 07:32:02,189 LOG Getting aql_quality_assurance
+2025-11-27 07:32:02,189 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 07:32:20,443 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 07:32:20,444 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 07:32:20,854 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:32:58,377 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 07:32:58,385 LOG Getting aql_quality_assurance
+2025-11-27 07:32:58,385 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 07:33:10,260 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 07:33:10,261 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 07:33:10,441 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:34:10,746 INFO /home/gurup/.local/bin/bench get-app git@github.com:havaratech/aql_quality_assurance.git
+2025-11-27 07:34:10,756 LOG Getting aql_quality_assurance
+2025-11-27 07:34:10,756 DEBUG cd ./apps && git clone git@github.com:havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 07:34:12,047 WARNING cd ./apps && git clone git@github.com:havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 07:34:12,048 WARNING /home/gurup/.local/bin/bench get-app git@github.com:havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 07:34:12,262 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:35:25,367 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 07:35:25,378 LOG Getting aql_quality_assurance
+2025-11-27 07:35:25,379 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 07:35:52,768 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 07:35:52,768 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 07:35:53,001 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:42:25,003 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 07:42:25,014 LOG Getting aql_quality_assurance
+2025-11-27 07:42:25,014 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 07:43:19,344 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 07:43:19,344 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 07:43:19,530 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:53:54,352 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 07:53:54,363 LOG Getting aql_quality_assurance
+2025-11-27 07:53:54,363 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 07:54:44,982 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 07:54:44,983 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 07:54:45,194 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:55:46,474 INFO /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git
+2025-11-27 07:55:46,485 LOG Getting aql_quality_assurance
+2025-11-27 07:55:46,485 DEBUG cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 07:56:52,533 WARNING cd ./apps && git clone https://github.com/havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 07:56:52,534 WARNING /home/gurup/.local/bin/bench get-app https://github.com/havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 07:56:52,744 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 07:57:44,599 INFO /home/gurup/.local/bin/bench get-app git@github.com:havaratech/aql_quality_assurance.git
+2025-11-27 07:57:44,610 LOG Getting aql_quality_assurance
+2025-11-27 07:57:44,610 DEBUG cd ./apps && git clone git@github.com:havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 07:57:45,924 WARNING cd ./apps && git clone git@github.com:havaratech/aql_quality_assurance.git  --depth 1 --origin upstream executed with exit code 128
+2025-11-27 07:57:45,924 WARNING /home/gurup/.local/bin/bench get-app git@github.com:havaratech/aql_quality_assurance.git executed with exit code 1
+2025-11-27 07:57:46,131 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-11-27 08:05:46,323 INFO /home/gurup/.local/bin/bench get-app git@github.com:havaratech/aql_quality_assurance.git
+2025-11-27 08:05:46,334 LOG Getting aql_quality_assurance
+2025-11-27 08:05:46,334 DEBUG cd ./apps && git clone git@github.com:havaratech/aql_quality_assurance.git  --depth 1 --origin upstream
+2025-11-27 08:05:49,346 LOG Installing aql_quality_assurance
+2025-11-27 08:05:49,346 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/aql_quality_assurance 
+2025-11-27 08:05:51,248 DEBUG bench build --app aql_quality_assurance
+2025-11-27 08:05:51,346 INFO /home/gurup/.local/bin/bench build --app aql_quality_assurance
+2025-11-27 08:06:04,397 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe:
+2025-11-27 08:06:04,545 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe: executed with exit code 2
+2025-11-27 08:06:04,545 WARNING restarting supervisor group `frappe:` failed. Use `bench restart` to retry.
+2025-11-27 08:06:04,766 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-12-02 06:05:22,080 INFO /home/gurup/.local/bin/bench start
+2025-12-02 06:05:22,301 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-12-02 06:05:22,310 INFO /home/gurup/.local/bin/bench watch
+2025-12-02 06:05:22,313 INFO /home/gurup/.local/bin/bench worker
+2025-12-02 06:05:22,315 INFO /home/gurup/.local/bin/bench schedule
+2025-12-02 06:15:17,320 INFO /home/gurup/.local/bin/bench get-app erpnext https://github.com/frappe/erpnext.git
+2025-12-02 06:15:32,800 INFO App moved from apps/erpnext to archived/apps/erpnext-2025-12-02
+2025-12-02 06:15:32,805 LOG Getting erpnext
+2025-12-02 06:15:32,805 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git  --depth 1 --origin upstream
+2025-12-02 06:15:40,260 LOG Installing erpnext
+2025-12-02 06:15:40,261 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/erpnext 
+2025-12-02 06:15:39,881 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && yarn install --check-files
+2025-12-02 06:15:41,088 DEBUG bench build --app erpnext
+2025-12-02 06:15:41,191 INFO /home/gurup/.local/bin/bench build --app erpnext
+2025-12-02 06:15:53,491 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe:
+2025-12-02 06:15:53,643 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe: executed with exit code 2
+2025-12-02 06:15:53,643 WARNING restarting supervisor group `frappe:` failed. Use `bench restart` to retry.
+2025-12-02 06:15:54,146 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-12-02 06:16:36,110 INFO /home/gurup/.local/bin/bench start
+2025-12-02 06:16:36,325 INFO /home/gurup/.local/bin/bench worker
+2025-12-02 06:16:36,329 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-12-02 06:16:36,331 INFO /home/gurup/.local/bin/bench watch
+2025-12-02 06:16:36,331 INFO /home/gurup/.local/bin/bench schedule
+2025-12-02 06:16:54,832 INFO /home/gurup/.local/bin/bench restart
+2025-12-02 06:16:55,155 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe:
+2025-12-02 06:16:55,315 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe: executed with exit code 2
+2025-12-02 06:16:55,315 WARNING /home/gurup/.local/bin/bench restart executed with exit code 1
+2025-12-02 06:16:55,561 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-12-02 06:18:25,423 INFO /home/gurup/.local/bin/bench restart
+2025-12-02 06:18:31,785 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe:
+2025-12-02 06:18:31,944 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe: executed with exit code 2
+2025-12-02 06:18:31,944 WARNING /home/gurup/.local/bin/bench restart executed with exit code 1
+2025-12-02 06:18:32,154 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-12-02 06:18:58,527 INFO /home/gurup/.local/bin/bench update
+2025-12-02 06:19:02,302 WARNING shallow_clone is set in your bench config.
+However without passing the --reset flag, your repositories will be unshallowed.
+To avoid this, cancel this operation and run `bench update --reset`.
+
+Consider the consequences of `git reset --hard` on your apps before you run that.
+To avoid seeing this warning, set shallow_clone to false in your common_site_config.json
+		
+2025-12-02 06:19:15,446 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && git fetch upstream --unshallow
+2025-12-02 06:19:19,036 LOG pulling frappe
+2025-12-02 06:19:19,036 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && git pull  upstream develop
+2025-12-02 06:19:20,388 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && find . -name "*.pyc" -delete
+2025-12-02 06:19:20,544 DEBUG cd /home/gurup/frappe-projects/devBench/apps/aql_quality_assurance && git fetch upstream --unshallow
+2025-12-02 06:19:23,763 LOG pulling aql_quality_assurance
+2025-12-02 06:19:23,763 DEBUG cd /home/gurup/frappe-projects/devBench/apps/aql_quality_assurance && git pull  upstream develop
+2025-12-02 06:19:26,862 DEBUG cd /home/gurup/frappe-projects/devBench/apps/aql_quality_assurance && find . -name "*.pyc" -delete
+2025-12-02 06:19:26,869 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && git fetch upstream --unshallow
+2025-12-02 06:22:44,201 LOG pulling erpnext
+2025-12-02 06:22:44,201 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && git pull  upstream develop
+2025-12-02 06:22:45,051 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && find . -name "*.pyc" -delete
+2025-12-02 06:22:45,086 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade pip
+2025-12-02 06:22:45,891 LOG Installing frappe
+2025-12-02 06:22:45,892 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/frappe 
+2025-12-02 06:22:53,199 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && yarn install --check-files
+2025-12-02 06:22:56,446 LOG Installing aql_quality_assurance
+2025-12-02 06:22:56,446 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/aql_quality_assurance 
+2025-12-02 06:22:58,287 LOG Installing erpnext
+2025-12-02 06:22:58,287 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/erpnext 
+2025-12-02 06:23:00,253 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && yarn install --check-files
+2025-12-02 06:23:01,921 WARNING /home/gurup/.local/bin/bench update executed with exit code 1
+2025-12-02 06:23:02,097 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-12-02 06:23:35,204 INFO /home/gurup/.local/bin/bench start
+2025-12-02 06:23:35,422 INFO /home/gurup/.local/bin/bench schedule
+2025-12-02 06:23:35,422 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-12-02 06:23:35,433 INFO /home/gurup/.local/bin/bench watch
+2025-12-02 06:23:35,438 INFO /home/gurup/.local/bin/bench worker
+2025-12-02 06:25:12,683 INFO /home/gurup/.local/bin/bench update
+2025-12-02 06:25:14,096 WARNING shallow_clone is set in your bench config.
+However without passing the --reset flag, your repositories will be unshallowed.
+To avoid this, cancel this operation and run `bench update --reset`.
+
+Consider the consequences of `git reset --hard` on your apps before you run that.
+To avoid seeing this warning, set shallow_clone to false in your common_site_config.json
+		
+2025-12-02 06:25:28,111 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && git fetch upstream --unshallow
+2025-12-02 06:26:52,592 LOG pulling frappe
+2025-12-02 06:26:52,592 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && git pull  upstream develop
+2025-12-02 06:26:53,822 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && find . -name "*.pyc" -delete
+2025-12-02 06:26:53,921 LOG pulling aql_quality_assurance
+2025-12-02 06:26:53,921 DEBUG cd /home/gurup/frappe-projects/devBench/apps/aql_quality_assurance && git pull  upstream develop
+2025-12-02 06:26:56,893 DEBUG cd /home/gurup/frappe-projects/devBench/apps/aql_quality_assurance && find . -name "*.pyc" -delete
+2025-12-02 06:26:56,903 LOG pulling erpnext
+2025-12-02 06:26:56,903 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && git pull  upstream develop
+2025-12-02 06:26:58,145 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && find . -name "*.pyc" -delete
+2025-12-02 06:26:58,175 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade pip
+2025-12-02 06:26:59,043 LOG Installing frappe
+2025-12-02 06:26:59,044 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/frappe 
+2025-12-02 06:27:05,927 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && yarn install --check-files
+2025-12-02 06:27:06,443 LOG Installing aql_quality_assurance
+2025-12-02 06:27:06,443 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/aql_quality_assurance 
+2025-12-02 06:27:08,268 LOG Installing erpnext
+2025-12-02 06:27:08,268 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/erpnext 
+2025-12-02 06:27:10,092 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && yarn install --check-files
+2025-12-02 06:27:59,434 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe:
+2025-12-02 06:27:59,592 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart frappe: executed with exit code 2
+2025-12-02 06:27:59,593 WARNING /home/gurup/.local/bin/bench update executed with exit code 1
+2025-12-02 06:28:00,040 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-12-02 06:33:06,128 INFO /home/gurup/.local/bin/bench setup supervisor
+2025-12-02 06:33:06,299 LOG Updated supervisord.conf: 'chmod' changed from '0700                       ; sockef file mode (default 0700)' to '0760'
+2025-12-02 06:33:06,299 LOG Updated supervisord.conf: 'chown' changed from '' to 'gurup:gurup'
+2025-12-02 06:33:11,179 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-12-02 06:33:11,747 INFO /home/gurup/.local/bin/bench schedule
+2025-12-02 06:33:11,751 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-02 06:33:11,763 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-02 06:33:13,269 INFO /home/gurup/.local/bin/bench schedule
+2025-12-02 06:33:13,282 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-02 06:33:13,293 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-02 06:33:31,173 INFO /home/gurup/.local/bin/bench start
+2025-12-02 06:33:55,860 INFO /home/gurup/.local/bin/bench update
+2025-12-02 06:33:56,940 WARNING shallow_clone is set in your bench config.
+However without passing the --reset flag, your repositories will be unshallowed.
+To avoid this, cancel this operation and run `bench update --reset`.
+
+Consider the consequences of `git reset --hard` on your apps before you run that.
+To avoid seeing this warning, set shallow_clone to false in your common_site_config.json
+		
+2025-12-02 06:34:08,094 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && git fetch upstream --unshallow
+2025-12-02 06:34:14,285 LOG pulling frappe
+2025-12-02 06:34:14,285 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && git pull  upstream develop
+2025-12-02 06:34:15,176 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && find . -name "*.pyc" -delete
+2025-12-02 06:34:15,299 LOG pulling aql_quality_assurance
+2025-12-02 06:34:15,300 DEBUG cd /home/gurup/frappe-projects/devBench/apps/aql_quality_assurance && git pull  upstream develop
+2025-12-02 06:34:18,332 DEBUG cd /home/gurup/frappe-projects/devBench/apps/aql_quality_assurance && find . -name "*.pyc" -delete
+2025-12-02 06:34:18,342 LOG pulling erpnext
+2025-12-02 06:34:18,342 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && git pull  upstream develop
+2025-12-02 06:34:19,270 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && find . -name "*.pyc" -delete
+2025-12-02 06:34:19,354 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade pip
+2025-12-02 06:34:20,174 LOG Installing frappe
+2025-12-02 06:34:20,175 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/frappe 
+2025-12-02 06:34:26,739 DEBUG cd /home/gurup/frappe-projects/devBench/apps/frappe && yarn install --check-files
+2025-12-02 06:34:29,727 LOG Installing aql_quality_assurance
+2025-12-02 06:34:29,727 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/aql_quality_assurance 
+2025-12-02 06:34:31,500 LOG Installing erpnext
+2025-12-02 06:34:31,500 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/erpnext 
+2025-12-02 06:34:30,818 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && yarn install --check-files
+2025-12-02 06:35:02,272 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart devBench-web:
+2025-12-02 06:35:04,925 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart devBench-workers:
+2025-12-02 06:35:05,390 INFO /home/gurup/.local/bin/bench schedule
+2025-12-02 06:35:05,393 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-02 06:35:05,419 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-02 06:35:07,177 INFO A newer version of bench is available: 5.25.11 → 5.27.0
+2025-12-02 06:36:58,258 INFO /home/gurup/.local/bin/bench start
+2025-12-02 06:37:22,811 INFO /home/gurup/.local/bin/bench restart
+2025-12-02 06:37:28,752 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart devBench-web:
+2025-12-02 06:37:31,499 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart devBench-workers:
+2025-12-02 06:37:29,375 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-02 06:37:29,375 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-02 06:37:29,377 INFO /home/gurup/.local/bin/bench schedule
+2025-12-02 06:37:36,537 INFO /home/gurup/.local/bin/bench start
+2025-12-02 06:38:08,391 INFO /home/gurup/.local/bin/bench stop all
+2025-12-02 06:38:15,663 INFO /home/gurup/.local/bin/bench stopall
+2025-12-02 06:38:23,769 INFO /home/gurup/.local/bin/bench restart all
+2025-12-02 06:38:23,781 WARNING /home/gurup/.local/bin/bench restart all executed with exit code 2
+2025-12-02 06:38:29,717 INFO /home/gurup/.local/bin/bench restartall
+2025-12-02 06:41:40,597 INFO /home/gurup/.local/bin/bench start
+2025-12-02 06:42:49,864 INFO /home/gurup/.local/bin/bench start
+2025-12-02 06:42:50,066 INFO /home/gurup/.local/bin/bench schedule
+2025-12-02 06:42:50,074 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-12-02 06:42:50,080 INFO /home/gurup/.local/bin/bench watch
+2025-12-02 06:42:50,089 INFO /home/gurup/.local/bin/bench worker
+2025-12-02 06:47:17,505 INFO /home/gurup/.local/bin/bench --site aql-havara install-app aql_quality_assurance
+2025-12-02 06:51:50,674 INFO /home/gurup/.local/bin/bench --site aql-havara list-apps
+2025-12-02 07:30:51,750 INFO /home/gurup/.local/bin/bench --aql-havara install-app erpnext
+2025-12-02 07:31:18,253 INFO /home/gurup/.local/bin/bench --site aql-havara install-app erpnext
+2025-12-02 08:18:42,070 INFO /home/gurup/.local/bin/bench get-app erpnext https://github.com/frappe/erpnext.git
+2025-12-02 08:18:45,401 INFO App moved from apps/erpnext to archived/apps/erpnext-2025-12-02_1
+2025-12-02 08:18:45,404 LOG Getting erpnext
+2025-12-02 08:18:45,405 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git  --depth 1 --origin upstream
+2025-12-02 08:18:53,313 LOG Installing erpnext
+2025-12-02 08:18:53,313 DEBUG cd /home/gurup/frappe-projects/devBench && /home/gurup/frappe-projects/devBench/env/bin/python -m pip install --quiet --upgrade -e /home/gurup/frappe-projects/devBench/apps/erpnext 
+2025-12-02 08:18:56,912 DEBUG cd /home/gurup/frappe-projects/devBench/apps/erpnext && yarn install --check-files
+2025-12-02 08:18:57,408 DEBUG bench build --app erpnext
+2025-12-02 08:18:57,550 INFO /home/gurup/.local/bin/bench build --app erpnext
+2025-12-02 08:19:05,144 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart devBench-web:
+2025-12-02 08:19:07,302 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart devBench-web: executed with exit code 7
+2025-12-02 08:19:07,302 WARNING restarting supervisor group `devBench-web:` failed. Use `bench restart` to retry.
+2025-12-02 08:19:07,302 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart devBench-workers:
+2025-12-02 08:19:07,700 INFO /home/gurup/.local/bin/bench schedule
+2025-12-02 08:19:07,706 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-02 08:19:07,711 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-02 08:19:09,171 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart devBench-workers: executed with exit code 7
+2025-12-02 08:19:09,172 WARNING restarting supervisor group `devBench-workers:` failed. Use `bench restart` to retry.
+2025-12-02 08:19:21,741 INFO /home/gurup/.local/bin/bench restart
+2025-12-02 08:19:22,126 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart devBench-web:
+2025-12-02 08:19:25,323 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart devBench-web: executed with exit code 7
+2025-12-02 08:19:25,323 WARNING /home/gurup/.local/bin/bench restart executed with exit code 1
+2025-12-02 08:20:51,498 INFO /home/gurup/.local/bin/bench start
+2025-12-02 08:21:42,980 INFO /home/gurup/.local/bin/bench start
+2025-12-02 08:21:59,153 INFO /home/gurup/.local/bin/bench restart
+2025-12-02 08:21:59,491 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart devBench-web:
+2025-12-02 08:22:01,432 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart devBench-web: executed with exit code 7
+2025-12-02 08:22:01,433 WARNING /home/gurup/.local/bin/bench restart executed with exit code 1
+2025-12-02 08:22:40,035 INFO /home/gurup/.local/bin/bench start
+2025-12-02 08:22:57,888 INFO /home/gurup/.local/bin/bench restart
+2025-12-02 08:22:58,213 DEBUG cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart devBench-web:
+2025-12-02 08:23:00,123 WARNING cd /home/gurup/frappe-projects/devBench && sudo supervisorctl restart devBench-web: executed with exit code 7
+2025-12-02 08:23:00,123 WARNING /home/gurup/.local/bin/bench restart executed with exit code 1
+2025-12-02 08:25:15,021 INFO /home/gurup/.local/bin/bench schedule
+2025-12-02 08:25:15,021 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-02 08:25:15,021 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-02 08:25:37,616 INFO /home/gurup/.local/bin/bench start
+2025-12-02 08:26:18,726 INFO /home/gurup/.local/bin/bench start
+2025-12-02 08:26:41,159 INFO /home/gurup/.local/bin/bench start
+2025-12-02 08:27:19,345 INFO /home/gurup/.local/bin/bench stop
+2025-12-02 08:27:28,345 INFO /home/gurup/.local/bin/bench schedule
+2025-12-02 08:27:28,615 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-02 08:27:28,625 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-02 08:27:49,861 INFO /home/gurup/.local/bin/bench start
+2025-12-02 08:30:13,207 INFO /home/gurup/.local/bin/bench start
+2025-12-02 08:30:13,446 INFO /home/gurup/.local/bin/bench watch
+2025-12-02 08:30:13,446 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-12-02 08:30:13,459 INFO /home/gurup/.local/bin/bench schedule
+2025-12-02 08:30:13,467 INFO /home/gurup/.local/bin/bench worker
+2025-12-02 12:00:01,324 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-12-05 06:00:01,773 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-12-05 08:23:03,822 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 08:23:03,822 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 08:23:03,823 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 08:24:47,129 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 08:24:47,129 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 08:24:47,129 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 08:25:29,204 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 08:25:29,205 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 08:25:29,205 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 08:26:10,271 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 08:26:10,271 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 08:26:10,271 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 08:26:51,252 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 08:26:51,252 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 08:26:51,252 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 08:27:32,236 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 08:27:32,236 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 08:27:32,236 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 08:28:13,204 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 08:28:13,204 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 08:28:13,204 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 08:28:54,268 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 08:28:54,269 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 08:28:54,269 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 08:29:35,254 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 08:29:35,254 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 08:29:35,255 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 08:30:16,177 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 08:30:16,177 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 08:30:16,177 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 08:30:57,264 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 08:30:57,264 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 08:30:57,265 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 08:31:38,208 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 08:31:38,208 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 08:31:38,208 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:20:15,577 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:20:15,577 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:20:15,578 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:20:56,151 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:20:56,151 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:20:56,151 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:21:38,181 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:21:38,181 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:21:38,181 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:22:20,220 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:22:20,221 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:22:20,221 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:23:02,172 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:23:02,172 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:23:02,172 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:23:43,203 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:23:43,203 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:23:43,203 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:24:24,291 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:24:24,291 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:24:24,291 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:25:05,188 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:25:05,188 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:25:05,189 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:25:46,224 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:25:46,224 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:25:46,225 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:26:27,302 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:26:27,303 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:26:27,302 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:27:09,512 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:27:09,513 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:27:09,515 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:27:49,247 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:27:49,247 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:27:49,247 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:28:29,499 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:28:29,506 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:28:29,512 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:29:10,605 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:29:10,606 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:29:10,621 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:29:51,530 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:29:51,530 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:29:51,539 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:30:31,563 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:30:31,573 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:30:31,598 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:31:11,534 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:31:11,547 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:31:11,550 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:31:51,418 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:31:51,425 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:31:51,432 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:32:31,490 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:32:31,490 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:32:31,498 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:33:11,543 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:33:11,543 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:33:11,553 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:33:51,553 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:33:51,556 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:33:51,570 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:34:32,649 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:34:32,658 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:34:32,665 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:35:13,462 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:35:13,463 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:35:13,475 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:35:53,468 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:35:53,473 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:35:53,508 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:36:33,478 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:36:33,487 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:36:33,495 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:37:13,520 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:37:13,520 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:37:13,521 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:37:53,541 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:37:53,546 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:37:53,563 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:38:34,461 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:38:34,472 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:38:34,475 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:39:14,620 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:39:14,620 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:39:14,625 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:39:54,615 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:39:54,617 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:39:54,621 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:40:35,506 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:40:35,507 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:40:35,514 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:41:15,565 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:41:15,570 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:41:15,571 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:41:56,591 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:41:56,591 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:41:56,593 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:42:36,449 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:42:36,451 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:42:36,454 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:43:16,493 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:43:16,495 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:43:16,496 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:43:56,493 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:43:56,494 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:43:56,513 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:44:36,414 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:44:36,424 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:44:36,440 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:45:16,576 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:45:16,597 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:45:16,599 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:45:56,526 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:45:56,536 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:45:56,543 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:46:36,693 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:46:36,696 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:46:36,697 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:47:17,498 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:47:17,503 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:47:17,512 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:47:57,641 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:47:57,650 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:47:57,657 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:48:38,470 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:48:38,471 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:48:38,474 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:49:18,466 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:49:18,469 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:49:18,478 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:49:58,462 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:49:58,469 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-05 09:49:58,471 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:50:38,456 INFO /home/gurup/.local/bin/bench schedule
+2025-12-05 09:50:38,470 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-05 09:50:38,486 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-09 08:43:30,911 INFO /home/gurup/.local/bin/bench schedule
+2025-12-09 08:43:30,911 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-09 08:43:30,911 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-09 08:43:53,974 INFO /home/gurup/.local/bin/bench start
+2025-12-09 08:44:12,885 INFO /home/gurup/.local/bin/bench stop all
+2025-12-09 08:44:42,039 INFO /home/gurup/.local/bin/bench start
+2025-12-09 08:44:42,213 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-12-09 08:44:42,214 INFO /home/gurup/.local/bin/bench watch
+2025-12-09 08:44:42,223 INFO /home/gurup/.local/bin/bench schedule
+2025-12-09 08:44:42,256 INFO /home/gurup/.local/bin/bench worker
+2025-12-09 12:00:01,608 INFO /home/gurup/.local/bin/bench --verbose --site all backup
+2025-12-15 07:14:52,001 INFO /home/gurup/.local/bin/bench schedule
+2025-12-15 07:14:52,001 INFO /home/gurup/.local/bin/bench worker --queue short,default
+2025-12-15 07:14:52,001 INFO /home/gurup/.local/bin/bench worker --queue long,default,short
+2025-12-15 07:16:12,834 INFO /home/gurup/.local/bin/bench start
+2025-12-15 07:16:50,827 INFO /home/gurup/.local/bin/bench start
+2025-12-15 07:16:51,064 INFO /home/gurup/.local/bin/bench schedule
+2025-12-15 07:16:51,071 INFO /home/gurup/.local/bin/bench watch
+2025-12-15 07:16:51,072 INFO /home/gurup/.local/bin/bench serve --port 8002
+2025-12-15 07:16:51,082 INFO /home/gurup/.local/bin/bench worker

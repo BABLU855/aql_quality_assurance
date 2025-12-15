@@ -1,0 +1,926 @@
+11168:C 02 Dec 2025 06:33:11.590 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+11168:C 02 Dec 2025 06:33:11.590 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=11168, just started
+11168:C 02 Dec 2025 06:33:11.590 # Configuration loaded
+11168:M 02 Dec 2025 06:33:11.591 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+11168:M 02 Dec 2025 06:33:11.591 * monotonic clock: POSIX clock_gettime
+11168:M 02 Dec 2025 06:33:11.591 # Warning: Could not create server TCP listening socket 127.0.0.1:13002: bind: Address already in use
+11168:M 02 Dec 2025 06:33:11.591 # Failed listening on port 13002 (TCP), aborting.
+11211:C 02 Dec 2025 06:33:13.013 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+11211:C 02 Dec 2025 06:33:13.013 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=11211, just started
+11211:C 02 Dec 2025 06:33:13.013 # Configuration loaded
+11211:M 02 Dec 2025 06:33:13.014 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+11211:M 02 Dec 2025 06:33:13.014 * monotonic clock: POSIX clock_gettime
+11211:M 02 Dec 2025 06:33:13.014 # Warning: Could not create server TCP listening socket 127.0.0.1:13002: bind: Address already in use
+11211:M 02 Dec 2025 06:33:13.014 # Failed listening on port 13002 (TCP), aborting.
+11283:C 02 Dec 2025 06:33:15.041 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+11283:C 02 Dec 2025 06:33:15.041 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=11283, just started
+11283:C 02 Dec 2025 06:33:15.041 # Configuration loaded
+11283:M 02 Dec 2025 06:33:15.041 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+11283:M 02 Dec 2025 06:33:15.041 * monotonic clock: POSIX clock_gettime
+11283:M 02 Dec 2025 06:33:15.041 # Warning: Could not create server TCP listening socket 127.0.0.1:13002: bind: Address already in use
+11283:M 02 Dec 2025 06:33:15.041 # Failed listening on port 13002 (TCP), aborting.
+11313:C 02 Dec 2025 06:33:18.471 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+11313:C 02 Dec 2025 06:33:18.471 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=11313, just started
+11313:C 02 Dec 2025 06:33:18.471 # Configuration loaded
+11313:M 02 Dec 2025 06:33:18.471 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+11313:M 02 Dec 2025 06:33:18.471 * monotonic clock: POSIX clock_gettime
+11313:M 02 Dec 2025 06:33:18.471 # Warning: Could not create server TCP listening socket 127.0.0.1:13002: bind: Address already in use
+11313:M 02 Dec 2025 06:33:18.472 # Failed listening on port 13002 (TCP), aborting.
+11391:C 02 Dec 2025 06:33:23.359 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+11391:C 02 Dec 2025 06:33:23.359 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=11391, just started
+11391:C 02 Dec 2025 06:33:23.359 # Configuration loaded
+11391:M 02 Dec 2025 06:33:23.359 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+11391:M 02 Dec 2025 06:33:23.359 * monotonic clock: POSIX clock_gettime
+11391:M 02 Dec 2025 06:33:23.360 # Warning: Could not create server TCP listening socket 127.0.0.1:13002: bind: Address already in use
+11391:M 02 Dec 2025 06:33:23.360 # Failed listening on port 13002 (TCP), aborting.
+11421:C 02 Dec 2025 06:33:29.312 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+11421:C 02 Dec 2025 06:33:29.312 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=11421, just started
+11421:C 02 Dec 2025 06:33:29.312 # Configuration loaded
+11421:M 02 Dec 2025 06:33:29.312 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+11421:M 02 Dec 2025 06:33:29.312 * monotonic clock: POSIX clock_gettime
+11421:M 02 Dec 2025 06:33:29.313 # Warning: Could not create server TCP listening socket 127.0.0.1:13002: bind: Address already in use
+11421:M 02 Dec 2025 06:33:29.313 # Failed listening on port 13002 (TCP), aborting.
+11491:C 02 Dec 2025 06:33:35.857 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+11491:C 02 Dec 2025 06:33:35.857 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=11491, just started
+11491:C 02 Dec 2025 06:33:35.857 # Configuration loaded
+11491:M 02 Dec 2025 06:33:35.858 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+11491:M 02 Dec 2025 06:33:35.858 * monotonic clock: POSIX clock_gettime
+11491:M 02 Dec 2025 06:33:35.858 # Warning: Could not create server TCP listening socket 127.0.0.1:13002: bind: Address already in use
+11491:M 02 Dec 2025 06:33:35.858 # Failed listening on port 13002 (TCP), aborting.
+11520:C 02 Dec 2025 06:33:42.997 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+11520:C 02 Dec 2025 06:33:42.997 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=11520, just started
+11520:C 02 Dec 2025 06:33:42.997 # Configuration loaded
+11520:M 02 Dec 2025 06:33:42.998 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+11520:M 02 Dec 2025 06:33:42.998 * monotonic clock: POSIX clock_gettime
+11520:M 02 Dec 2025 06:33:42.998 # Warning: Could not create server TCP listening socket 127.0.0.1:13002: bind: Address already in use
+11520:M 02 Dec 2025 06:33:42.998 # Failed listening on port 13002 (TCP), aborting.
+11558:C 02 Dec 2025 06:33:51.575 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+11558:C 02 Dec 2025 06:33:51.575 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=11558, just started
+11558:C 02 Dec 2025 06:33:51.575 # Configuration loaded
+11558:M 02 Dec 2025 06:33:51.575 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+11558:M 02 Dec 2025 06:33:51.575 * monotonic clock: POSIX clock_gettime
+11558:M 02 Dec 2025 06:33:51.576 # Warning: Could not create server TCP listening socket 127.0.0.1:13002: bind: Address already in use
+11558:M 02 Dec 2025 06:33:51.576 # Failed listening on port 13002 (TCP), aborting.
+11643:C 02 Dec 2025 06:34:00.818 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+11643:C 02 Dec 2025 06:34:00.818 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=11643, just started
+11643:C 02 Dec 2025 06:34:00.818 # Configuration loaded
+11643:M 02 Dec 2025 06:34:00.818 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+11643:M 02 Dec 2025 06:34:00.818 * monotonic clock: POSIX clock_gettime
+11643:M 02 Dec 2025 06:34:00.819 * Running mode=standalone, port=13002.
+11643:M 02 Dec 2025 06:34:00.819 # Server initialized
+11643:M 02 Dec 2025 06:34:00.819 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+11643:M 02 Dec 2025 06:34:00.819 * Ready to accept connections
+11643:signal-handler (1764657748) Received SIGTERM scheduling shutdown...
+11643:M 02 Dec 2025 06:42:28.770 # User requested shutdown...
+11643:M 02 Dec 2025 06:42:28.770 * Removing the pid file.
+11643:M 02 Dec 2025 06:42:28.771 # Redis is now ready to exit, bye bye...
+425:C 02 Dec 2025 08:25:14.626 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+425:C 02 Dec 2025 08:25:14.626 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=425, just started
+425:C 02 Dec 2025 08:25:14.626 # Configuration loaded
+425:M 02 Dec 2025 08:25:14.627 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+425:M 02 Dec 2025 08:25:14.627 * monotonic clock: POSIX clock_gettime
+425:M 02 Dec 2025 08:25:14.629 * Running mode=standalone, port=13002.
+425:M 02 Dec 2025 08:25:14.629 # Server initialized
+425:M 02 Dec 2025 08:25:14.629 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+425:M 02 Dec 2025 08:25:14.632 * Ready to accept connections
+425:signal-handler (1764663973) Received SIGTERM scheduling shutdown...
+425:M 02 Dec 2025 08:26:13.173 # User requested shutdown...
+425:M 02 Dec 2025 08:26:13.173 * Removing the pid file.
+425:M 02 Dec 2025 08:26:13.173 # Redis is now ready to exit, bye bye...
+1346:C 02 Dec 2025 08:26:13.191 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1346:C 02 Dec 2025 08:26:13.191 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=1346, just started
+1346:C 02 Dec 2025 08:26:13.191 # Configuration loaded
+1346:M 02 Dec 2025 08:26:13.192 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+1346:M 02 Dec 2025 08:26:13.192 * monotonic clock: POSIX clock_gettime
+1346:M 02 Dec 2025 08:26:13.192 * Running mode=standalone, port=13002.
+1346:M 02 Dec 2025 08:26:13.192 # Server initialized
+1346:M 02 Dec 2025 08:26:13.193 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+1346:M 02 Dec 2025 08:26:13.193 * Ready to accept connections
+1346:signal-handler (1764664001) Received SIGTERM scheduling shutdown...
+1346:M 02 Dec 2025 08:26:41.120 # User requested shutdown...
+1346:M 02 Dec 2025 08:26:41.120 * Removing the pid file.
+1346:M 02 Dec 2025 08:26:41.120 # Redis is now ready to exit, bye bye...
+1487:C 02 Dec 2025 08:26:41.141 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1487:C 02 Dec 2025 08:26:41.141 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=1487, just started
+1487:C 02 Dec 2025 08:26:41.141 # Configuration loaded
+1487:M 02 Dec 2025 08:26:41.142 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+1487:M 02 Dec 2025 08:26:41.142 * monotonic clock: POSIX clock_gettime
+1487:M 02 Dec 2025 08:26:41.143 * Running mode=standalone, port=13002.
+1487:M 02 Dec 2025 08:26:41.143 # Server initialized
+1487:M 02 Dec 2025 08:26:41.143 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+1487:M 02 Dec 2025 08:26:41.144 * Ready to accept connections
+1487:signal-handler (1764664048) Received SIGTERM scheduling shutdown...
+1487:M 02 Dec 2025 08:27:28.098 # User requested shutdown...
+1487:M 02 Dec 2025 08:27:28.098 * Removing the pid file.
+1487:M 02 Dec 2025 08:27:28.098 # Redis is now ready to exit, bye bye...
+1615:C 02 Dec 2025 08:27:28.116 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1615:C 02 Dec 2025 08:27:28.116 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=1615, just started
+1615:C 02 Dec 2025 08:27:28.116 # Configuration loaded
+1615:M 02 Dec 2025 08:27:28.116 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+1615:M 02 Dec 2025 08:27:28.116 * monotonic clock: POSIX clock_gettime
+1615:M 02 Dec 2025 08:27:28.117 * Running mode=standalone, port=13002.
+1615:M 02 Dec 2025 08:27:28.117 # Server initialized
+1615:M 02 Dec 2025 08:27:28.117 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+1615:M 02 Dec 2025 08:27:28.118 * Ready to accept connections
+1615:signal-handler (1764664113) Received SIGTERM scheduling shutdown...
+1615:M 02 Dec 2025 08:28:33.959 # User requested shutdown...
+1615:M 02 Dec 2025 08:28:33.959 * Removing the pid file.
+1615:M 02 Dec 2025 08:28:33.959 # Redis is now ready to exit, bye bye...
+1798:C 02 Dec 2025 08:28:33.979 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1798:C 02 Dec 2025 08:28:33.979 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=1798, just started
+1798:C 02 Dec 2025 08:28:33.979 # Configuration loaded
+1798:M 02 Dec 2025 08:28:33.980 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+1798:M 02 Dec 2025 08:28:33.980 * monotonic clock: POSIX clock_gettime
+1798:M 02 Dec 2025 08:28:33.981 * Running mode=standalone, port=13002.
+1798:M 02 Dec 2025 08:28:33.981 # Server initialized
+1798:M 02 Dec 2025 08:28:33.981 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+1798:M 02 Dec 2025 08:28:33.982 * Ready to accept connections
+1798:signal-handler (1764664117) Received SIGTERM scheduling shutdown...
+1798:M 02 Dec 2025 08:28:37.465 # User requested shutdown...
+1798:M 02 Dec 2025 08:28:37.465 * Removing the pid file.
+1798:M 02 Dec 2025 08:28:37.465 # Redis is now ready to exit, bye bye...
+1854:C 02 Dec 2025 08:28:37.498 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1854:C 02 Dec 2025 08:28:37.498 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=1854, just started
+1854:C 02 Dec 2025 08:28:37.498 # Configuration loaded
+1854:M 02 Dec 2025 08:28:37.499 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+1854:M 02 Dec 2025 08:28:37.499 * monotonic clock: POSIX clock_gettime
+1854:M 02 Dec 2025 08:28:37.499 * Running mode=standalone, port=13002.
+1854:M 02 Dec 2025 08:28:37.499 # Server initialized
+1854:M 02 Dec 2025 08:28:37.500 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+1854:M 02 Dec 2025 08:28:37.500 * Ready to accept connections
+1854:signal-handler (1764664211) Received SIGTERM scheduling shutdown...
+1854:M 02 Dec 2025 08:30:12.012 # User requested shutdown...
+1854:M 02 Dec 2025 08:30:12.012 * Removing the pid file.
+1854:M 02 Dec 2025 08:30:12.012 # Redis is now ready to exit, bye bye...
+492:C 05 Dec 2025 08:23:03.461 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+492:C 05 Dec 2025 08:23:03.461 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=492, just started
+492:C 05 Dec 2025 08:23:03.461 # Configuration loaded
+492:M 05 Dec 2025 08:23:03.462 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+492:M 05 Dec 2025 08:23:03.462 * monotonic clock: POSIX clock_gettime
+492:M 05 Dec 2025 08:23:03.465 * Running mode=standalone, port=13002.
+492:M 05 Dec 2025 08:23:03.465 # Server initialized
+492:M 05 Dec 2025 08:23:03.465 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+492:M 05 Dec 2025 08:23:03.467 * Ready to accept connections
+492:signal-handler (1764923071) Received SIGTERM scheduling shutdown...
+492:M 05 Dec 2025 08:24:31.438 # User requested shutdown...
+492:M 05 Dec 2025 08:24:31.438 * Removing the pid file.
+492:M 05 Dec 2025 08:24:31.438 # Redis is now ready to exit, bye bye...
+484:C 05 Dec 2025 08:24:46.818 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+484:C 05 Dec 2025 08:24:46.818 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=484, just started
+484:C 05 Dec 2025 08:24:46.818 # Configuration loaded
+484:M 05 Dec 2025 08:24:46.818 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+484:M 05 Dec 2025 08:24:46.818 * monotonic clock: POSIX clock_gettime
+484:M 05 Dec 2025 08:24:46.820 * Running mode=standalone, port=13002.
+484:M 05 Dec 2025 08:24:46.820 # Server initialized
+484:M 05 Dec 2025 08:24:46.820 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+484:M 05 Dec 2025 08:24:46.821 * Ready to accept connections
+484:signal-handler (1764923112) Received SIGTERM scheduling shutdown...
+484:M 05 Dec 2025 08:25:12.551 # User requested shutdown...
+484:M 05 Dec 2025 08:25:12.551 * Removing the pid file.
+484:M 05 Dec 2025 08:25:12.551 # Redis is now ready to exit, bye bye...
+484:C 05 Dec 2025 08:25:28.859 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+484:C 05 Dec 2025 08:25:28.859 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=484, just started
+484:C 05 Dec 2025 08:25:28.859 # Configuration loaded
+484:M 05 Dec 2025 08:25:28.860 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+484:M 05 Dec 2025 08:25:28.860 * monotonic clock: POSIX clock_gettime
+484:M 05 Dec 2025 08:25:28.861 * Running mode=standalone, port=13002.
+484:M 05 Dec 2025 08:25:28.861 # Server initialized
+484:M 05 Dec 2025 08:25:28.861 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+484:M 05 Dec 2025 08:25:28.863 * Ready to accept connections
+484:signal-handler (1764923156) Received SIGTERM scheduling shutdown...
+484:M 05 Dec 2025 08:25:56.478 # User requested shutdown...
+484:M 05 Dec 2025 08:25:56.478 * Removing the pid file.
+484:M 05 Dec 2025 08:25:56.478 # Redis is now ready to exit, bye bye...
+482:C 05 Dec 2025 08:26:09.909 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+482:C 05 Dec 2025 08:26:09.909 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=482, just started
+482:C 05 Dec 2025 08:26:09.909 # Configuration loaded
+482:M 05 Dec 2025 08:26:09.910 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+482:M 05 Dec 2025 08:26:09.910 * monotonic clock: POSIX clock_gettime
+482:M 05 Dec 2025 08:26:09.912 * Running mode=standalone, port=13002.
+482:M 05 Dec 2025 08:26:09.912 # Server initialized
+482:M 05 Dec 2025 08:26:09.912 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+482:M 05 Dec 2025 08:26:09.914 * Ready to accept connections
+482:signal-handler (1764923196) Received SIGTERM scheduling shutdown...
+482:M 05 Dec 2025 08:26:36.668 # User requested shutdown...
+482:M 05 Dec 2025 08:26:36.668 * Removing the pid file.
+482:M 05 Dec 2025 08:26:36.668 # Redis is now ready to exit, bye bye...
+481:C 05 Dec 2025 08:26:50.892 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+481:C 05 Dec 2025 08:26:50.892 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=481, just started
+481:C 05 Dec 2025 08:26:50.892 # Configuration loaded
+481:M 05 Dec 2025 08:26:50.893 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+481:M 05 Dec 2025 08:26:50.893 * monotonic clock: POSIX clock_gettime
+481:M 05 Dec 2025 08:26:50.894 * Running mode=standalone, port=13002.
+481:M 05 Dec 2025 08:26:50.894 # Server initialized
+481:M 05 Dec 2025 08:26:50.894 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+481:M 05 Dec 2025 08:26:50.896 * Ready to accept connections
+481:signal-handler (1764923238) Received SIGTERM scheduling shutdown...
+481:M 05 Dec 2025 08:27:18.581 # User requested shutdown...
+481:M 05 Dec 2025 08:27:18.581 * Removing the pid file.
+481:M 05 Dec 2025 08:27:18.581 # Redis is now ready to exit, bye bye...
+483:C 05 Dec 2025 08:27:31.885 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+483:C 05 Dec 2025 08:27:31.885 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=483, just started
+483:C 05 Dec 2025 08:27:31.885 # Configuration loaded
+483:M 05 Dec 2025 08:27:31.885 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+483:M 05 Dec 2025 08:27:31.885 * monotonic clock: POSIX clock_gettime
+483:M 05 Dec 2025 08:27:31.887 * Running mode=standalone, port=13002.
+483:M 05 Dec 2025 08:27:31.887 # Server initialized
+483:M 05 Dec 2025 08:27:31.887 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+483:M 05 Dec 2025 08:27:31.888 * Ready to accept connections
+483:signal-handler (1764923279) Received SIGTERM scheduling shutdown...
+483:M 05 Dec 2025 08:27:59.430 # User requested shutdown...
+483:M 05 Dec 2025 08:27:59.430 * Removing the pid file.
+483:M 05 Dec 2025 08:27:59.431 # Redis is now ready to exit, bye bye...
+485:C 05 Dec 2025 08:28:12.844 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+485:C 05 Dec 2025 08:28:12.844 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=485, just started
+485:C 05 Dec 2025 08:28:12.844 # Configuration loaded
+485:M 05 Dec 2025 08:28:12.845 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+485:M 05 Dec 2025 08:28:12.845 * monotonic clock: POSIX clock_gettime
+485:M 05 Dec 2025 08:28:12.847 * Running mode=standalone, port=13002.
+485:M 05 Dec 2025 08:28:12.847 # Server initialized
+485:M 05 Dec 2025 08:28:12.847 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+485:M 05 Dec 2025 08:28:12.849 * Ready to accept connections
+485:signal-handler (1764923320) Received SIGTERM scheduling shutdown...
+485:M 05 Dec 2025 08:28:40.298 # User requested shutdown...
+485:M 05 Dec 2025 08:28:40.299 * Removing the pid file.
+485:M 05 Dec 2025 08:28:40.299 # Redis is now ready to exit, bye bye...
+476:C 05 Dec 2025 08:28:53.914 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+476:C 05 Dec 2025 08:28:53.914 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=476, just started
+476:C 05 Dec 2025 08:28:53.914 # Configuration loaded
+476:M 05 Dec 2025 08:28:53.914 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+476:M 05 Dec 2025 08:28:53.914 * monotonic clock: POSIX clock_gettime
+476:M 05 Dec 2025 08:28:53.915 * Running mode=standalone, port=13002.
+476:M 05 Dec 2025 08:28:53.915 # Server initialized
+476:M 05 Dec 2025 08:28:53.915 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+476:M 05 Dec 2025 08:28:53.917 * Ready to accept connections
+476:signal-handler (1764923362) Received SIGTERM scheduling shutdown...
+476:M 05 Dec 2025 08:29:22.214 # User requested shutdown...
+476:M 05 Dec 2025 08:29:22.214 * Removing the pid file.
+476:M 05 Dec 2025 08:29:22.214 # Redis is now ready to exit, bye bye...
+481:C 05 Dec 2025 08:29:34.886 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+481:C 05 Dec 2025 08:29:34.886 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=481, just started
+481:C 05 Dec 2025 08:29:34.886 # Configuration loaded
+481:M 05 Dec 2025 08:29:34.887 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+481:M 05 Dec 2025 08:29:34.887 * monotonic clock: POSIX clock_gettime
+481:M 05 Dec 2025 08:29:34.888 * Running mode=standalone, port=13002.
+481:M 05 Dec 2025 08:29:34.888 # Server initialized
+481:M 05 Dec 2025 08:29:34.888 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+481:M 05 Dec 2025 08:29:34.890 * Ready to accept connections
+481:signal-handler (1764923402) Received SIGTERM scheduling shutdown...
+481:M 05 Dec 2025 08:30:02.489 # User requested shutdown...
+481:M 05 Dec 2025 08:30:02.489 * Removing the pid file.
+481:M 05 Dec 2025 08:30:02.489 # Redis is now ready to exit, bye bye...
+474:C 05 Dec 2025 08:30:15.832 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+474:C 05 Dec 2025 08:30:15.832 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=474, just started
+474:C 05 Dec 2025 08:30:15.832 # Configuration loaded
+474:M 05 Dec 2025 08:30:15.833 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+474:M 05 Dec 2025 08:30:15.833 * monotonic clock: POSIX clock_gettime
+474:M 05 Dec 2025 08:30:15.834 * Running mode=standalone, port=13002.
+474:M 05 Dec 2025 08:30:15.835 # Server initialized
+474:M 05 Dec 2025 08:30:15.835 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+474:M 05 Dec 2025 08:30:15.836 * Ready to accept connections
+474:signal-handler (1764923443) Received SIGTERM scheduling shutdown...
+474:M 05 Dec 2025 08:30:43.281 # User requested shutdown...
+474:M 05 Dec 2025 08:30:43.281 * Removing the pid file.
+474:M 05 Dec 2025 08:30:43.281 # Redis is now ready to exit, bye bye...
+478:C 05 Dec 2025 08:30:56.880 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+478:C 05 Dec 2025 08:30:56.880 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=478, just started
+478:C 05 Dec 2025 08:30:56.880 # Configuration loaded
+478:M 05 Dec 2025 08:30:56.881 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+478:M 05 Dec 2025 08:30:56.881 * monotonic clock: POSIX clock_gettime
+478:M 05 Dec 2025 08:30:56.882 * Running mode=standalone, port=13002.
+478:M 05 Dec 2025 08:30:56.882 # Server initialized
+478:M 05 Dec 2025 08:30:56.882 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+478:M 05 Dec 2025 08:30:56.885 * Ready to accept connections
+478:signal-handler (1764923483) Received SIGTERM scheduling shutdown...
+478:M 05 Dec 2025 08:31:23.969 # User requested shutdown...
+478:M 05 Dec 2025 08:31:23.969 * Removing the pid file.
+478:M 05 Dec 2025 08:31:23.969 # Redis is now ready to exit, bye bye...
+467:C 05 Dec 2025 08:31:37.863 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+467:C 05 Dec 2025 08:31:37.863 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=467, just started
+467:C 05 Dec 2025 08:31:37.863 # Configuration loaded
+467:M 05 Dec 2025 08:31:37.864 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+467:M 05 Dec 2025 08:31:37.864 * monotonic clock: POSIX clock_gettime
+467:M 05 Dec 2025 08:31:37.865 * Running mode=standalone, port=13002.
+467:M 05 Dec 2025 08:31:37.865 # Server initialized
+467:M 05 Dec 2025 08:31:37.865 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+467:M 05 Dec 2025 08:31:37.867 * Ready to accept connections
+443:C 05 Dec 2025 09:20:15.187 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+443:C 05 Dec 2025 09:20:15.187 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=443, just started
+443:C 05 Dec 2025 09:20:15.187 # Configuration loaded
+443:M 05 Dec 2025 09:20:15.188 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+443:M 05 Dec 2025 09:20:15.188 * monotonic clock: POSIX clock_gettime
+443:M 05 Dec 2025 09:20:15.189 * Running mode=standalone, port=13002.
+443:M 05 Dec 2025 09:20:15.189 # Server initialized
+443:M 05 Dec 2025 09:20:15.189 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+443:M 05 Dec 2025 09:20:15.191 * Ready to accept connections
+443:signal-handler (1764926439) Received SIGTERM scheduling shutdown...
+443:M 05 Dec 2025 09:20:39.795 # User requested shutdown...
+443:M 05 Dec 2025 09:20:39.795 * Removing the pid file.
+443:M 05 Dec 2025 09:20:39.795 # Redis is now ready to exit, bye bye...
+464:C 05 Dec 2025 09:20:55.833 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+464:C 05 Dec 2025 09:20:55.833 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=464, just started
+464:C 05 Dec 2025 09:20:55.833 # Configuration loaded
+464:M 05 Dec 2025 09:20:55.833 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+464:M 05 Dec 2025 09:20:55.833 * monotonic clock: POSIX clock_gettime
+464:M 05 Dec 2025 09:20:55.834 * Running mode=standalone, port=13002.
+464:M 05 Dec 2025 09:20:55.834 # Server initialized
+464:M 05 Dec 2025 09:20:55.834 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+464:M 05 Dec 2025 09:20:55.836 * Ready to accept connections
+464:signal-handler (1764926481) Received SIGTERM scheduling shutdown...
+464:M 05 Dec 2025 09:21:21.349 # User requested shutdown...
+464:M 05 Dec 2025 09:21:21.349 * Removing the pid file.
+464:M 05 Dec 2025 09:21:21.349 # Redis is now ready to exit, bye bye...
+483:C 05 Dec 2025 09:21:37.865 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+483:C 05 Dec 2025 09:21:37.865 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=483, just started
+483:C 05 Dec 2025 09:21:37.865 # Configuration loaded
+483:M 05 Dec 2025 09:21:37.865 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+483:M 05 Dec 2025 09:21:37.865 * monotonic clock: POSIX clock_gettime
+483:M 05 Dec 2025 09:21:37.866 * Running mode=standalone, port=13002.
+483:M 05 Dec 2025 09:21:37.866 # Server initialized
+483:M 05 Dec 2025 09:21:37.866 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+483:M 05 Dec 2025 09:21:37.868 * Ready to accept connections
+483:signal-handler (1764926525) Received SIGTERM scheduling shutdown...
+483:M 05 Dec 2025 09:22:05.232 # User requested shutdown...
+483:M 05 Dec 2025 09:22:05.232 * Removing the pid file.
+483:M 05 Dec 2025 09:22:05.232 # Redis is now ready to exit, bye bye...
+423:C 05 Dec 2025 09:22:19.836 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+423:C 05 Dec 2025 09:22:19.836 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=423, just started
+423:C 05 Dec 2025 09:22:19.836 # Configuration loaded
+423:M 05 Dec 2025 09:22:19.836 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+423:M 05 Dec 2025 09:22:19.836 * monotonic clock: POSIX clock_gettime
+423:M 05 Dec 2025 09:22:19.838 * Running mode=standalone, port=13002.
+423:M 05 Dec 2025 09:22:19.838 # Server initialized
+423:M 05 Dec 2025 09:22:19.838 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+423:M 05 Dec 2025 09:22:19.840 * Ready to accept connections
+423:signal-handler (1764926567) Received SIGTERM scheduling shutdown...
+423:M 05 Dec 2025 09:22:47.132 # User requested shutdown...
+423:M 05 Dec 2025 09:22:47.132 * Removing the pid file.
+423:M 05 Dec 2025 09:22:47.133 # Redis is now ready to exit, bye bye...
+475:C 05 Dec 2025 09:23:01.822 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+475:C 05 Dec 2025 09:23:01.822 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=475, just started
+475:C 05 Dec 2025 09:23:01.822 # Configuration loaded
+475:M 05 Dec 2025 09:23:01.823 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+475:M 05 Dec 2025 09:23:01.823 * monotonic clock: POSIX clock_gettime
+475:M 05 Dec 2025 09:23:01.824 * Running mode=standalone, port=13002.
+475:M 05 Dec 2025 09:23:01.825 # Server initialized
+475:M 05 Dec 2025 09:23:01.825 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+475:M 05 Dec 2025 09:23:01.827 * Ready to accept connections
+475:signal-handler (1764926607) Received SIGTERM scheduling shutdown...
+475:M 05 Dec 2025 09:23:27.932 # User requested shutdown...
+475:M 05 Dec 2025 09:23:27.932 * Removing the pid file.
+475:M 05 Dec 2025 09:23:27.932 # Redis is now ready to exit, bye bye...
+470:C 05 Dec 2025 09:23:42.860 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+470:C 05 Dec 2025 09:23:42.860 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=470, just started
+470:C 05 Dec 2025 09:23:42.860 # Configuration loaded
+470:M 05 Dec 2025 09:23:42.861 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+470:M 05 Dec 2025 09:23:42.861 * monotonic clock: POSIX clock_gettime
+470:M 05 Dec 2025 09:23:42.862 * Running mode=standalone, port=13002.
+470:M 05 Dec 2025 09:23:42.862 # Server initialized
+470:M 05 Dec 2025 09:23:42.862 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+470:M 05 Dec 2025 09:23:42.864 * Ready to accept connections
+470:signal-handler (1764926649) Received SIGTERM scheduling shutdown...
+470:M 05 Dec 2025 09:24:09.876 # User requested shutdown...
+470:M 05 Dec 2025 09:24:09.876 * Removing the pid file.
+470:M 05 Dec 2025 09:24:09.876 # Redis is now ready to exit, bye bye...
+464:C 05 Dec 2025 09:24:23.925 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+464:C 05 Dec 2025 09:24:23.925 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=464, just started
+464:C 05 Dec 2025 09:24:23.926 # Configuration loaded
+464:M 05 Dec 2025 09:24:23.926 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+464:M 05 Dec 2025 09:24:23.926 * monotonic clock: POSIX clock_gettime
+464:M 05 Dec 2025 09:24:23.927 * Running mode=standalone, port=13002.
+464:M 05 Dec 2025 09:24:23.927 # Server initialized
+464:M 05 Dec 2025 09:24:23.927 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+464:M 05 Dec 2025 09:24:23.929 * Ready to accept connections
+464:signal-handler (1764926690) Received SIGTERM scheduling shutdown...
+464:M 05 Dec 2025 09:24:50.756 # User requested shutdown...
+464:M 05 Dec 2025 09:24:50.756 * Removing the pid file.
+464:M 05 Dec 2025 09:24:50.756 # Redis is now ready to exit, bye bye...
+482:C 05 Dec 2025 09:25:04.853 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+482:C 05 Dec 2025 09:25:04.853 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=482, just started
+482:C 05 Dec 2025 09:25:04.853 # Configuration loaded
+482:M 05 Dec 2025 09:25:04.854 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+482:M 05 Dec 2025 09:25:04.854 * monotonic clock: POSIX clock_gettime
+482:M 05 Dec 2025 09:25:04.856 * Running mode=standalone, port=13002.
+482:M 05 Dec 2025 09:25:04.856 # Server initialized
+482:M 05 Dec 2025 09:25:04.856 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+482:M 05 Dec 2025 09:25:04.859 * Ready to accept connections
+482:signal-handler (1764926731) Received SIGTERM scheduling shutdown...
+482:M 05 Dec 2025 09:25:32.063 # User requested shutdown...
+482:M 05 Dec 2025 09:25:32.064 * Removing the pid file.
+482:M 05 Dec 2025 09:25:32.064 # Redis is now ready to exit, bye bye...
+479:C 05 Dec 2025 09:25:45.869 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+479:C 05 Dec 2025 09:25:45.869 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=479, just started
+479:C 05 Dec 2025 09:25:45.869 # Configuration loaded
+479:M 05 Dec 2025 09:25:45.870 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+479:M 05 Dec 2025 09:25:45.870 * monotonic clock: POSIX clock_gettime
+479:M 05 Dec 2025 09:25:45.871 * Running mode=standalone, port=13002.
+479:M 05 Dec 2025 09:25:45.871 # Server initialized
+479:M 05 Dec 2025 09:25:45.871 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+479:M 05 Dec 2025 09:25:45.873 * Ready to accept connections
+479:signal-handler (1764926773) Received SIGTERM scheduling shutdown...
+479:M 05 Dec 2025 09:26:13.414 # User requested shutdown...
+479:M 05 Dec 2025 09:26:13.414 * Removing the pid file.
+479:M 05 Dec 2025 09:26:13.414 # Redis is now ready to exit, bye bye...
+428:C 05 Dec 2025 09:26:26.888 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+428:C 05 Dec 2025 09:26:26.888 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=428, just started
+428:C 05 Dec 2025 09:26:26.888 # Configuration loaded
+428:M 05 Dec 2025 09:26:26.889 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+428:M 05 Dec 2025 09:26:26.889 * monotonic clock: POSIX clock_gettime
+428:M 05 Dec 2025 09:26:26.891 * Running mode=standalone, port=13002.
+428:M 05 Dec 2025 09:26:26.891 # Server initialized
+428:M 05 Dec 2025 09:26:26.891 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+428:M 05 Dec 2025 09:26:26.895 * Ready to accept connections
+428:signal-handler (1764926813) Received SIGTERM scheduling shutdown...
+428:M 05 Dec 2025 09:26:53.871 # User requested shutdown...
+428:M 05 Dec 2025 09:26:53.871 * Removing the pid file.
+428:M 05 Dec 2025 09:26:53.871 # Redis is now ready to exit, bye bye...
+438:C 05 Dec 2025 09:27:09.069 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+438:C 05 Dec 2025 09:27:09.069 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=438, just started
+438:C 05 Dec 2025 09:27:09.069 # Configuration loaded
+438:M 05 Dec 2025 09:27:09.070 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+438:M 05 Dec 2025 09:27:09.070 * monotonic clock: POSIX clock_gettime
+438:M 05 Dec 2025 09:27:09.072 * Running mode=standalone, port=13002.
+438:M 05 Dec 2025 09:27:09.073 # Server initialized
+438:M 05 Dec 2025 09:27:09.073 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+438:M 05 Dec 2025 09:27:09.076 * Ready to accept connections
+438:signal-handler (1764926854) Received SIGTERM scheduling shutdown...
+438:M 05 Dec 2025 09:27:34.923 # User requested shutdown...
+438:M 05 Dec 2025 09:27:34.923 * Removing the pid file.
+438:M 05 Dec 2025 09:27:34.923 # Redis is now ready to exit, bye bye...
+482:C 05 Dec 2025 09:27:48.895 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+482:C 05 Dec 2025 09:27:48.895 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=482, just started
+482:C 05 Dec 2025 09:27:48.895 # Configuration loaded
+482:M 05 Dec 2025 09:27:48.896 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+482:M 05 Dec 2025 09:27:48.896 * monotonic clock: POSIX clock_gettime
+482:M 05 Dec 2025 09:27:48.897 * Running mode=standalone, port=13002.
+482:M 05 Dec 2025 09:27:48.897 # Server initialized
+482:M 05 Dec 2025 09:27:48.897 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+482:M 05 Dec 2025 09:27:48.899 * Ready to accept connections
+482:signal-handler (1764926895) Received SIGTERM scheduling shutdown...
+482:M 05 Dec 2025 09:28:15.780 # User requested shutdown...
+482:M 05 Dec 2025 09:28:15.780 * Removing the pid file.
+482:M 05 Dec 2025 09:28:15.780 # Redis is now ready to exit, bye bye...
+482:C 05 Dec 2025 09:28:29.250 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+482:C 05 Dec 2025 09:28:29.250 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=482, just started
+482:C 05 Dec 2025 09:28:29.250 # Configuration loaded
+482:M 05 Dec 2025 09:28:29.251 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+482:M 05 Dec 2025 09:28:29.251 * monotonic clock: POSIX clock_gettime
+482:M 05 Dec 2025 09:28:29.252 * Running mode=standalone, port=13002.
+482:M 05 Dec 2025 09:28:29.252 # Server initialized
+482:M 05 Dec 2025 09:28:29.252 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+482:M 05 Dec 2025 09:28:29.253 * Ready to accept connections
+482:signal-handler (1764926936) Received SIGTERM scheduling shutdown...
+482:M 05 Dec 2025 09:28:56.685 # User requested shutdown...
+482:M 05 Dec 2025 09:28:56.685 * Removing the pid file.
+482:M 05 Dec 2025 09:28:56.685 # Redis is now ready to exit, bye bye...
+481:C 05 Dec 2025 09:29:10.379 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+481:C 05 Dec 2025 09:29:10.379 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=481, just started
+481:C 05 Dec 2025 09:29:10.379 # Configuration loaded
+481:M 05 Dec 2025 09:29:10.380 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+481:M 05 Dec 2025 09:29:10.380 * monotonic clock: POSIX clock_gettime
+481:M 05 Dec 2025 09:29:10.381 * Running mode=standalone, port=13002.
+481:M 05 Dec 2025 09:29:10.381 # Server initialized
+481:M 05 Dec 2025 09:29:10.381 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+481:M 05 Dec 2025 09:29:10.382 * Ready to accept connections
+481:signal-handler (1764926977) Received SIGTERM scheduling shutdown...
+481:M 05 Dec 2025 09:29:37.459 # User requested shutdown...
+481:M 05 Dec 2025 09:29:37.459 * Removing the pid file.
+481:M 05 Dec 2025 09:29:37.459 # Redis is now ready to exit, bye bye...
+478:C 05 Dec 2025 09:29:51.306 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+478:C 05 Dec 2025 09:29:51.306 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=478, just started
+478:C 05 Dec 2025 09:29:51.306 # Configuration loaded
+478:M 05 Dec 2025 09:29:51.307 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+478:M 05 Dec 2025 09:29:51.307 * monotonic clock: POSIX clock_gettime
+478:M 05 Dec 2025 09:29:51.308 * Running mode=standalone, port=13002.
+478:M 05 Dec 2025 09:29:51.308 # Server initialized
+478:M 05 Dec 2025 09:29:51.308 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+478:M 05 Dec 2025 09:29:51.309 * Ready to accept connections
+478:signal-handler (1764927018) Received SIGTERM scheduling shutdown...
+478:M 05 Dec 2025 09:30:18.280 # User requested shutdown...
+478:M 05 Dec 2025 09:30:18.280 * Removing the pid file.
+478:M 05 Dec 2025 09:30:18.280 # Redis is now ready to exit, bye bye...
+475:C 05 Dec 2025 09:30:31.302 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+475:C 05 Dec 2025 09:30:31.302 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=475, just started
+475:C 05 Dec 2025 09:30:31.302 # Configuration loaded
+475:M 05 Dec 2025 09:30:31.303 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+475:M 05 Dec 2025 09:30:31.303 * monotonic clock: POSIX clock_gettime
+475:M 05 Dec 2025 09:30:31.306 * Running mode=standalone, port=13002.
+475:M 05 Dec 2025 09:30:31.306 # Server initialized
+475:M 05 Dec 2025 09:30:31.306 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+475:M 05 Dec 2025 09:30:31.307 * Ready to accept connections
+475:signal-handler (1764927058) Received SIGTERM scheduling shutdown...
+475:M 05 Dec 2025 09:30:58.083 # User requested shutdown...
+475:M 05 Dec 2025 09:30:58.083 * Removing the pid file.
+475:M 05 Dec 2025 09:30:58.083 # Redis is now ready to exit, bye bye...
+478:C 05 Dec 2025 09:31:11.313 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+478:C 05 Dec 2025 09:31:11.313 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=478, just started
+478:C 05 Dec 2025 09:31:11.313 # Configuration loaded
+478:M 05 Dec 2025 09:31:11.313 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+478:M 05 Dec 2025 09:31:11.313 * monotonic clock: POSIX clock_gettime
+478:M 05 Dec 2025 09:31:11.314 * Running mode=standalone, port=13002.
+478:M 05 Dec 2025 09:31:11.314 # Server initialized
+478:M 05 Dec 2025 09:31:11.314 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+478:M 05 Dec 2025 09:31:11.315 * Ready to accept connections
+478:signal-handler (1764927098) Received SIGTERM scheduling shutdown...
+478:M 05 Dec 2025 09:31:38.144 # User requested shutdown...
+478:M 05 Dec 2025 09:31:38.144 * Removing the pid file.
+478:M 05 Dec 2025 09:31:38.144 # Redis is now ready to exit, bye bye...
+476:C 05 Dec 2025 09:31:51.196 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+476:C 05 Dec 2025 09:31:51.196 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=476, just started
+476:C 05 Dec 2025 09:31:51.196 # Configuration loaded
+476:M 05 Dec 2025 09:31:51.197 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+476:M 05 Dec 2025 09:31:51.197 * monotonic clock: POSIX clock_gettime
+476:M 05 Dec 2025 09:31:51.198 * Running mode=standalone, port=13002.
+476:M 05 Dec 2025 09:31:51.198 # Server initialized
+476:M 05 Dec 2025 09:31:51.198 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+476:M 05 Dec 2025 09:31:51.199 * Ready to accept connections
+476:signal-handler (1764927137) Received SIGTERM scheduling shutdown...
+476:M 05 Dec 2025 09:32:17.652 # User requested shutdown...
+476:M 05 Dec 2025 09:32:17.652 * Removing the pid file.
+476:M 05 Dec 2025 09:32:17.652 # Redis is now ready to exit, bye bye...
+476:C 05 Dec 2025 09:32:31.267 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+476:C 05 Dec 2025 09:32:31.267 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=476, just started
+476:C 05 Dec 2025 09:32:31.267 # Configuration loaded
+476:M 05 Dec 2025 09:32:31.268 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+476:M 05 Dec 2025 09:32:31.268 * monotonic clock: POSIX clock_gettime
+476:M 05 Dec 2025 09:32:31.269 * Running mode=standalone, port=13002.
+476:M 05 Dec 2025 09:32:31.269 # Server initialized
+476:M 05 Dec 2025 09:32:31.269 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+476:M 05 Dec 2025 09:32:31.270 * Ready to accept connections
+476:signal-handler (1764927178) Received SIGTERM scheduling shutdown...
+476:M 05 Dec 2025 09:32:58.234 # User requested shutdown...
+476:M 05 Dec 2025 09:32:58.234 * Removing the pid file.
+476:M 05 Dec 2025 09:32:58.234 # Redis is now ready to exit, bye bye...
+480:C 05 Dec 2025 09:33:11.309 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+480:C 05 Dec 2025 09:33:11.309 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=480, just started
+480:C 05 Dec 2025 09:33:11.309 # Configuration loaded
+480:M 05 Dec 2025 09:33:11.310 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+480:M 05 Dec 2025 09:33:11.310 * monotonic clock: POSIX clock_gettime
+480:M 05 Dec 2025 09:33:11.311 * Running mode=standalone, port=13002.
+480:M 05 Dec 2025 09:33:11.311 # Server initialized
+480:M 05 Dec 2025 09:33:11.311 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+480:M 05 Dec 2025 09:33:11.312 * Ready to accept connections
+480:signal-handler (1764927217) Received SIGTERM scheduling shutdown...
+480:M 05 Dec 2025 09:33:37.604 # User requested shutdown...
+480:M 05 Dec 2025 09:33:37.604 * Removing the pid file.
+480:M 05 Dec 2025 09:33:37.604 # Redis is now ready to exit, bye bye...
+479:C 05 Dec 2025 09:33:51.318 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+479:C 05 Dec 2025 09:33:51.318 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=479, just started
+479:C 05 Dec 2025 09:33:51.318 # Configuration loaded
+479:M 05 Dec 2025 09:33:51.319 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+479:M 05 Dec 2025 09:33:51.319 * monotonic clock: POSIX clock_gettime
+479:M 05 Dec 2025 09:33:51.320 * Running mode=standalone, port=13002.
+479:M 05 Dec 2025 09:33:51.320 # Server initialized
+479:M 05 Dec 2025 09:33:51.320 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+479:M 05 Dec 2025 09:33:51.321 * Ready to accept connections
+479:signal-handler (1764927259) Received SIGTERM scheduling shutdown...
+479:M 05 Dec 2025 09:34:19.370 # User requested shutdown...
+479:M 05 Dec 2025 09:34:19.370 * Removing the pid file.
+479:M 05 Dec 2025 09:34:19.370 # Redis is now ready to exit, bye bye...
+422:C 05 Dec 2025 09:34:32.294 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+422:C 05 Dec 2025 09:34:32.294 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=422, just started
+422:C 05 Dec 2025 09:34:32.294 # Configuration loaded
+422:M 05 Dec 2025 09:34:32.295 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+422:M 05 Dec 2025 09:34:32.295 * monotonic clock: POSIX clock_gettime
+422:M 05 Dec 2025 09:34:32.296 * Running mode=standalone, port=13002.
+422:M 05 Dec 2025 09:34:32.296 # Server initialized
+422:M 05 Dec 2025 09:34:32.296 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+422:M 05 Dec 2025 09:34:32.298 * Ready to accept connections
+422:signal-handler (1764927299) Received SIGTERM scheduling shutdown...
+422:M 05 Dec 2025 09:34:59.691 # User requested shutdown...
+422:M 05 Dec 2025 09:34:59.692 * Removing the pid file.
+422:M 05 Dec 2025 09:34:59.692 # Redis is now ready to exit, bye bye...
+476:C 05 Dec 2025 09:35:13.229 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+476:C 05 Dec 2025 09:35:13.229 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=476, just started
+476:C 05 Dec 2025 09:35:13.229 # Configuration loaded
+476:M 05 Dec 2025 09:35:13.229 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+476:M 05 Dec 2025 09:35:13.229 * monotonic clock: POSIX clock_gettime
+476:M 05 Dec 2025 09:35:13.230 * Running mode=standalone, port=13002.
+476:M 05 Dec 2025 09:35:13.230 # Server initialized
+476:M 05 Dec 2025 09:35:13.230 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+476:M 05 Dec 2025 09:35:13.231 * Ready to accept connections
+476:signal-handler (1764927339) Received SIGTERM scheduling shutdown...
+476:M 05 Dec 2025 09:35:40.040 # User requested shutdown...
+476:M 05 Dec 2025 09:35:40.040 * Removing the pid file.
+476:M 05 Dec 2025 09:35:40.040 # Redis is now ready to exit, bye bye...
+478:C 05 Dec 2025 09:35:53.237 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+478:C 05 Dec 2025 09:35:53.237 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=478, just started
+478:C 05 Dec 2025 09:35:53.237 # Configuration loaded
+478:M 05 Dec 2025 09:35:53.237 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+478:M 05 Dec 2025 09:35:53.237 * monotonic clock: POSIX clock_gettime
+478:M 05 Dec 2025 09:35:53.238 * Running mode=standalone, port=13002.
+478:M 05 Dec 2025 09:35:53.238 # Server initialized
+478:M 05 Dec 2025 09:35:53.238 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+478:M 05 Dec 2025 09:35:53.239 * Ready to accept connections
+478:signal-handler (1764927379) Received SIGTERM scheduling shutdown...
+478:M 05 Dec 2025 09:36:19.928 # User requested shutdown...
+478:M 05 Dec 2025 09:36:19.928 * Removing the pid file.
+478:M 05 Dec 2025 09:36:19.928 # Redis is now ready to exit, bye bye...
+478:C 05 Dec 2025 09:36:33.250 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+478:C 05 Dec 2025 09:36:33.250 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=478, just started
+478:C 05 Dec 2025 09:36:33.250 # Configuration loaded
+478:M 05 Dec 2025 09:36:33.251 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+478:M 05 Dec 2025 09:36:33.251 * monotonic clock: POSIX clock_gettime
+478:M 05 Dec 2025 09:36:33.252 * Running mode=standalone, port=13002.
+478:M 05 Dec 2025 09:36:33.252 # Server initialized
+478:M 05 Dec 2025 09:36:33.252 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+478:M 05 Dec 2025 09:36:33.253 * Ready to accept connections
+478:signal-handler (1764927419) Received SIGTERM scheduling shutdown...
+478:M 05 Dec 2025 09:37:00.015 # User requested shutdown...
+478:M 05 Dec 2025 09:37:00.015 * Removing the pid file.
+478:M 05 Dec 2025 09:37:00.016 # Redis is now ready to exit, bye bye...
+477:C 05 Dec 2025 09:37:13.268 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+477:C 05 Dec 2025 09:37:13.268 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=477, just started
+477:C 05 Dec 2025 09:37:13.268 # Configuration loaded
+477:M 05 Dec 2025 09:37:13.268 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+477:M 05 Dec 2025 09:37:13.268 * monotonic clock: POSIX clock_gettime
+477:M 05 Dec 2025 09:37:13.269 * Running mode=standalone, port=13002.
+477:M 05 Dec 2025 09:37:13.269 # Server initialized
+477:M 05 Dec 2025 09:37:13.269 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+477:M 05 Dec 2025 09:37:13.270 * Ready to accept connections
+477:signal-handler (1764927460) Received SIGTERM scheduling shutdown...
+477:M 05 Dec 2025 09:37:40.272 # User requested shutdown...
+477:M 05 Dec 2025 09:37:40.272 * Removing the pid file.
+477:M 05 Dec 2025 09:37:40.272 # Redis is now ready to exit, bye bye...
+473:C 05 Dec 2025 09:37:53.253 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+473:C 05 Dec 2025 09:37:53.253 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=473, just started
+473:C 05 Dec 2025 09:37:53.253 # Configuration loaded
+473:M 05 Dec 2025 09:37:53.253 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+473:M 05 Dec 2025 09:37:53.254 * monotonic clock: POSIX clock_gettime
+473:M 05 Dec 2025 09:37:53.254 * Running mode=standalone, port=13002.
+473:M 05 Dec 2025 09:37:53.255 # Server initialized
+473:M 05 Dec 2025 09:37:53.255 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+473:M 05 Dec 2025 09:37:53.256 * Ready to accept connections
+473:signal-handler (1764927500) Received SIGTERM scheduling shutdown...
+473:M 05 Dec 2025 09:38:20.504 # User requested shutdown...
+473:M 05 Dec 2025 09:38:20.504 * Removing the pid file.
+473:M 05 Dec 2025 09:38:20.504 # Redis is now ready to exit, bye bye...
+474:C 05 Dec 2025 09:38:34.211 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+474:C 05 Dec 2025 09:38:34.211 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=474, just started
+474:C 05 Dec 2025 09:38:34.211 # Configuration loaded
+474:M 05 Dec 2025 09:38:34.212 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+474:M 05 Dec 2025 09:38:34.212 * monotonic clock: POSIX clock_gettime
+474:M 05 Dec 2025 09:38:34.213 * Running mode=standalone, port=13002.
+474:M 05 Dec 2025 09:38:34.213 # Server initialized
+474:M 05 Dec 2025 09:38:34.213 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+474:M 05 Dec 2025 09:38:34.214 * Ready to accept connections
+474:signal-handler (1764927541) Received SIGTERM scheduling shutdown...
+474:M 05 Dec 2025 09:39:01.432 # User requested shutdown...
+474:M 05 Dec 2025 09:39:01.432 * Removing the pid file.
+474:M 05 Dec 2025 09:39:01.432 # Redis is now ready to exit, bye bye...
+481:C 05 Dec 2025 09:39:14.371 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+481:C 05 Dec 2025 09:39:14.371 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=481, just started
+481:C 05 Dec 2025 09:39:14.371 # Configuration loaded
+481:M 05 Dec 2025 09:39:14.371 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+481:M 05 Dec 2025 09:39:14.371 * monotonic clock: POSIX clock_gettime
+481:M 05 Dec 2025 09:39:14.372 * Running mode=standalone, port=13002.
+481:M 05 Dec 2025 09:39:14.372 # Server initialized
+481:M 05 Dec 2025 09:39:14.372 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+481:M 05 Dec 2025 09:39:14.373 * Ready to accept connections
+481:signal-handler (1764927581) Received SIGTERM scheduling shutdown...
+481:M 05 Dec 2025 09:39:41.373 # User requested shutdown...
+481:M 05 Dec 2025 09:39:41.373 * Removing the pid file.
+481:M 05 Dec 2025 09:39:41.373 # Redis is now ready to exit, bye bye...
+477:C 05 Dec 2025 09:39:54.361 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+477:C 05 Dec 2025 09:39:54.361 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=477, just started
+477:C 05 Dec 2025 09:39:54.361 # Configuration loaded
+477:M 05 Dec 2025 09:39:54.361 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+477:M 05 Dec 2025 09:39:54.361 * monotonic clock: POSIX clock_gettime
+477:M 05 Dec 2025 09:39:54.362 * Running mode=standalone, port=13002.
+477:M 05 Dec 2025 09:39:54.362 # Server initialized
+477:M 05 Dec 2025 09:39:54.362 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+477:M 05 Dec 2025 09:39:54.363 * Ready to accept connections
+477:signal-handler (1764927621) Received SIGTERM scheduling shutdown...
+477:M 05 Dec 2025 09:40:21.241 # User requested shutdown...
+477:M 05 Dec 2025 09:40:21.241 * Removing the pid file.
+477:M 05 Dec 2025 09:40:21.241 # Redis is now ready to exit, bye bye...
+478:C 05 Dec 2025 09:40:35.254 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+478:C 05 Dec 2025 09:40:35.254 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=478, just started
+478:C 05 Dec 2025 09:40:35.254 # Configuration loaded
+478:M 05 Dec 2025 09:40:35.254 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+478:M 05 Dec 2025 09:40:35.254 * monotonic clock: POSIX clock_gettime
+478:M 05 Dec 2025 09:40:35.255 * Running mode=standalone, port=13002.
+478:M 05 Dec 2025 09:40:35.255 # Server initialized
+478:M 05 Dec 2025 09:40:35.255 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+478:M 05 Dec 2025 09:40:35.256 * Ready to accept connections
+478:signal-handler (1764927662) Received SIGTERM scheduling shutdown...
+478:M 05 Dec 2025 09:41:02.346 # User requested shutdown...
+478:M 05 Dec 2025 09:41:02.346 * Removing the pid file.
+478:M 05 Dec 2025 09:41:02.346 # Redis is now ready to exit, bye bye...
+474:C 05 Dec 2025 09:41:15.302 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+474:C 05 Dec 2025 09:41:15.302 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=474, just started
+474:C 05 Dec 2025 09:41:15.302 # Configuration loaded
+474:M 05 Dec 2025 09:41:15.303 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+474:M 05 Dec 2025 09:41:15.303 * monotonic clock: POSIX clock_gettime
+474:M 05 Dec 2025 09:41:15.304 * Running mode=standalone, port=13002.
+474:M 05 Dec 2025 09:41:15.304 # Server initialized
+474:M 05 Dec 2025 09:41:15.304 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+474:M 05 Dec 2025 09:41:15.305 * Ready to accept connections
+474:signal-handler (1764927702) Received SIGTERM scheduling shutdown...
+474:M 05 Dec 2025 09:41:42.880 # User requested shutdown...
+474:M 05 Dec 2025 09:41:42.880 * Removing the pid file.
+474:M 05 Dec 2025 09:41:42.880 # Redis is now ready to exit, bye bye...
+479:C 05 Dec 2025 09:41:56.334 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+479:C 05 Dec 2025 09:41:56.334 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=479, just started
+479:C 05 Dec 2025 09:41:56.334 # Configuration loaded
+479:M 05 Dec 2025 09:41:56.334 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+479:M 05 Dec 2025 09:41:56.334 * monotonic clock: POSIX clock_gettime
+479:M 05 Dec 2025 09:41:56.335 * Running mode=standalone, port=13002.
+479:M 05 Dec 2025 09:41:56.335 # Server initialized
+479:M 05 Dec 2025 09:41:56.335 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+479:M 05 Dec 2025 09:41:56.336 * Ready to accept connections
+479:signal-handler (1764927743) Received SIGTERM scheduling shutdown...
+479:M 05 Dec 2025 09:42:23.500 # User requested shutdown...
+479:M 05 Dec 2025 09:42:23.500 * Removing the pid file.
+479:M 05 Dec 2025 09:42:23.500 # Redis is now ready to exit, bye bye...
+475:C 05 Dec 2025 09:42:36.221 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+475:C 05 Dec 2025 09:42:36.221 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=475, just started
+475:C 05 Dec 2025 09:42:36.221 # Configuration loaded
+475:M 05 Dec 2025 09:42:36.222 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+475:M 05 Dec 2025 09:42:36.222 * monotonic clock: POSIX clock_gettime
+475:M 05 Dec 2025 09:42:36.223 * Running mode=standalone, port=13002.
+475:M 05 Dec 2025 09:42:36.223 # Server initialized
+475:M 05 Dec 2025 09:42:36.223 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+475:M 05 Dec 2025 09:42:36.224 * Ready to accept connections
+475:signal-handler (1764927782) Received SIGTERM scheduling shutdown...
+475:M 05 Dec 2025 09:43:02.925 # User requested shutdown...
+475:M 05 Dec 2025 09:43:02.926 * Removing the pid file.
+475:M 05 Dec 2025 09:43:02.926 # Redis is now ready to exit, bye bye...
+480:C 05 Dec 2025 09:43:16.267 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+480:C 05 Dec 2025 09:43:16.267 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=480, just started
+480:C 05 Dec 2025 09:43:16.267 # Configuration loaded
+480:M 05 Dec 2025 09:43:16.268 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+480:M 05 Dec 2025 09:43:16.268 * monotonic clock: POSIX clock_gettime
+480:M 05 Dec 2025 09:43:16.268 * Running mode=standalone, port=13002.
+480:M 05 Dec 2025 09:43:16.269 # Server initialized
+480:M 05 Dec 2025 09:43:16.269 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+480:M 05 Dec 2025 09:43:16.270 * Ready to accept connections
+480:signal-handler (1764927822) Received SIGTERM scheduling shutdown...
+480:M 05 Dec 2025 09:43:43.018 # User requested shutdown...
+480:M 05 Dec 2025 09:43:43.018 * Removing the pid file.
+480:M 05 Dec 2025 09:43:43.018 # Redis is now ready to exit, bye bye...
+477:C 05 Dec 2025 09:43:56.268 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+477:C 05 Dec 2025 09:43:56.268 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=477, just started
+477:C 05 Dec 2025 09:43:56.268 # Configuration loaded
+477:M 05 Dec 2025 09:43:56.268 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+477:M 05 Dec 2025 09:43:56.268 * monotonic clock: POSIX clock_gettime
+477:M 05 Dec 2025 09:43:56.269 * Running mode=standalone, port=13002.
+477:M 05 Dec 2025 09:43:56.269 # Server initialized
+477:M 05 Dec 2025 09:43:56.269 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+477:M 05 Dec 2025 09:43:56.270 * Ready to accept connections
+477:signal-handler (1764927863) Received SIGTERM scheduling shutdown...
+477:M 05 Dec 2025 09:44:23.202 # User requested shutdown...
+477:M 05 Dec 2025 09:44:23.202 * Removing the pid file.
+477:M 05 Dec 2025 09:44:23.202 # Redis is now ready to exit, bye bye...
+478:C 05 Dec 2025 09:44:36.202 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+478:C 05 Dec 2025 09:44:36.202 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=478, just started
+478:C 05 Dec 2025 09:44:36.202 # Configuration loaded
+478:M 05 Dec 2025 09:44:36.203 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+478:M 05 Dec 2025 09:44:36.203 * monotonic clock: POSIX clock_gettime
+478:M 05 Dec 2025 09:44:36.204 * Running mode=standalone, port=13002.
+478:M 05 Dec 2025 09:44:36.204 # Server initialized
+478:M 05 Dec 2025 09:44:36.204 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+478:M 05 Dec 2025 09:44:36.205 * Ready to accept connections
+478:signal-handler (1764927902) Received SIGTERM scheduling shutdown...
+478:M 05 Dec 2025 09:45:03.076 # User requested shutdown...
+478:M 05 Dec 2025 09:45:03.076 * Removing the pid file.
+478:M 05 Dec 2025 09:45:03.076 # Redis is now ready to exit, bye bye...
+480:C 05 Dec 2025 09:45:16.331 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+480:C 05 Dec 2025 09:45:16.331 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=480, just started
+480:C 05 Dec 2025 09:45:16.331 # Configuration loaded
+480:M 05 Dec 2025 09:45:16.332 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+480:M 05 Dec 2025 09:45:16.332 * monotonic clock: POSIX clock_gettime
+480:M 05 Dec 2025 09:45:16.333 * Running mode=standalone, port=13002.
+480:M 05 Dec 2025 09:45:16.333 # Server initialized
+480:M 05 Dec 2025 09:45:16.333 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+480:M 05 Dec 2025 09:45:16.334 * Ready to accept connections
+480:signal-handler (1764927943) Received SIGTERM scheduling shutdown...
+480:M 05 Dec 2025 09:45:43.492 # User requested shutdown...
+480:M 05 Dec 2025 09:45:43.492 * Removing the pid file.
+480:M 05 Dec 2025 09:45:43.492 # Redis is now ready to exit, bye bye...
+473:C 05 Dec 2025 09:45:56.300 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+473:C 05 Dec 2025 09:45:56.300 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=473, just started
+473:C 05 Dec 2025 09:45:56.300 # Configuration loaded
+473:M 05 Dec 2025 09:45:56.300 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+473:M 05 Dec 2025 09:45:56.300 * monotonic clock: POSIX clock_gettime
+473:M 05 Dec 2025 09:45:56.301 * Running mode=standalone, port=13002.
+473:M 05 Dec 2025 09:45:56.301 # Server initialized
+473:M 05 Dec 2025 09:45:56.301 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+473:M 05 Dec 2025 09:45:56.302 * Ready to accept connections
+473:signal-handler (1764927983) Received SIGTERM scheduling shutdown...
+473:M 05 Dec 2025 09:46:23.319 # User requested shutdown...
+473:M 05 Dec 2025 09:46:23.319 * Removing the pid file.
+473:M 05 Dec 2025 09:46:23.320 # Redis is now ready to exit, bye bye...
+478:C 05 Dec 2025 09:46:36.483 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+478:C 05 Dec 2025 09:46:36.483 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=478, just started
+478:C 05 Dec 2025 09:46:36.483 # Configuration loaded
+478:M 05 Dec 2025 09:46:36.484 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+478:M 05 Dec 2025 09:46:36.484 * monotonic clock: POSIX clock_gettime
+478:M 05 Dec 2025 09:46:36.484 * Running mode=standalone, port=13002.
+478:M 05 Dec 2025 09:46:36.485 # Server initialized
+478:M 05 Dec 2025 09:46:36.485 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+478:M 05 Dec 2025 09:46:36.485 * Ready to accept connections
+478:signal-handler (1764928023) Received SIGTERM scheduling shutdown...
+478:M 05 Dec 2025 09:47:03.659 # User requested shutdown...
+478:M 05 Dec 2025 09:47:03.659 * Removing the pid file.
+478:M 05 Dec 2025 09:47:03.659 # Redis is now ready to exit, bye bye...
+478:C 05 Dec 2025 09:47:17.286 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+478:C 05 Dec 2025 09:47:17.286 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=478, just started
+478:C 05 Dec 2025 09:47:17.286 # Configuration loaded
+478:M 05 Dec 2025 09:47:17.287 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+478:M 05 Dec 2025 09:47:17.287 * monotonic clock: POSIX clock_gettime
+478:M 05 Dec 2025 09:47:17.288 * Running mode=standalone, port=13002.
+478:M 05 Dec 2025 09:47:17.288 # Server initialized
+478:M 05 Dec 2025 09:47:17.288 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+478:M 05 Dec 2025 09:47:17.289 * Ready to accept connections
+478:signal-handler (1764928064) Received SIGTERM scheduling shutdown...
+478:M 05 Dec 2025 09:47:44.026 # User requested shutdown...
+478:M 05 Dec 2025 09:47:44.026 * Removing the pid file.
+478:M 05 Dec 2025 09:47:44.027 # Redis is now ready to exit, bye bye...
+472:C 05 Dec 2025 09:47:57.421 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+472:C 05 Dec 2025 09:47:57.421 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=472, just started
+472:C 05 Dec 2025 09:47:57.421 # Configuration loaded
+472:M 05 Dec 2025 09:47:57.422 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+472:M 05 Dec 2025 09:47:57.422 * monotonic clock: POSIX clock_gettime
+472:M 05 Dec 2025 09:47:57.422 * Running mode=standalone, port=13002.
+472:M 05 Dec 2025 09:47:57.423 # Server initialized
+472:M 05 Dec 2025 09:47:57.423 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+472:M 05 Dec 2025 09:47:57.424 * Ready to accept connections
+472:signal-handler (1764928104) Received SIGTERM scheduling shutdown...
+472:M 05 Dec 2025 09:48:24.444 # User requested shutdown...
+472:M 05 Dec 2025 09:48:24.444 * Removing the pid file.
+472:M 05 Dec 2025 09:48:24.444 # Redis is now ready to exit, bye bye...
+477:C 05 Dec 2025 09:48:38.252 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+477:C 05 Dec 2025 09:48:38.252 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=477, just started
+477:C 05 Dec 2025 09:48:38.252 # Configuration loaded
+477:M 05 Dec 2025 09:48:38.252 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+477:M 05 Dec 2025 09:48:38.252 * monotonic clock: POSIX clock_gettime
+477:M 05 Dec 2025 09:48:38.253 * Running mode=standalone, port=13002.
+477:M 05 Dec 2025 09:48:38.253 # Server initialized
+477:M 05 Dec 2025 09:48:38.253 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+477:M 05 Dec 2025 09:48:38.254 * Ready to accept connections
+477:signal-handler (1764928144) Received SIGTERM scheduling shutdown...
+477:M 05 Dec 2025 09:49:04.878 # User requested shutdown...
+477:M 05 Dec 2025 09:49:04.878 * Removing the pid file.
+477:M 05 Dec 2025 09:49:04.878 # Redis is now ready to exit, bye bye...
+480:C 05 Dec 2025 09:49:18.246 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+480:C 05 Dec 2025 09:49:18.246 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=480, just started
+480:C 05 Dec 2025 09:49:18.246 # Configuration loaded
+480:M 05 Dec 2025 09:49:18.246 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+480:M 05 Dec 2025 09:49:18.246 * monotonic clock: POSIX clock_gettime
+480:M 05 Dec 2025 09:49:18.247 * Running mode=standalone, port=13002.
+480:M 05 Dec 2025 09:49:18.247 # Server initialized
+480:M 05 Dec 2025 09:49:18.247 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+480:M 05 Dec 2025 09:49:18.248 * Ready to accept connections
+480:signal-handler (1764928184) Received SIGTERM scheduling shutdown...
+480:M 05 Dec 2025 09:49:44.567 # User requested shutdown...
+480:M 05 Dec 2025 09:49:44.567 * Removing the pid file.
+480:M 05 Dec 2025 09:49:44.567 # Redis is now ready to exit, bye bye...
+475:C 05 Dec 2025 09:49:58.244 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+475:C 05 Dec 2025 09:49:58.244 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=475, just started
+475:C 05 Dec 2025 09:49:58.244 # Configuration loaded
+475:M 05 Dec 2025 09:49:58.244 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+475:M 05 Dec 2025 09:49:58.244 * monotonic clock: POSIX clock_gettime
+475:M 05 Dec 2025 09:49:58.245 * Running mode=standalone, port=13002.
+475:M 05 Dec 2025 09:49:58.245 # Server initialized
+475:M 05 Dec 2025 09:49:58.245 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+475:M 05 Dec 2025 09:49:58.246 * Ready to accept connections
+475:signal-handler (1764928224) Received SIGTERM scheduling shutdown...
+475:M 05 Dec 2025 09:50:24.927 # User requested shutdown...
+475:M 05 Dec 2025 09:50:24.927 * Removing the pid file.
+475:M 05 Dec 2025 09:50:24.927 # Redis is now ready to exit, bye bye...
+477:C 05 Dec 2025 09:50:38.248 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+477:C 05 Dec 2025 09:50:38.248 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=477, just started
+477:C 05 Dec 2025 09:50:38.248 # Configuration loaded
+477:M 05 Dec 2025 09:50:38.249 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+477:M 05 Dec 2025 09:50:38.249 * monotonic clock: POSIX clock_gettime
+477:M 05 Dec 2025 09:50:38.250 * Running mode=standalone, port=13002.
+477:M 05 Dec 2025 09:50:38.250 # Server initialized
+477:M 05 Dec 2025 09:50:38.250 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+477:M 05 Dec 2025 09:50:38.251 * Ready to accept connections
+                                                                                                                                                                                                                                                                    499:C 09 Dec 2025 08:43:30.594 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+499:C 09 Dec 2025 08:43:30.594 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=499, just started
+499:C 09 Dec 2025 08:43:30.594 # Configuration loaded
+499:M 09 Dec 2025 08:43:30.595 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+499:M 09 Dec 2025 08:43:30.595 * monotonic clock: POSIX clock_gettime
+499:M 09 Dec 2025 08:43:30.595 * Running mode=standalone, port=13002.
+499:M 09 Dec 2025 08:43:30.595 # Server initialized
+499:M 09 Dec 2025 08:43:30.595 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+499:M 09 Dec 2025 08:43:30.597 * Ready to accept connections
+499:signal-handler (1765269877) Received SIGTERM scheduling shutdown...
+499:M 09 Dec 2025 08:44:37.802 # User requested shutdown...
+499:M 09 Dec 2025 08:44:37.802 * Removing the pid file.
+499:M 09 Dec 2025 08:44:37.803 # Redis is now ready to exit, bye bye...
+507:C 15 Dec 2025 07:14:51.685 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+507:C 15 Dec 2025 07:14:51.685 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=507, just started
+507:C 15 Dec 2025 07:14:51.685 # Configuration loaded
+507:M 15 Dec 2025 07:14:51.685 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+507:M 15 Dec 2025 07:14:51.685 * monotonic clock: POSIX clock_gettime
+507:M 15 Dec 2025 07:14:51.686 * Running mode=standalone, port=13002.
+507:M 15 Dec 2025 07:14:51.686 # Server initialized
+507:M 15 Dec 2025 07:14:51.686 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+507:M 15 Dec 2025 07:14:51.688 * Ready to accept connections
+507:signal-handler (1765783009) Received SIGTERM scheduling shutdown...
+507:M 15 Dec 2025 07:16:49.571 # User requested shutdown...
+507:M 15 Dec 2025 07:16:49.571 * Removing the pid file.
+507:M 15 Dec 2025 07:16:49.574 # Redis is now ready to exit, bye bye...

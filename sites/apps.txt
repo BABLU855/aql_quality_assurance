@@ -1,0 +1,3 @@
+frappe
+aql_quality_assurance
+erpnext

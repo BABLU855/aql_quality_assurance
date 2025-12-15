@@ -1,0 +1,7 @@
+2025-10-15 10:29:47,470 INFO ipython === bench console session ===
+2025-10-15 10:29:47,470 INFO ipython from frappe.utils.background_jobs import enqueue
+2025-10-15 10:29:47,470 INFO ipython def test_rabbimq():
+    print("RabbitMQ background job executed successfully")
+    
+2025-10-15 10:29:47,470 INFO ipython enqueue(test_rabbimq)
+2025-10-15 10:29:47,470 INFO ipython === session end ===
