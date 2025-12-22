@@ -5,7 +5,7 @@ app_description = "An AQL-based Quality Assurance extension for ERPNext’s Qual
 app_email = "elan.k@havaratech.com"
 app_license = "mit"
 
-# Apps
+# Apps -testing
 # ------------------
 
 # required_apps = []
