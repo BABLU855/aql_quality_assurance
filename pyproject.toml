@@ -8,19 +8,23 @@ requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]
 dependencies = [
-    "frappe~=15.0.0" # Installed and managed by bench.
+    # "frappe~=15.0.0" # Installed and managed by bench.
 ]
 
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0,<17.0.0"  # Compatible with v15 & v16
+
 [build-system]
-requires = ["flit_core >=3.4,<4"]
-build-backend = "flit_core.buildapi"
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+frappe = ">=15.0.0,<17.0.0"
 
 # These dependencies are only installed when developer mode is enabled
 [tool.bench.dev-dependencies]
 # package_name = "~=1.1.0"
-
-[tool.bench.frappe-dependencies]
-frappe = ">=15.0.0,<17.0.0"  # Compatible with v15 & v16
 
 [tool.ruff]
 line-length = 110
