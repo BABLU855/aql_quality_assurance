@@ -3,6 +3,7 @@ name = "aql_quality_assurance"
 authors = [
     { name = "HavaraTech", email = "elan.k@havaratech.com"}
 ]
+version = "1.0.0"
 description = "An AQL-based Quality Assurance extension for ERPNext’s Quality Inspection module, with the objective of consolidating and replacing the existing standalone quality management system."
 requires-python = ">=3.10"
 readme = "README.md"
