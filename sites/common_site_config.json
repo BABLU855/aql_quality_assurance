@@ -16,7 +16,9 @@
  "restart_supervisor_on_update": true,
  "restart_systemd_on_update": false,
  "serve_default_site": true,
+ "server_script_enabled": 1,
  "shallow_clone": true,
+ "socketio_host": "127.0.0.1",
  "socketio_port": 9002,
  "use_redis_auth": false,
  "webserver_port": 8002

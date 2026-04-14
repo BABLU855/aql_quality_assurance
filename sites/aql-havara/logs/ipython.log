@@ -5,3 +5,751 @@
     
 2025-10-15 10:29:47,470 INFO ipython enqueue(test_rabbimq)
 2025-10-15 10:29:47,470 INFO ipython === session end ===
+2025-12-18 07:03:28,494 INFO ipython === bench console session ===
+2025-12-18 07:03:28,499 INFO ipython from aql_quality_assurance_by_havaratech.doctype.supplier.supplier import set_aql_inspection_level_from_config
+2025-12-18 07:03:28,499 INFO ipython from aql_quality_assurance_by_havaratech.doctype.supplier.supplier import set_aql_defaults_from_config
+2025-12-18 07:03:28,499 INFO ipython from aql_quality_assurance_by_havaratech.doctype.supplier.supplier import set_aql_defaults_from_config
+2025-12-18 07:03:28,499 INFO ipython === session end ===
+2025-12-18 07:05:21,507 INFO ipython === bench console session ===
+2025-12-18 07:05:21,507 INFO ipython from aql_quality_assurance_by_havaratech.doctype.supplier.supplier import set_aql_defaults_from_config
+2025-12-18 07:05:21,507 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.doctype.supplier.supplier import set_aql_defaults_from_config
+2025-12-18 07:05:21,507 INFO ipython === session end ===
+2025-12-26 10:48:03,007 INFO ipython === bench console session ===
+2025-12-26 10:48:03,008 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.doctype.quality_inspection.quality_inspection.set_aql_parameters
+2025-12-26 10:48:03,008 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.doctype.quality_inspection.quality_inspection import set_aql_parameterst;
+2025-12-26 10:48:03,009 INFO ipython qi = frappe.new_doc("Quality Inspection")
+2025-12-26 10:48:03,009 INFO ipython qi.reference_type = "Purchase Receipt"
+2025-12-26 10:48:03,009 INFO ipython qi.reference_name = "MAT-PRE-2025-00019"
+2025-12-26 10:48:03,009 INFO ipython qi.item_code = "AQL-Item Code-01"
+2025-12-26 10:48:03,009 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.doctype.quality_inspection.quality_inspection import set_aql_parameters
+2025-12-26 10:48:03,009 INFO ipython set_aql_parameters(qi)
+2025-12-26 10:48:03,009 INFO ipython === session end ===
+2025-12-28 16:17:15,984 INFO ipython === bench console session ===
+2025-12-28 16:17:15,986 INFO ipython import frappe
+frappe.get_doc("Quality Inspection", "YOUR_DOC_NAME").calculate_aql_server()
+2025-12-28 16:17:15,986 INFO ipython import frappe
+frappe.get_doc("Quality Inspection", "MAT-QA-2025-00004").calculate_aql_server()
+2025-12-28 16:17:15,986 INFO ipython import aql_quality_assurance.aql_quality_assurance_by_havaratech.doctype.quality_inspection.quality_inspection as qi
+2025-12-28 16:17:15,986 INFO ipython hasattr(qi, "refresh_aql_logic")
+2025-12-28 16:17:15,986 INFO ipython hasattr(qi, "refresh_aql_logic")
+2025-12-28 16:17:15,986 INFO ipython import aql_quality_assurance.aql_quality_assurance_by_havaratech.doctype.quality_inspection.quality_inspection as qi
+2025-12-28 16:17:15,986 INFO ipython hasattr(qi, "refresh_aql_logic")
+2025-12-28 16:17:15,986 INFO ipython import aql_quality_assurance.aql_quality_assurance_by_havaratech.doctype.quality_inspection.quality_inspection as qi
+hasattr(qi, "refresh_aql_logic")
+2025-12-28 16:17:15,986 INFO ipython import traceback
+try:
+    import aql_quality_assurance.aql_quality_assurance_by_havaratech.doctype.quality_inspection.quality_inspection as qi
+    print("IMPORTED")
+    print(dir(qi))
+except Exception:
+    traceback.print_exc()
+2025-12-28 16:17:15,987 INFO ipython import aql_quality_assurance.aql_quality_assurance_by_havaratech.doctype.quality_inspection.quality_inspection as qi
+hasattr(qi, "refresh_aql_logic")
+2025-12-28 16:17:15,987 INFO ipython import traceback
+try:
+    import aql_quality_assurance.aql_quality_assurance_by_havaratech.doctype.quality_inspection.quality_inspection as qi
+    print("IMPORTED")
+    print(dir(qi))
+except Exception:
+    traceback.print_exc()
+    
+2025-12-28 16:17:15,987 INFO ipython === session end ===
+2026-01-02 05:11:55,628 INFO ipython === bench console session ===
+2026-01-02 05:11:55,635 INFO ipython template = frappe.get_doc("Quality Inspection Template", "AQL Testing 1")
+
+for k, v in template.as_dict().items():
+    if isinstance(v, list) and v:
+        print(k, "->", v[0].get("doctype"))
+2026-01-02 05:11:55,635 INFO ipython === session end ===
+2026-01-02 17:36:10,758 INFO ipython === bench console session ===
+2026-01-02 17:36:10,768 INFO ipython import frappe
+2026-01-02 17:36:10,768 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.doctype.quality_inspection.quality_inspection import quality_inspection
+2026-01-02 17:36:10,769 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.doctype.quality_inspection import quality_inspection
+2026-01-02 17:36:10,769 INFO ipython print(inspect.getsource(quality_inspection.calculate_aql_server))
+2026-01-02 17:36:10,769 INFO ipython import inspect
+2026-01-02 17:36:10,769 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.doctype.quality_inspection import quality_inspection
+2026-01-02 17:36:10,769 INFO ipython print(inspect.getsource(quality_inspection.calculate_aql_server))
+2026-01-02 17:36:10,769 INFO ipython print(inspect.getsource(quality_inspection.calculate_aql_server))
+2026-01-02 17:36:10,769 INFO ipython === session end ===
+2026-01-07 08:45:24,946 INFO ipython === bench console session ===
+2026-01-07 08:45:24,959 INFO ipython from erpnext.stock.doctype.quality_inspection.quality_inspection import QualityInspection
+2026-01-07 08:45:24,959 INFO ipython import inspect
+2026-01-07 08:45:24,960 INFO ipython print(inspect.getsource(quality_inspection.set_based_on_acceptrance_values))
+2026-01-07 08:45:24,960 INFO ipython print(inspect.getsource(QualityInspection.set_based_on_acceptrance_values))
+2026-01-07 08:45:24,960 INFO ipython print(inspect.getsource(QualityInspection.set_status_based_on_acceptance_values))
+2026-01-07 08:45:24,960 INFO ipython print(inspect.getsource(QualityInspection.set_status_based_on_acceptance_values))
+2026-01-07 08:45:24,960 INFO ipython print(inspect.getsource(QualityInspection.set_status_based_on_acceptance_values))
+2026-01-07 08:45:24,960 INFO ipython print(inspect.getsource(QualityInspection.set_status_based_on_acceptance_values))
+2026-01-07 08:45:24,960 INFO ipython eixt
+2026-01-07 08:45:24,960 INFO ipython === session end ===
+2026-01-07 08:50:36,425 INFO ipython === bench console session ===
+2026-01-07 08:50:36,425 INFO ipython from erpnext.stock.doctype.quality_inspection.quality_inspection import QualityInspection
+2026-01-07 08:50:36,425 INFO ipython import inspect
+2026-01-07 08:50:36,425 INFO ipython print(inspect.getsource(QualityInspection.set_status_based_on_acceptance_values))
+2026-01-07 08:50:36,426 INFO ipython print(inspect.getsource(QualityInspection.set_status_based_on_acceptance_values))
+2026-01-07 08:50:36,426 INFO ipython === session end ===
+2026-01-07 08:55:41,608 INFO ipython === bench console session ===
+2026-01-07 08:55:41,608 INFO ipython from erpnext.stock.doctype.quality_inspection.quality_inspection import QualityInspection
+2026-01-07 08:55:41,608 INFO ipython import inspect
+2026-01-07 08:55:41,608 INFO ipython print(inspect.getsource(QualityInspection.set_status_based_on_acceptance_values))
+2026-01-07 08:55:41,609 INFO ipython === session end ===
+2026-01-07 09:45:40,606 INFO ipython === bench console session ===
+2026-01-07 09:45:40,617 INFO ipython from erpnext.stock.doctype.quality_inspection.quality_inspection import QualityInspection
+2026-01-07 09:45:40,617 INFO ipython import inspect
+2026-01-07 09:45:40,618 INFO ipython print(inspect.getsource(QualityInspection.set_status_based_on_acceptance_values))
+2026-01-07 09:45:40,618 INFO ipython === session end ===
+2026-01-08 16:14:14,688 INFO ipython === bench console session ===
+2026-01-08 16:14:14,696 INFO ipython frappe.db.sql("""
+    UPDATE `tabQuality Inspection`
+    SET custom_aql_actual_critical_result = 0
+    WHERE custom_aql_actual_critical_result IN ('0.00', '', NULL)
+""")
+
+frappe.db.sql("""
+    UPDATE `tabQuality Inspection`
+    SET custom_aql_actual_major_result = 0
+    WHERE custom_aql_actual_major_result IN ('0.00', '', NULL)
+""")
+
+frappe.db.sql("""
+    UPDATE `tabQuality Inspection`
+    SET custom_aql_actual_minor_result = 0
+    WHERE custom_aql_actual_minor_result IN ('0.00', '', NULL)
+""")
+
+frappe.db.commit()
+2026-01-08 16:14:14,697 INFO ipython # Normalize Critical
+frappe.db.sql("""
+    UPDATE `tabQuality Inspection`
+    SET custom_aql_actual_critical_result = 0
+    WHERE custom_aql_actual_critical_result IN ('0.00', '', NULL)
+""")
+
+# Normalize Major
+frappe.db.sql("""
+    UPDATE `tabQuality Inspection`
+    SET custom_aql_actual_major_result = 0
+    WHERE custom_aql_actual_major_result IN ('0.00', '', NULL)
+""")
+
+# Normalize Minor
+frappe.db.sql("""
+    UPDATE `tabQuality Inspection`
+    SET custom_aql_actual_minor_result = 0
+    WHERE custom_aql_actual_minor_result IN ('0.00', '', NULL)
+""")
+
+frappe.db.commit()
+2026-01-08 16:14:14,697 INFO ipython # Normalize Critical
+frappe.db.sql("""
+    UPDATE `tabQuality Inspection`
+    SET custom_aql_actual_critical_result = 0
+    WHERE custom_aql_actual_critical_result IN ('0.00', '', NULL)
+""")
+
+# Normalize Major
+frappe.db.sql("""
+    UPDATE `tabQuality Inspection`
+    SET custom_aql_actual_major_result = 0
+    WHERE custom_aql_actual_major_result IN ('0.00', '', NULL)
+""")
+
+# Normalize Minor
+frappe.db.sql("""
+    UPDATE `tabQuality Inspection`
+    SET custom_aql_actual_minor_result = 0
+    WHERE custom_aql_actual_minor_result IN ('0.00', '', NULL)
+""")
+
+frappe.db.commit()
+2026-01-08 16:14:14,697 INFO ipython frappe.db.commit()
+2026-01-08 16:14:14,697 INFO ipython frappe.db.sql("""
+    SELECT DISTINCT custom_aql_actual_critical_result
+    FROM `tabQuality Inspection`
+""")
+2026-01-08 16:14:14,697 INFO ipython frappe.db.sql("""
+    UPDATE `tabQuality Inspection`
+    SET custom_aql_actual_critical_result = 0
+""")
+frappe.db.commit()
+2026-01-08 16:14:14,697 INFO ipython frappe.db.commit()
+2026-01-08 16:14:14,698 INFO ipython frappe.db.sql("""
+    UPDATE `tabQuality Inspection`
+    SET custom_aql_actual_critical_result =
+        CAST(custom_aql_actual_critical_result AS SIGNED)
+""")
+frappe.db.commit()
+2026-01-08 16:14:14,698 INFO ipython frappe.db.commit()
+2026-01-08 16:14:14,698 INFO ipython frappe.db.sql(""" truncate `tabQuality Inspection Reading`
+""")
+2026-01-08 16:14:14,698 INFO ipython frappe.db.sql("SET FOREIGN_KEY_CHECKS = 0")
+frappe.db.sql("TRUNCATE TABLE `tabQuality Inspection Reading`")
+frappe.db.sql("TRUNCATE TABLE `tabQuality Inspection`")
+frappe.db.sql("SET FOREIGN_KEY_CHECKS = 1")
+frappe.db.commit()
+2026-01-08 16:14:14,698 INFO ipython frappe.db.commit()
+2026-01-08 16:14:14,698 INFO ipython # Delete Custom Field metadata
+frappe.db.sql("""
+    DELETE FROM `tabCustom Field`
+    WHERE fieldname = 'custom_aql_actual_critical_result'
+      AND dt = 'Quality Inspection'
+""")
+
+frappe.db.commit()
+2026-01-08 16:14:14,699 INFO ipython frappe.db.commit()
+2026-01-08 16:14:14,699 INFO ipython frappe.db.sql("""
+    DELETE FROM `tabDocField`
+    WHERE fieldname = 'custom_aql_actual_critical_result'
+      AND parent = 'Quality Inspection'
+""")
+
+frappe.db.commit()
+2026-01-08 16:14:14,699 INFO ipython frappe.db.commit()
+2026-01-08 16:14:14,699 INFO ipython frappe.db.sql("""
+    ALTER TABLE `tabQuality Inspection`
+    DROP COLUMN IF EXISTS custom_aql_actual_critical_result
+""")
+
+frappe.db.commit()
+2026-01-08 16:14:14,699 INFO ipython frappe.db.sql("""
+    DELETE FROM `tabCustom Field`
+    WHERE fieldname = 'custom_aql_actual_major_result'
+      AND dt = 'Quality Inspection'
+""")
+frappe.db.commit()
+2026-01-08 16:14:14,699 INFO ipython frappe.db.sql("""
+    DELETE FROM `tabDocField`
+    WHERE fieldname = 'custom_aql_actual_major_result'
+      AND parent = 'Quality Inspection'
+""")
+frappe.db.commit()
+2026-01-08 16:14:14,699 INFO ipython frappe.db.sql("""
+    ALTER TABLE `tabQuality Inspection`
+    DROP COLUMN IF EXISTS custom_aql_actual_major_result
+""")
+frappe.db.commit()
+2026-01-08 16:14:14,699 INFO ipython frappe.db.sql("""
+    DELETE FROM `tabCustom Field`
+    WHERE fieldname = 'custom_aql_actual_minor_result'
+      AND dt = 'Quality Inspection'
+""")
+frappe.db.commit()
+2026-01-08 16:14:14,699 INFO ipython frappe.db.sql("""
+    DELETE FROM `tabDocField`
+    WHERE fieldname = 'custom_aql_actual_minor_result'
+      AND parent = 'Quality Inspection'
+""")
+frappe.db.commit()
+2026-01-08 16:14:14,699 INFO ipython frappe.db.sql("""
+    ALTER TABLE `tabQuality Inspection`
+    DROP COLUMN IF EXISTS custom_aql_actual_minor_result
+""")
+frappe.db.commit()
+2026-01-08 16:14:14,699 INFO ipython === session end ===
+2026-01-12 09:37:37,951 INFO ipython === bench console session ===
+2026-01-12 09:37:37,952 INFO ipython from erpnext.stock.doctype.quality_inspection.quality_inspection import QualityInspection
+print(QualityInspection.inspect_and_set_status.__module__)
+2026-01-12 09:37:37,952 INFO ipython === session end ===
+2026-01-12 14:46:30,708 INFO ipython === bench console session ===
+2026-01-12 14:46:30,714 INFO ipython from erpnext.stock.doctype.quality_inspection.quality_inspection import QualityInspection
+print(QualityInspection.inspect_and_set_status.__module__)
+2026-01-12 14:46:30,714 INFO ipython === session end ===
+2026-02-02 08:23:48,485 INFO ipython === bench console session ===
+2026-02-02 08:23:48,486 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler import run_supplier_aql_scheduler
+
+run_supplier_aql_scheduler()
+2026-02-02 08:23:48,486 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler import run_supplier_aql_scheduler
+
+run_supplier_aql_scheduler()
+2026-02-02 08:23:48,486 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler import run_supplier_aql_scheduler
+
+run_supplier_aql_scheduler()
+2026-02-02 08:23:48,486 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler import run_supplier_aql_scheduler
+
+run_supplier_aql_scheduler()
+2026-02-02 08:23:48,486 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler import run_supplier_aql_scheduler
+
+run_supplier_aql_scheduler()
+2026-02-02 08:23:48,486 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler import run_supplier_aql_scheduler
+
+run_supplier_aql_scheduler()
+2026-02-02 08:23:48,486 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler import run_supplier_aql_scheduler
+
+run_supplier_aql_scheduler()
+2026-02-02 08:23:48,487 INFO ipython frappe.db.get_value("Supplier", supplier_name, "custom_aql_logic_override")
+2026-02-02 08:23:48,487 INFO ipython frappe.db.get_value("Supplier", supplier, "custom_aql_logic_override")
+2026-02-02 08:23:48,487 INFO ipython frappe.db.get_value("Supplier", ABC Corp, "custom_aql_logic_override")
+2026-02-02 08:23:48,487 INFO ipython frappe.db.get_value("Supplier", "ABC Corp", "custom_aql_logic_override")
+2026-02-02 08:23:48,487 INFO ipython === session end ===
+2026-02-02 08:28:51,262 INFO ipython === bench console session ===
+2026-02-02 08:28:51,262 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler import run_supplier_aql_scheduler
+
+run_supplier_aql_scheduler()
+2026-02-02 08:28:51,263 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler import run_supplier_aql_scheduler
+
+run_supplier_aql_scheduler()
+2026-02-02 08:28:51,263 INFO ipython === session end ===
+2026-02-02 08:32:32,654 INFO ipython === bench console session ===
+2026-02-02 08:32:32,654 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler import run_supplier_aql_scheduler
+
+run_supplier_aql_scheduler()
+2026-02-02 08:32:32,654 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler import run_supplier_aql_scheduler
+
+run_supplier_aql_scheduler()
+2026-02-02 08:32:32,655 INFO ipython === session end ===
+2026-02-02 08:38:17,775 INFO ipython === bench console session ===
+2026-02-02 08:38:17,776 INFO ipython from aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler import run_supplier_aql_scheduler
+
+run_supplier_aql_scheduler()
+2026-02-02 08:38:17,776 INFO ipython frappe.get_all(
+    "Supplier AQL Performance Report",
+    fields=[
+        "name",
+        "company",
+        "aql_party_names",
+        "inspection_start_from",
+        "inspection_end_to",
+        "total_quality_inspection",
+        "accepted_inspection",
+        "rejected_inspection",
+        "acceptance_percentage",
+        "rejection_percentage",
+        "current_aql_level",
+        "previous_aql_level",
+        "last_decision",
+        "last_decision_on"
+    ],
+    order_by="modified desc",
+    limit=10
+)
+2026-02-02 08:38:17,776 INFO ipython === session end ===
+2026-02-02 08:43:55,419 INFO ipython === bench console session ===
+2026-02-02 08:43:55,420 INFO ipython frappe.get_all(
+    "Error Log",
+    filters={"title": "AQL Scheduler Heartbeat"},
+    fields=["name", "creation"],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-02 08:43:55,420 INFO ipython frappe.get_all(
+    "Error Log",
+    filters={
+        "reference_doctype": "Supplier AQL Performance Report",
+        "reference_name": "scheduler"
+    },
+    fields=["name", "creation", "error"],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-02 08:43:55,420 INFO ipython frappe.get_all(
+    "Error Log",
+    filters={
+        "reference_doctype": "Supplier AQL Performance Report",
+        "reference_name": "scheduler"
+    },
+    fields=["name", "creation", "error"],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-02 08:43:55,420 INFO ipython frappe.get_all(
+    "Supplier AQL Performance Report",
+    fields=[
+        "name",
+        "aql_party_names",
+        "company",
+        "modified"
+    ],
+    order_by="modified desc",
+    limit=5
+)
+2026-02-02 08:43:55,420 INFO ipython frappe.get_conf().scheduler_enabled
+2026-02-02 08:43:55,420 INFO ipython === session end ===
+2026-02-02 08:46:28,941 INFO ipython === bench console session ===
+2026-02-02 08:46:28,941 INFO ipython frappe.get_conf().scheduler_enabled
+2026-02-02 08:46:28,941 INFO ipython frappe.get_all(
+    "Scheduled Job Type",
+    fields=["name", "method", "frequency", "stopped"],
+    filters={
+        "method": "aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler.run_supplier_aql_scheduler"
+    }
+)
+2026-02-02 08:46:28,942 INFO ipython === session end ===
+2026-02-02 09:04:31,049 INFO ipython === bench console session ===
+2026-02-02 09:04:31,050 INFO ipython from frappe.core.doctype.scheduled_job_type.scheduled_job_type import sync_jobs
+sync_jobs()
+2026-02-02 09:04:31,050 INFO ipython import aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler as s
+2026-02-02 09:04:31,050 INFO ipython === session end ===
+2026-02-02 16:09:00,730 INFO ipython === bench console session ===
+2026-02-02 16:09:00,736 INFO ipython import aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler as s
+dir(s)
+2026-02-02 16:09:00,736 INFO ipython from frappe.core.doctype.scheduled_job_type.scheduled_job_type import sync_jobs
+sync_jobs()
+2026-02-02 16:09:00,736 INFO ipython frappe.get_all(
+    "Scheduled Job Type",
+    filters={
+        "method": "aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler.run_supplier_aql_scheduler"
+    },
+    fields=["name", "method", "frequency", "stopped"]
+)
+2026-02-02 16:09:00,736 INFO ipython frappe.get_all(
+    "Supplier AQL Performance Report",
+    fields=[
+        "name",
+        "aql_party_names",
+        "inspection_start_from",
+        "inspection_end_to",
+        "total_quality_inspection",
+        "acceptance_percentage",
+        "current_aql_level",
+        "last_decision",
+        "modified"
+    ],
+    order_by="modified desc",
+    limit=5
+)
+2026-02-02 16:09:00,736 INFO ipython bench execute aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler.run_supplier_aql_scheduler
+2026-02-02 16:09:00,736 INFO ipython frappe.get_all(
+    "Supplier AQL Performance Report",
+    fields=[
+        "name",
+        "aql_party_names",
+        "inspection_start_from",
+        "inspection_end_to",
+        "total_quality_inspection",
+        "acceptance_percentage",
+        "current_aql_level",
+        "last_decision",
+        "modified"
+    ],
+    order_by="modified desc",
+    limit=5
+)
+2026-02-02 16:09:00,736 INFO ipython frappe.get_all(
+    "Scheduled Job Log",
+    filters={
+        "method": "aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler.run_supplier_aql_scheduler"
+    },
+    fields=["status", "creation"],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-02 16:09:00,736 INFO ipython frappe.get_all(
+    "Scheduled Job Log",
+    filters={
+        "scheduled_job_type": "6h9hl69ndu"
+    },
+    fields=[
+        "status",
+        "creation",
+        "started_at",
+        "finished_at"
+    ],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-02 16:09:00,737 INFO ipython [{
+  'name': '6h9hl69ndu',
+  'method': 'aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler.run_supplier_aql_scheduler',
+  'frequency': 'Cron',
+  'stopped': 0
+}]
+2026-02-02 16:09:00,737 INFO ipython frappe.get_all(
+    "Scheduled Job Log",
+    filters={
+        "scheduled_job_type": "6h9hl69ndu"
+    },
+    fields=[
+        "status",
+        "creation",
+        "started_at",
+        "finished_at"
+    ],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-02 16:09:00,737 INFO ipython frappe.get_all(
+    "Scheduled Job Log",
+    filters={
+        "scheduled_job_type": "6h9hl69ndu"
+    },
+    fields=[
+        "name",
+        "status",
+        "creation",
+        "modified"
+    ],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-02 16:09:00,737 INFO ipython frappe.get_all(
+    "Scheduled Job Log",
+    filters={
+        "scheduled_job_type": "6h9hl69ndu"
+    },
+    fields=["name", "status", "creation"],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-02 16:09:00,737 INFO ipython frappe.get_all(
+    "Scheduled Job Type",
+    filters={
+        "method": "aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler.run_supplier_aql_scheduler"
+    },
+    fields=["name", "frequency", "cron_format", "stopped"]
+)
+2026-02-02 16:09:00,737 INFO ipython frappe.get_all(
+    "RQ Job",
+    fields=["name", "method", "status", "creation"],
+    order_by="creation asc",
+    limit=50
+)
+2026-02-02 16:09:00,737 INFO ipython frappe.get_all(
+    "RQ Job",
+    fields=["method", "status", "creation"],
+    order_by="creation desc",
+    limit=10
+)
+2026-02-02 16:09:00,737 INFO ipython frappe.get_all(
+    "RQ Job",
+    fields=["method", "status", "creation"],
+    order_by="creation desc",
+    limit=10
+)
+2026-02-02 16:09:00,737 INFO ipython === session end ===
+2026-02-02 16:17:49,337 INFO ipython === bench console session ===
+2026-02-02 16:17:49,337 INFO ipython frappe.get_all(
+    "RQ Job",
+    fields=["method", "status", "creation"],
+    order_by="creation desc",
+    limit=10
+)
+2026-02-02 16:17:49,337 INFO ipython frappe.get_all(
+    "Supplier AQL Performance Report",
+    fields=["name", "aql_party_names", "current_aql_level", "modified"],
+    order_by="modified desc",
+    limit=5
+)
+2026-02-02 16:17:49,337 INFO ipython frappe.get_all(
+    "Supplier AQL Performance Report",
+    fields=["name", "aql_party_names", "current_aql_level", "modified"],
+    order_by="modified desc",
+    limit=5
+)
+2026-02-02 16:17:49,337 INFO ipython === session end ===
+2026-02-02 16:39:04,522 INFO ipython === bench console session ===
+2026-02-02 16:39:04,525 INFO ipython frappe.get_all(
+    "Supplier AQL Performance Report",
+    fields=["name", "aql_party_names", "current_aql_level", "modified"],
+    order_by="modified desc",
+    limit=5
+)
+2026-02-02 16:39:04,525 INFO ipython frappe.get_all(
+    "Supplier AQL Performance Report",
+    fields=["name", "aql_party_names", "current_aql_level", "modified"],
+    order_by="modified desc",
+    limit=5
+)
+2026-02-02 16:39:04,525 INFO ipython frappe.get_all(
+    "RQ Job",
+    fields=["method", "status", "creation"],
+    order_by="creation desc",
+    limit=10
+)
+2026-02-02 16:39:04,525 INFO ipython frappe.get_all(
+    "Error Log",
+    filters={"title": "AQL Scheduler Heartbeat"},
+    fields=["creation"],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-02 16:39:04,526 INFO ipython frappe.get_all(
+    "Error Log",
+    filters={"method": "supplier_aql_scheduler_heartbeat"},
+    fields=["name", "creation"],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-02 16:39:04,526 INFO ipython frappe.get_all(
+    "Error Log",
+    filters={"method": "supplier_aql_scheduler_heartbeat"},
+    fields=["name", "creation"],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-02 16:39:04,526 INFO ipython frappe.get_all(
+    "Supplier AQL Performance Report",
+    fields=["name", "aql_party_names", "current_aql_level", "modified"],
+    order_by="modified desc",
+    limit=5
+)
+2026-02-02 16:39:04,526 INFO ipython === session end ===
+2026-02-03 17:08:38,845 INFO ipython === bench console session ===
+2026-02-03 17:08:38,850 INFO ipython frappe.get_all(
+    "Error Log",
+    filters={"title": "Supplier AQL Scheduler Heartbeat"},
+    fields=["name", "creation"],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-03 17:08:38,851 INFO ipython frappe.get_all(
+    "Scheduled Job Type",
+    filters={
+        "method": "aql_quality_assurance.aql_quality_assurance_by_havaratech.scheduler.supplier_aql_performance_report_scheduler.run_supplier_aql_scheduler"
+    },
+    fields=["frequency", "cron_format", "stopped"]
+)
+2026-02-03 17:08:38,851 INFO ipython frappe.get_all(
+    "Error Log",
+    filters=[
+        ["error", "like", "%Supplier AQL Scheduler executed%"]
+    ],
+    fields=["name", "creation"],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-03 17:08:38,851 INFO ipython frappe.get_all(
+    "Error Log",
+    filters=[
+        ["error", "like", "%Supplier AQL Scheduler executed%"]
+    ],
+    fields=["name", "creation"],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-03 17:08:38,851 INFO ipython frappe.get_all(
+    "Error Log",
+    filters=[
+        ["error", "like", "%Supplier AQL Scheduler executed%"]
+    ],
+    fields=["name", "creation"],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-03 17:08:38,851 INFO ipython tail -f logs/frappe.log | grep "Supplier AQL Scheduler"
+2026-02-03 17:08:38,851 INFO ipython frappe.db.set_value(
+    "AQL Classification Quality Inspection Setting",
+    None,
+    "last_scheduler_run",
+    now(),
+    update_modified=False
+)
+2026-02-03 17:08:38,851 INFO ipython from frappe.utils import now
+
+frappe.db.set_value(
+    "AQL Classification Quality Inspection Setting",
+    None,
+    "last_scheduler_run",
+    now(),
+    update_modified=False
+)
+2026-02-03 17:08:38,851 INFO ipython frappe.db.set_value(
+    "AQL Classification Quality Inspection Setting",
+    None,
+    "last_scheduler_run",
+    frappe.utils.now(),
+    update_modified=False
+)
+2026-02-03 17:08:38,851 INFO ipython frappe.get_all(
+    "Error Log",
+    filters={
+        "title": "Supplier AQL Scheduler Heartbeat"
+    },
+    fields=["creation", "message"],
+    order_by="creation desc",
+    limit=5
+)
+2026-02-03 17:08:38,851 INFO ipython frappe.db.set_value(
+    "AQL Classification Quality Inspection Setting",
+    None,
+    "last_scheduler_run",
+    now(),
+    update_modified=False
+)
+2026-02-03 17:08:38,851 INFO ipython frappe.db.get_value(
+    "AQL Classification Quality Inspection Setting",
+    None,
+    "last_scheduler_run"
+)
+2026-02-03 17:08:38,851 INFO ipython === session end ===
+2026-02-04 15:58:23,204 INFO ipython === bench console session ===
+2026-02-04 15:58:23,218 INFO ipython frappe.get_all(
+    "Property Setter",
+    filters={"doc_type": ["in", ["Quality Inspection", "Quality Inspection Reading"]]},
+    fields=["name", "doc_type", "property", "value"]
+)
+2026-02-04 15:58:23,218 INFO ipython frappe.get_all(
+    "Property Setter",
+    filters={"doc_type": ["in", ["Quality Inspection", "Quality Inspection Reading"]]},
+    fields=["name", "doc_type", "property", "value"]
+)
+2026-02-04 15:58:23,218 INFO ipython frappe.get_all(
+    "Property Setter",
+    filters={"doc_type": ["in", ["Quality Inspection", "Quality Inspection Reading"]]},
+    fields=["name", "doc_type", "module"]
+)
+2026-02-04 15:58:23,218 INFO ipython frappe.get_all(
+    "Property Setter",
+    filters={
+        "module": "AQL Quality Assurance"
+    },
+    fields=[
+        "name",
+        "doc_type",
+        "property",
+        "value",
+        "module"
+    ]
+)
+2026-02-04 15:58:23,218 INFO ipython len(
+    frappe.get_all(
+        "Property Setter",
+        filters={"module": "AQL Quality Assurance"}
+    )
+)
+2026-02-04 15:58:23,218 INFO ipython frappe.get_all(
+    "Property Setter",
+    pluck="name",
+    filters={"module": "AQL Quality Assurance"}
+)
+2026-02-04 15:58:23,218 INFO ipython frappe.get_all(
+    "Property Setter",
+    filters={"module": "AQL Quality Assurance"},
+    fields=["name", "doc_type", "property", "value"]
+)
+2026-02-04 15:58:23,218 INFO ipython frappe.get_all(
+    "Property Setter",
+    filters={"module": "AQL Quality Assurance"},
+    fields=["name", "doc_type", "property", "value"]
+)
+2026-02-04 15:58:23,218 INFO ipython frappe.get_all(
+    "Property Setter",
+    filters={"module": "AQL Quality Assurance By HavaraTech"},
+    fields=["name", "doc_type", "property", "value"]
+)
+2026-02-04 15:58:23,218 INFO ipython === session end ===
+2026-02-16 05:38:08,681 INFO ipython === bench console session ===
+2026-02-16 05:38:08,693 INFO ipython import frappe
+
+frappe.get_all("Custom Field", filters={
+    "dt": "Your Parent DocType Name",
+    "fieldname": "aql_party_name"
+})
+2026-02-16 05:38:08,693 INFO ipython import frappe
+
+frappe.get_all("Custom Field", filters={
+    "dt": "tabQaulity Inspection",
+    "fieldname": "aql_party_name"
+})
+2026-02-16 05:38:08,693 INFO ipython import frappe
+
+frappe.get_all("Custom Field", filters={
+    "dt": "tabSupplier AQL Performance Report",
+    "fieldname": "aql_party_name"
+})
+2026-02-16 05:38:08,694 INFO ipython import frappe
+
+frappe.get_all("Custom Field", filters={
+    "dt": "tabSupplier AQL Performance Report",
+    "fieldname": "aql_party_names"
+})
+2026-02-16 05:38:08,694 INFO ipython === session end ===

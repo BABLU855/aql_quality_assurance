@@ -1,0 +1,690 @@
+2026-03-23 10:31:37,397 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,400 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,400 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,400 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,400 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,400 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,401 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,401 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,401 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,401 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,401 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,401 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,402 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,402 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,402 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,402 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,402 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,403 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,403 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,403 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,403 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,403 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,403 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,404 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,404 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,404 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,404 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,404 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,405 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,405 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,405 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,405 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,405 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,405 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,406 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,406 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,406 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,406 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,406 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,407 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,407 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,407 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,407 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,407 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,407 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,408 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,408 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,408 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,408 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,408 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,408 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,409 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,409 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,409 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,409 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,409 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,409 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,410 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,410 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,410 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,410 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,410 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,410 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,411 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,411 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,411 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,411 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,411 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,412 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,412 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,412 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,412 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,412 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,412 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,413 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,413 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,413 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,413 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,413 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,413 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,414 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,414 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,414 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,414 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,414 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,414 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,415 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,415 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,415 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,415 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,415 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,415 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,416 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,416 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,416 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,416 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,416 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,417 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,417 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,417 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,417 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,417 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,418 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,418 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,418 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,418 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,418 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,418 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,419 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,419 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,419 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,419 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,419 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,419 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,420 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,420 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,420 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,420 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,420 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,420 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,421 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,421 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,421 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,421 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,421 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,422 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,422 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,422 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,422 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,422 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,422 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,423 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,423 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,423 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,423 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,423 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,423 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,424 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,424 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,424 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,424 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,424 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,424 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,425 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,425 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,425 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,425 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,425 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,425 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,426 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,426 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,426 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,426 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,426 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,427 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,427 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,427 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,427 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,427 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,427 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,428 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,428 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,428 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,428 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,428 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,428 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,429 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,429 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,429 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,429 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,429 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,430 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,430 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,430 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,430 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,430 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,430 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,430 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,430 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,430 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,431 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,431 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,431 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,431 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,431 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,431 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,432 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,432 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,432 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,432 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,432 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,433 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,433 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,433 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,433 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,433 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,434 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,434 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,434 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,434 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,434 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,435 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,435 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,435 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,435 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,435 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,435 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,436 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,436 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,436 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,436 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,436 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,437 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,437 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,437 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,437 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,437 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,438 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,438 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,438 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,438 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,438 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,438 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,439 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,439 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,439 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,439 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,439 WARNING frappe [SPC] Invalid numeric value ignored: no scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,439 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}
+2026-03-23 10:31:37,440 WARNING frappe [SPC] Invalid numeric value ignored: No Scratch
+Site: aql-havara
+Form Dict: {'report_name': 'AQL Process Capability Report', 'filters': '{"from_date":"2025-10-01","to_date":"2026-03-23","parameter":["grr_001","Lens cover clean","Power Button cover","Switch guard"]}', 'ignore_prepared_report': 'false', 'are_default_filters': 'false', 'js_filters': '[]', 'cmd': 'frappe.desk.query_report.run'}

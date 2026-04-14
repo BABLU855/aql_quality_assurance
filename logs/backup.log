@@ -592,3 +592,441 @@ Backup Summary for grrdatasys.local at 2025-12-09 17:30:07.800512
 Config  : /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251209_173006-grrdatasys_local-site_config_backup.json 127.0B
 Database: /home/gurup/frappe-projects/devBench/sites/grrdatasys.local/private/backups/20251209_173006-grrdatasys_local-database.sql.gz 232.2KiB
 Backup for Site grrdatasys.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251215_173001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-12-15 17:30:04.582136
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251215_173001-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251215_173001-aql-havara-database.sql.gz 1.9MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251218_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-12-18 11:30:05.793859
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251218_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251218_113002-aql-havara-database.sql.gz 1.9MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251222_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-12-22 11:30:04.968798
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251222_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251222_113002-aql-havara-database.sql.gz 1.9MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251222_233002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-12-22 23:30:05.604106
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251222_233002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251222_233002-aql-havara-database.sql.gz 1.9MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251223_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-12-23 11:30:04.639304
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251223_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251223_113002-aql-havara-database.sql.gz 1.9MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251223_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-12-23 17:30:04.825729
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251223_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251223_173002-aql-havara-database.sql.gz 2.0MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251224_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-12-24 11:30:05.073487
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251224_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251224_113002-aql-havara-database.sql.gz 2.0MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251224_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-12-24 17:30:05.427833
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251224_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251224_173002-aql-havara-database.sql.gz 2.0MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251228_113001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-12-28 11:30:04.374483
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251228_113001-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251228_113001-aql-havara-database.sql.gz 2.1MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251228_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-12-28 17:30:05.205489
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251228_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251228_173002-aql-havara-database.sql.gz 2.1MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20251229_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2025-12-29 11:30:06.961117
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251229_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20251229_113002-aql-havara-database.sql.gz 2.1MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260102_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-02 11:30:05.923972
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260102_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260102_113002-aql-havara-database.sql.gz 2.1MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260102_173001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-02 17:30:03.636753
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260102_173001-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260102_173001-aql-havara-database.sql.gz 2.1MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260105_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-05 11:30:04.880930
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260105_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260105_113002-aql-havara-database.sql.gz 2.1MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260105_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-05 17:30:06.440581
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260105_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260105_173002-aql-havara-database.sql.gz 2.3MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260106_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-06 11:30:05.788058
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260106_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260106_113002-aql-havara-database.sql.gz 2.3MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260106_173001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-06 17:30:04.811918
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260106_173001-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260106_173001-aql-havara-database.sql.gz 2.3MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260107_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-07 11:30:05.887127
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260107_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260107_113002-aql-havara-database.sql.gz 2.8MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260107_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-07 17:30:07.021089
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260107_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260107_173002-aql-havara-database.sql.gz 3.0MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260108_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-08 11:30:06.252638
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260108_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260108_113002-aql-havara-database.sql.gz 3.3MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260108_173000-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-08 17:30:04.649816
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260108_173000-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260108_173000-aql-havara-database.sql.gz 3.4MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260109_113000-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-09 11:30:05.462576
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260109_113000-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260109_113000-aql-havara-database.sql.gz 3.7MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260109_233002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-09 23:30:06.966737
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260109_233002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260109_233002-aql-havara-database.sql.gz 3.8MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260112_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-12 11:30:06.961074
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260112_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260112_113002-aql-havara-database.sql.gz 5.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260112_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-12 17:30:07.201768
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260112_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260112_173002-aql-havara-database.sql.gz 8.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260113_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-13 17:30:08.760157
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260113_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260113_173002-aql-havara-database.sql.gz 10.5MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260113_233001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-13 23:30:08.865323
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260113_233001-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260113_233001-aql-havara-database.sql.gz 10.5MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260114_113001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-14 11:30:07.920220
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260114_113001-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260114_113001-aql-havara-database.sql.gz 10.5MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260114_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-14 17:30:09.406664
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260114_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260114_173002-aql-havara-database.sql.gz 10.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260114_233003-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-14 23:30:13.253253
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260114_233003-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260114_233003-aql-havara-database.sql.gz 10.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260115_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-15 11:30:10.915166
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260115_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260115_113002-aql-havara-database.sql.gz 10.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260120_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-20 17:30:08.894263
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260120_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260120_173002-aql-havara-database.sql.gz 10.5MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260121_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-21 11:30:07.136388
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260121_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260121_113002-aql-havara-database.sql.gz 10.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260121_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-21 17:30:09.564775
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260121_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260121_173002-aql-havara-database.sql.gz 10.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260122_113004-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-22 11:30:10.179995
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260122_113004-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260122_113004-aql-havara-database.sql.gz 10.4MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260122_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-22 17:30:09.068910
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260122_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260122_173002-aql-havara-database.sql.gz 10.7MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260123_113000-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-23 11:30:07.298300
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260123_113000-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260123_113000-aql-havara-database.sql.gz 9.8MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260123_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-23 17:30:08.247844
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260123_173002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260123_173002-aql-havara-database.sql.gz 9.9MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260123_233002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-23 23:30:09.199551
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260123_233002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260123_233002-aql-havara-database.sql.gz 9.9MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260128_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-28 11:30:05.800051
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260128_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260128_113002-aql-havara-database.sql.gz 3.5MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260129_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-29 11:30:06.855606
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260129_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260129_113002-aql-havara-database.sql.gz 3.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260130_113001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-30 11:30:06.437985
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260130_113001-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260130_113001-aql-havara-database.sql.gz 3.5MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260130_233002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-01-30 23:30:08.194161
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260130_233002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260130_233002-aql-havara-database.sql.gz 3.5MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260202_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-02 11:30:06.469139
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260202_113002-aql-havara-site_config_backup.json 149.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260202_113002-aql-havara-database.sql.gz 3.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260202_173000-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-02 17:30:03.182388
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260202_173000-aql-havara-site_config_backup.json 174.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260202_173000-aql-havara-database.sql.gz 3.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260203_113001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-03 11:30:05.223628
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260203_113001-aql-havara-site_config_backup.json 174.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260203_113001-aql-havara-database.sql.gz 3.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260203_173000-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-03 17:30:04.466298
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260203_173000-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260203_173000-aql-havara-database.sql.gz 3.7MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260204_113001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-04 11:30:06.514443
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260204_113001-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260204_113001-aql-havara-database.sql.gz 3.7MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260204_173001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-04 17:30:06.054895
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260204_173001-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260204_173001-aql-havara-database.sql.gz 3.7MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260211_173001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-11 17:30:05.545013
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260211_173001-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260211_173001-aql-havara-database.sql.gz 3.3MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260211_233001-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-11 23:30:05.806806
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260211_233001-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260211_233001-aql-havara-database.sql.gz 3.3MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260212_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-12 11:30:06.141488
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260212_113002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260212_113002-aql-havara-database.sql.gz 3.3MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260212_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-12 17:30:10.214098
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260212_173002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260212_173002-aql-havara-database.sql.gz 3.3MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260216_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-16 11:30:06.568980
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260216_113002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260216_113002-aql-havara-database.sql.gz 3.3MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260219_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-19 11:30:06.786973
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260219_113002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260219_113002-aql-havara-database.sql.gz 3.3MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260221_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-21 11:30:06.450366
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260221_113002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260221_113002-aql-havara-database.sql.gz 3.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260221_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-21 17:30:07.682656
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260221_173002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260221_173002-aql-havara-database.sql.gz 3.7MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260222_113003-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-22 11:30:08.636452
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260222_113003-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260222_113003-aql-havara-database.sql.gz 3.8MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260223_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-23 11:30:07.079869
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260223_113002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260223_113002-aql-havara-database.sql.gz 3.8MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260225_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-25 11:30:07.256027
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260225_113002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260225_113002-aql-havara-database.sql.gz 3.9MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260225_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-02-25 17:30:06.842643
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260225_173002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260225_173002-aql-havara-database.sql.gz 3.9MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260312_113003-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-03-12 11:30:08.639803
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260312_113003-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260312_113003-aql-havara-database.sql.gz 3.4MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260312_173003-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-03-12 17:30:08.858330
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260312_173003-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260312_173003-aql-havara-database.sql.gz 3.4MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260323_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-03-23 17:30:06.149840
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260323_173002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260323_173002-aql-havara-database.sql.gz 3.4MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260326_113003-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-03-26 11:30:09.469591
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260326_113003-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260326_113003-aql-havara-database.sql.gz 3.4MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260331_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-03-31 11:30:08.888194
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260331_113002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260331_113002-aql-havara-database.sql.gz 3.5MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260331_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-03-31 17:30:09.166500
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260331_173002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260331_173002-aql-havara-database.sql.gz 3.5MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260401_113004-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-04-01 11:30:09.882703
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260401_113004-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260401_113004-aql-havara-database.sql.gz 3.5MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260402_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-04-02 11:30:08.869131
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260402_113002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260402_113002-aql-havara-database.sql.gz 3.5MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260402_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-04-02 17:30:10.604260
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260402_173002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260402_173002-aql-havara-database.sql.gz 3.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260403_113003-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-04-03 11:30:09.190415
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260403_113003-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260403_113003-aql-havara-database.sql.gz 3.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260405_113002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-04-05 11:30:05.784466
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260405_113002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260405_113002-aql-havara-database.sql.gz 3.6MiB
+Backup for Site aql-havara has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_095f674347dbb876 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _095f674347dbb876 | /usr/bin/gzip >> ./aql-havara/private/backups/20260410_173002-aql-havara-database.sql.gz
+
+Backup Summary for aql-havara at 2026-04-10 17:30:09.519568
+Config  : /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260410_173002-aql-havara-site_config_backup.json 203.0B
+Database: /home/gurup/frappe-projects/devBench/sites/aql-havara/private/backups/20260410_173002-aql-havara-database.sql.gz 3.5MiB
+Backup for Site aql-havara has been successfully completed

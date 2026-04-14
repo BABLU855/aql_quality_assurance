@@ -587,3 +587,344 @@ ALTER TABLE `tabgrrTest` ADD COLUMN `test_field` varchar(140)
 ALTER TABLE `tabQuality Inspection` ADD COLUMN `add_text` varchar(140)
 2025-12-02 07:56:30,561 WARNING database DDL Query made to DB:
 ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_adding_text` varchar(140) DEFAULT 'testing'
+2025-12-15 10:44:08,346 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_lot_size` varchar(140)
+2025-12-15 10:46:52,009 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_lot_size` varchar(140) DEFAULT '0.00'
+2025-12-15 11:39:20,459 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Receipt` ADD COLUMN `custom_aql_inspection_level` varchar(140)
+2025-12-15 12:15:12,178 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_inspection_level` varchar(140)
+2025-12-15 13:41:06,810 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Receipt` ADD COLUMN `custom_aql_critical_scale` varchar(140)
+2025-12-15 13:43:02,424 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Receipt` ADD COLUMN `custom_aql_major_scale` varchar(140)
+2025-12-15 13:43:49,351 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Receipt` ADD COLUMN `custom_aql_minor_scale` varchar(140)
+2025-12-15 14:13:45,874 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_critical_scale` varchar(140)
+2025-12-15 14:15:41,228 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_major_scale` varchar(140)
+2025-12-15 14:16:32,283 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_minor_scale` varchar(140)
+2025-12-15 14:19:14,277 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_party_name` varchar(140)
+2025-12-15 14:20:32,244 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_party_type` varchar(140)
+2025-12-16 04:27:52,297 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_critical_acceptable_limit` varchar(140)
+2025-12-16 04:28:43,911 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_critical_acceptable_limit` varchar(140) DEFAULT '0.00'
+2025-12-16 04:31:27,484 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_major_acceptable_limit` varchar(140) DEFAULT '0.00'
+2025-12-16 04:32:25,875 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_minor_acceptable_limit` varchar(140) DEFAULT '0.00'
+2025-12-16 04:37:43,808 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_actual_critical_result` varchar(64) DEFAULT '0.00'
+2025-12-16 04:38:39,946 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_actual_critical_result` varchar(140) DEFAULT '0.00'
+2025-12-16 04:40:11,874 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_actual_major_result` varchar(140) DEFAULT '0.00'
+2025-12-16 04:41:15,352 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_actual_minor_result` varchar(140) DEFAULT '0.00'
+2025-12-16 04:44:15,012 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_status` varchar(140) DEFAULT 'QC WIP'
+2025-12-16 04:45:13,242 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_status` varchar(140)
+2025-12-16 04:46:31,240 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_status` varchar(140) DEFAULT 'QC In-Progress'
+2025-12-16 04:57:38,233 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_status` varchar(140) DEFAULT 'Result'
+2025-12-16 05:18:33,189 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection Reading` ADD COLUMN `custom_aql_item_sample_no` varchar(140) DEFAULT 'Transaction Ref + Item No + Sample Seq No.'
+2025-12-16 05:19:48,830 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection Reading` ADD COLUMN `custom_aql_classification` varchar(140) DEFAULT 'QClass'
+2025-12-16 05:21:17,449 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection Reading` MODIFY `custom_aql_classification` varchar(140)
+2025-12-16 05:25:38,521 WARNING database DDL Query made to DB:
+ALTER TABLE `tabItem Quality Inspection Parameter` ADD COLUMN `custom_aql_classification` varchar(140)
+2025-12-16 06:48:11,104 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection`
+				CHANGE COLUMN `custom_actual_minor_result`
+				`custom_aql_actual_minor_result`
+				varchar(140)
+2025-12-16 06:48:56,594 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection`
+				CHANGE COLUMN `custom_actual_major_result`
+				`custom_aql_actual_major_result`
+				varchar(140)
+2025-12-16 06:49:11,677 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection`
+				CHANGE COLUMN `custom_actual_critical_result`
+				`custom_aql_actual_critical_result`
+				varchar(140)
+2025-12-17 06:42:19,016 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSupplier` ADD COLUMN `custom_aql_inspection_level` varchar(140)
+2025-12-17 06:44:36,296 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSupplier` ADD COLUMN `custom_aql_critical_scale` varchar(140)
+2025-12-17 06:47:25,429 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSupplier` ADD COLUMN `custom_aql_major_scale` varchar(140)
+2025-12-17 06:48:04,839 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSupplier` ADD COLUMN `custom_aql_minor_scale` varchar(140)
+2025-12-17 07:16:36,034 WARNING database DDL Query made to DB:
+ALTER TABLE `tabItem` ADD COLUMN `custom_aql_inspection_level` varchar(140)
+2025-12-17 07:18:28,472 WARNING database DDL Query made to DB:
+ALTER TABLE `tabItem` ADD COLUMN `custom_aql_critical_scale` varchar(140)
+2025-12-17 07:19:49,559 WARNING database DDL Query made to DB:
+ALTER TABLE `tabItem` ADD COLUMN `custom_aql_major_scale` varchar(140)
+2025-12-17 07:24:04,475 WARNING database DDL Query made to DB:
+ALTER TABLE `tabItem` ADD COLUMN `custom_aql_minor_scale` varchar(140)
+2025-12-17 07:51:38,981 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_actual_major_result` varchar(140) DEFAULT '0.00', MODIFY `custom_aql_actual_critical_result` varchar(140) DEFAULT '0.00', MODIFY `custom_aql_actual_minor_result` varchar(140) DEFAULT '0.00'
+2025-12-18 05:51:20,551 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSupplier` ADD COLUMN `custom_aql_default_override` tinyint(4) NOT NULL DEFAULT 0
+2025-12-18 05:58:37,010 WARNING database DDL Query made to DB:
+ALTER TABLE `tabItem` ADD COLUMN `custom_aql_default_override` tinyint(4) NOT NULL DEFAULT 0
+2025-12-22 06:20:20,539 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Receipt` ADD COLUMN `custom_aql_default_override` tinyint(4) NOT NULL DEFAULT 0
+2025-12-22 07:11:02,791 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Receipt` ADD COLUMN `custom_aql_scale_based_on` varchar(140)
+2025-12-22 14:36:30,560 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSupplier` ADD COLUMN `custom_aql_checks` longtext DEFAULT 'this is check'
+2025-12-22 14:54:54,087 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSupplier` ADD COLUMN `custom_custom_column_break_place_holder_01` varchar(140)
+2025-12-23 09:18:54,211 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Invoice` ADD COLUMN `custom_aql_inspection_level` varchar(140)
+2025-12-23 09:18:54,301 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Invoice` ADD COLUMN `custom_aql_critical_scale` varchar(140)
+2025-12-23 09:18:54,390 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Invoice` ADD COLUMN `custom_aql_major_scale` varchar(140)
+2025-12-23 09:18:54,481 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Invoice` ADD COLUMN `custom_aql_minor_scale` varchar(140)
+2025-12-23 11:08:01,864 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDelivery Note` ADD COLUMN `custom_aql_inspection_level` varchar(140)
+2025-12-23 11:08:01,949 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDelivery Note` ADD COLUMN `custom_aql_critical_scale` varchar(140)
+2025-12-23 11:08:02,033 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDelivery Note` ADD COLUMN `custom_aql_major_scale` varchar(140)
+2025-12-23 11:08:02,114 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDelivery Note` ADD COLUMN `custom_aql_minor_scale` varchar(140)
+2025-12-23 11:50:17,898 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Receipt` MODIFY `custom_aql_inspection_level` varchar(140) DEFAULT '0'
+2025-12-23 11:51:19,445 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Receipt` MODIFY `custom_aql_critical_scale` varchar(140) DEFAULT '0'
+2025-12-23 11:51:24,613 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Receipt` MODIFY `custom_aql_major_scale` varchar(140) DEFAULT '0'
+2025-12-23 11:51:31,630 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Receipt` MODIFY `custom_aql_minor_scale` varchar(140) DEFAULT '0'
+2025-12-23 11:56:28,960 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Invoice` MODIFY `custom_aql_inspection_level` varchar(140) DEFAULT '0'
+2025-12-23 11:56:36,374 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Invoice` MODIFY `custom_aql_critical_scale` varchar(140) DEFAULT '0'
+2025-12-23 11:56:41,404 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Invoice` MODIFY `custom_aql_major_scale` varchar(140) DEFAULT '0'
+2025-12-23 11:56:46,515 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPurchase Invoice` MODIFY `custom_aql_minor_scale` varchar(140) DEFAULT '0'
+2025-12-23 12:00:41,121 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDelivery Note` MODIFY `custom_aql_inspection_level` varchar(140) DEFAULT '0'
+2025-12-23 12:00:46,824 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDelivery Note` MODIFY `custom_aql_critical_scale` varchar(140) DEFAULT '0'
+2025-12-23 12:00:50,513 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDelivery Note` MODIFY `custom_aql_major_scale` varchar(140) DEFAULT '0'
+2025-12-23 12:00:55,238 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDelivery Note` MODIFY `custom_aql_minor_scale` varchar(140) DEFAULT '0'
+2025-12-23 12:12:18,286 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSales Invoice` ADD COLUMN `custom_aql_inspection_level` varchar(140) DEFAULT '0'
+2025-12-23 12:24:44,799 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSales Invoice` ADD COLUMN `custom_aql_critical_scale` varchar(140) DEFAULT '0'
+2025-12-23 12:26:45,890 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSales Invoice` ADD COLUMN `custom_aql_major_scale` varchar(140) DEFAULT '0'
+2025-12-23 12:27:32,514 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSales Invoice` ADD COLUMN `custom_aql_minor_scale` varchar(140) DEFAULT '0'
+2025-12-23 12:35:58,305 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCustomer` ADD COLUMN `custom_aql_default_override` tinyint(4) NOT NULL DEFAULT 0
+2025-12-23 12:41:33,078 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCustomer` ADD COLUMN `custom_aql_inspection_level` varchar(140)
+2025-12-23 12:43:27,476 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCustomer` ADD COLUMN `custom_aql_critical_scale` varchar(140)
+2025-12-23 12:44:42,341 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCustomer` ADD COLUMN `custom_aql_major_scale` varchar(140)
+2025-12-23 12:46:06,358 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCustomer` ADD COLUMN `custom_aql_minor_scale` varchar(140)
+2025-12-23 14:57:19,178 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_party_type` varchar(140) DEFAULT 'Auto'
+2025-12-23 14:57:53,876 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_minor_scale` varchar(140) DEFAULT '0'
+2025-12-23 14:58:14,437 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_inspection_level` varchar(140) DEFAULT '0'
+2025-12-23 14:58:43,756 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_party_name` varchar(140) DEFAULT 'Auto'
+2025-12-23 14:59:02,724 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_major_scale` varchar(140) DEFAULT '0'
+2025-12-23 14:59:21,454 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_critical_scale` varchar(140) DEFAULT '0'
+2025-12-24 14:07:49,984 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_details_refresh` tinyint(4) NOT NULL DEFAULT 0
+2025-12-28 09:42:53,296 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_lot_size` varchar(140) DEFAULT '0'
+2025-12-28 09:43:16,851 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_critical_acceptable_limit` varchar(140) DEFAULT '0'
+2025-12-28 09:43:33,447 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_major_acceptable_limit` varchar(140) DEFAULT '0'
+2025-12-28 09:43:44,122 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_minor_acceptable_limit` varchar(140) DEFAULT '0'
+2026-01-02 09:34:11,827 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection Reading` ADD COLUMN `custom_aql_serial_no` varchar(140)
+2026-01-02 09:37:45,644 WARNING database DDL Query made to DB:
+ALTER TABLE `tabItem Quality Inspection Parameter` ADD COLUMN `custom_aql_serial_no` varchar(140)
+2026-01-05 16:31:18,420 WARNING database DDL Query made to DB:
+ALTER TABLE `tabItem Quality Inspection Parameter` ADD COLUMN `custom_optional_parameter` tinyint(4) NOT NULL DEFAULT 0
+2026-01-05 16:32:40,897 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection Reading` ADD COLUMN `custom_optional_parameter` tinyint(4) NOT NULL DEFAULT 0
+2026-01-06 07:37:18,189 WARNING database DDL Query made to DB:
+ALTER TABLE `tabItem Quality Inspection Parameter`
+				CHANGE COLUMN `custom_optional_parameter`
+				`custom_aql_optional_parameter`
+				tinyint(4)
+2026-01-06 07:37:32,353 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection Reading`
+				CHANGE COLUMN `custom_optional_parameter`
+				`custom_aql_optional_parameter`
+				tinyint(4)
+2026-01-08 10:49:35,740 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection`
+				CHANGE COLUMN `custom_aql_critical_acceptable_limit`
+				`custom_aql_critical_acceptable_limit1`
+				varchar(140)
+2026-01-08 10:51:06,201 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_critical_acceptable_limit` int(11) NOT NULL DEFAULT 0
+2026-01-08 11:02:15,334 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_actual_critical_result` int(11) NOT NULL DEFAULT 0
+2026-01-08 11:06:52,273 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_actual_major_result` int(11) NOT NULL DEFAULT 0
+2026-01-08 11:10:14,535 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_actual_minor_result` int(11) NOT NULL DEFAULT 0
+2026-01-08 11:49:38,982 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_major_acceptable_limit` int(11) NOT NULL DEFAULT 0, MODIFY `custom_aql_minor_acceptable_limit` int(11) NOT NULL DEFAULT 0
+2026-01-08 11:51:47,012 WARNING database DDL Query made to DB:
+truncate `tabQuality Inspection Reading`
+2026-01-08 11:53:06,148 WARNING database DDL Query made to DB:
+TRUNCATE TABLE `tabQuality Inspection Reading`
+2026-01-08 11:53:06,162 WARNING database DDL Query made to DB:
+TRUNCATE TABLE `tabQuality Inspection`
+2026-01-08 11:59:57,096 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection`
+    DROP COLUMN IF EXISTS custom_aql_actual_critical_result
+2026-01-08 12:03:11,144 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection`
+				CHANGE COLUMN `custom_actual_critical_result`
+				`custom_aql_actual_critical_result`
+				int(11)
+2026-01-08 12:18:09,222 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection`
+    DROP COLUMN IF EXISTS custom_aql_actual_major_result
+2026-01-08 12:18:42,858 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection`
+    DROP COLUMN IF EXISTS custom_aql_actual_minor_result
+2026-01-08 12:22:23,347 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection`
+				CHANGE COLUMN `custom_actual_major_result`
+				`custom_aql_actual_major_result`
+				int(11)
+2026-01-08 12:23:45,814 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection`
+				CHANGE COLUMN `custom_actual_minor_result`
+				`custom_aql_actual_minor_result`
+				int(11)
+2026-01-12 08:39:11,828 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_status_override` tinyint(4) NOT NULL DEFAULT 0
+2026-01-12 08:39:25,987 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection`
+				CHANGE COLUMN `custom_status_override`
+				`custom_aql_status_override`
+				tinyint(4)
+2026-01-12 10:48:23,077 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `workflow_state` varchar(140)
+2026-01-13 09:15:19,842 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_status` varchar(140), MODIFY `manual_inspection` tinyint(4) NOT NULL DEFAULT 1
+2026-01-13 09:18:20,867 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_status` varchar(140) DEFAULT 'Pending'
+2026-01-15 05:48:38,355 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_party_name_ref` varchar(140)
+2026-01-15 05:48:38,368 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `manual_inspection` tinyint(4) NOT NULL DEFAULT 0
+2026-01-15 06:47:30,395 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_party_type_ref` varchar(140)
+2026-01-15 07:04:53,249 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_party_name_ref` varchar(140) DEFAULT 'auto'
+2026-01-15 07:08:10,435 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_party_name_ref` varchar(140)
+2026-01-15 07:22:55,571 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_party_name_ref_link` varchar(140)
+2026-01-15 07:36:06,736 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_party_type_link` varchar(140)
+2026-01-15 07:59:47,683 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_party_type_reference` varchar(140)
+2026-01-15 08:05:11,086 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_party_name_reference` varchar(140)
+2026-01-20 10:44:15,564 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_test_aql` decimal(21,5) NOT NULL DEFAULT 0.0
+2026-01-21 11:37:36,859 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_party_ref` varchar(140)
+2026-01-21 12:40:13,861 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_party_types` varchar(140)
+2026-01-21 12:41:56,172 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_party_names` varchar(140)
+2026-01-22 06:00:11,185 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_inspection_skip` tinyint(4) NOT NULL DEFAULT 0
+2026-01-23 10:54:27,107 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_aql_party` varchar(140)
+2026-01-28 04:54:15,843 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_party_type` varchar(140)
+2026-01-28 05:11:20,710 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_party_name` varchar(140)
+2026-02-01 08:35:29,841 WARNING database DDL Query made to DB:
+create table `tabAQL Performance Report` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus tinyint not null default '0',
+			idx int not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index creation(creation))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-02-01 08:44:11,805 WARNING database DDL Query made to DB:
+ALTER TABLE `tabAQL Performance Report` ADD COLUMN `quality_inspection` varchar(140) UNIQUE, ADD COLUMN `reference_type` varchar(140), ADD COLUMN `reference_name` varchar(140), ADD COLUMN `item_code` varchar(140) UNIQUE, ADD COLUMN `inspection_date` date, ADD COLUMN `company` varchar(140)
+2026-02-01 08:44:11,807 WARNING database DDL Query made to DB:
+ALTER TABLE `tabAQL Performance Report` ADD UNIQUE INDEX IF NOT EXISTS quality_inspection (`quality_inspection`), ADD UNIQUE INDEX IF NOT EXISTS item_code (`item_code`)
+2026-02-01 09:03:42,777 WARNING database DDL Query made to DB:
+ALTER TABLE `tabAQL Performance Report` ADD COLUMN `total_quality_inspection` int(11) NOT NULL DEFAULT 0, ADD COLUMN `accepted_inspection` int(11) NOT NULL DEFAULT 0, ADD COLUMN `rejected_inspection` int(11) NOT NULL DEFAULT 0, ADD COLUMN `pending_inspection` int(11) NOT NULL DEFAULT 0, ADD COLUMN `acceptance_percentage` decimal(21,9) NOT NULL DEFAULT 0.0, ADD COLUMN `rejection_percentage` decimal(21,9) NOT NULL DEFAULT 0.0, ADD COLUMN `current_aql_level` varchar(140), ADD COLUMN `previous_aql_level` varchar(140), ADD COLUMN `last_decision` varchar(140), ADD COLUMN `last_decision_on` datetime(6), ADD COLUMN `decision_reason` text
+2026-02-01 09:17:10,953 WARNING database DDL Query made to DB:
+ALTER TABLE `tabAQL Performance Report` ADD COLUMN `aql_party_name` varchar(140), ADD COLUMN `reject_min_pct_used` decimal(21,9) NOT NULL DEFAULT 0.0, ADD COLUMN `reject_max_pct_used` decimal(21,9) NOT NULL DEFAULT 0.0, ADD COLUMN `last_quality_inspection` varchar(140)
+2026-02-01 09:48:34,432 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSupplier` ADD COLUMN `custom_aql_logic_override` tinyint(4) NOT NULL DEFAULT 0
+2026-02-02 04:14:04,797 WARNING database DDL Query made to DB:
+ALTER TABLE `tabAQL Performance Report` DROP INDEX `item_code`
+2026-02-02 04:39:49,513 WARNING database DDL Query made to DB:
+RENAME TABLE `tabAQL Performance Report` TO `tabSupplier AQL Performance Report`
+2026-02-02 04:41:36,685 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSupplier AQL Performance Report` ADD COLUMN `aql_party_names` varchar(140)
+2026-02-02 04:57:10,822 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSupplier AQL Performance Report` ADD COLUMN `inspection_start_from` date, ADD COLUMN `inspection_end_to` date
+2026-02-02 08:46:47,980 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_party_name` varchar(140) DEFAULT 'Auto'
+2026-02-02 08:46:48,844 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_party_type` varchar(140) DEFAULT 'Auto'
+2026-02-03 08:18:41,770 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCustomer` ADD COLUMN `custom_aql_logic_override` tinyint(4) NOT NULL DEFAULT 0
+2026-02-03 08:19:48,109 WARNING database DDL Query made to DB:
+ALTER TABLE `tabItem` ADD COLUMN `custom_aql_logic_override` tinyint(4) NOT NULL DEFAULT 0
+2026-02-11 12:14:32,191 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_party_type` varchar(140)
+2026-02-12 08:50:42,138 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` MODIFY `custom_aql_party_name` varchar(140)
+2026-02-12 14:42:52,798 WARNING database DDL Query made to DB:
+ALTER TABLE `tabQuality Inspection` ADD COLUMN `custom_data_file` varchar(140)
